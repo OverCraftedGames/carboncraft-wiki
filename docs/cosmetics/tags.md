@@ -32,7 +32,7 @@ The menu title shows how many tags you own.
 
 ## Tag packs
 
-The tag shop is in `/shop` → **Cosmetics** → **Tags** (or `/cosmetics` → **Tags**).
+The tag shop is in `/store` → **Cosmetics** → **Tags** (or `/cosmetics` → **Tags**).
 Each pack is **350 Credits** and unlocks five tags at once.
 
 | Pack | Theme | Tags |
@@ -54,7 +54,7 @@ If you only own some of them, the pack still costs the full 350 Credits.
 ## Movie night tags
 
 Every movie night gives the players who come along a tag for that film. Missed one?
-They're sold one at a time in `/shop` → **Cosmetics** → **Tags** → **Movie Night
+They're sold one at a time in `/store` → **Cosmetics** → **Tags** → **Movie Night
 Tags**, **100 Credits** each.
 
 | Tag | Description |

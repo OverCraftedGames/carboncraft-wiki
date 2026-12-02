@@ -23,7 +23,7 @@ icon: material/console-line
 | `/wallet` | Your balance, Credits, vote points and crate keys |
 | `/voting` | Vote tiers and your progress (also `/ranks`) |
 | `/voteshop` | Spend vote points |
-| `/shop` | Spend Credits on [tags](../cosmetics/tags.md), [plushies](../cosmetics/plushies.md), keys and more |
+| `/store` | Spend Credits on [tags](../cosmetics/tags.md), [plushies](../cosmetics/plushies.md), keys and more, plus a button for the web store link (also `/coinshop`) |
 | `/credits` | Your [Credits](money.md#credits) balance (`/credits history` for every purchase and spend, `/credits top` for the leaderboard) |
 | `/cosmetics` | Buy [tags](../cosmetics/tags.md) and [join messages](../cosmetics/join-messages.md) |
 | `/tags` | Pick the [tag](../cosmetics/tags.md) shown next to your name |
@@ -94,5 +94,4 @@ More in [Claiming land](claiming-land.md).
 | `/r <message>` | Reply to the last private message |
 | `/discord` | Discord invite |
 | `/wiki` | Link to this wiki |
-| `/store` | Store link |
 | `/staffapp` | How to apply for staff |

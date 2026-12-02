@@ -15,7 +15,7 @@ you arrive.
 
 ## Picking one
 
-Type `/joinmessage`, or open `/shop` → **Cosmetics** → **Join Messages**. Every set
+Type `/joinmessage`, or open `/store` → **Cosmetics** → **Join Messages**. Every set
 is listed with its join and leave lines.
 
 - **Left-click** a set you own to use it.

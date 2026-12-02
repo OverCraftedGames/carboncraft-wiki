@@ -14,7 +14,7 @@ icon: material/teddy-bear
 
 # Plushies
 
-Plushies are decorations you place in your base. Buy them in `/shop` → **Plushies**
+Plushies are decorations you place in your base. Buy them in `/store` → **Plushies**
 with Credits.
 
 You need OCG Survival's resource pack to see them. Without it they show up as paper (see
