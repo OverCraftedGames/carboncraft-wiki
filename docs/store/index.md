@@ -36,7 +36,7 @@ server, and everything on it works on OCG Survival:
 |---|---|---|
 | **OCG+** | A monthly loot drop of Credits and a crate key. Three tiers: Charged, Overcharged and Supercharged | [OCG+](https://minecraft.ocgames.xyz/plus.html) |
 | **Network ranks** | Permanent ranks: Glow, Shine, Dazzle, Prism and Radiant. On Survival they add homes, auction listings, player warps, claim blocks and commands | [Ranks](https://minecraft.ocgames.xyz/ranks.html#survival) |
-| **Credits** | The network currency, in packs. Spend them in `/coinshop` | [Credits](../getting-started/money.md#credits) |
+| **Credits** | The network currency, in packs. Spend them in `/shop` | [Credits](../getting-started/money.md#credits) |
 
 ## Claiming your rewards
 
@@ -56,7 +56,7 @@ Type `/storerewards` (or `/claimrewards`) to open your rewards chest.
 
 ## Cosmetics
 
-Credits from the store are spent in `/coinshop`. Tags and join messages are under
+Credits from the store are spent in `/shop`. Tags and join messages are under
 **Cosmetics**, and plushies have their own button next to it.
 
 | Cosmetic | Price | Details |

@@ -16,7 +16,7 @@ OCG Survival has four things you can earn and spend. `/wallet` shows all of them
 | Currency | How you earn it | Where you spend it |
 |---|---|---|
 | **Dollars ($)** | Selling to players, $50 per vote, vote tiers, daily login rewards, Zombies runs | Player shops, auctions |
-| **Credits** | A perfect vote day (all 7 sites), OCG+, the store | `/coinshop` |
+| **Credits** | A perfect vote day (all 7 sites), OCG+, the store | `/shop` |
 | **Vote points** | Every vote | `/voteshop` |
 | **Crate keys** | Voting, milestones, the store | `/crates` |
 
@@ -61,7 +61,7 @@ Credit spent on one server is gone on the others too.
   week, up to 56 Credits for a perfect week (see [Credits week](voting.md#credits-week)).
 - **Buy them** in packs on the [store](https://minecraft.ocgames.xyz/credits.html). Every
   [OCG+](https://minecraft.ocgames.xyz/plus.html) tier also pays Credits each month.
-- **Spend them** in `/coinshop` on tags, join messages, plushies, crate keys and more.
+- **Spend them** in `/shop` on tags, join messages, plushies, crate keys and more.
 
 `/credits` shows your balance, `/credits history` lists everything you've bought and spent
 (and on which server), and `/credits top` shows the highest balances. Credits can't be
@@ -80,7 +80,7 @@ better rewards and longer odds.
 
 Two more have their own source:
 
-- **Fishing** keys are sold in `/coinshop` and `/voteshop`.
+- **Fishing** keys are sold in `/shop` and `/voteshop`.
 - **Zombie** keys are wave rewards in the Zombies arena.
 
 Seasonal crates, like the Halloween crate, show up during events.
