@@ -49,10 +49,6 @@ nav:
           - Your island: skyblock/getting-started/your-island.md
           - Coins & selling: skyblock/getting-started/money.md
           - Commands: skyblock/getting-started/commands.md
-      - Minions:
-          - skyblock/minions/index.md
-          - Minion types: skyblock/minions/types.md
-          - Fuel & upgrades: skyblock/minions/upgrades.md
       - Island Spirit:
           - skyblock/spirit/index.md
           - Warmth & stages: skyblock/spirit/warmth.md
@@ -70,6 +66,10 @@ nav:
           - Jobs & work: skyblock/settlers/jobs.md
           - Recipes: skyblock/settlers/recipes.md
           - Friendship: skyblock/settlers/friendship.md
+      - Minions:
+          - skyblock/minions/index.md
+          - Minion types: skyblock/minions/types.md
+          - Fuel & upgrades: skyblock/minions/upgrades.md
       - Collecting:
           - skyblock/collecting/index.md
           - Collector's Codex: skyblock/collecting/codex.md

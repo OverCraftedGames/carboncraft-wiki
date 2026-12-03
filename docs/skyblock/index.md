@@ -35,13 +35,6 @@ can't get anywhere else.
 
 <div class="grid cards" markdown>
 
--   :material-cube-outline:{ .lg .middle } **[Minions](minions/index.md)**
-
-    ---
-
-    59 little helpers that mine, farm, fight, chop and fish for your island, even while
-    you're away.
-
 -   :material-star-four-points-outline:{ .lg .middle } **[Island Spirit](spirit/index.md)**
 
     ---
@@ -62,6 +55,13 @@ can't get anywhere else.
 
     Build cozy homes and settlers move in, take up a job, make goods and become your
     friends.
+
+-   :material-cube-outline:{ .lg .middle } **[Minions](minions/index.md)**
+
+    ---
+
+    59 little helpers that mine, farm, fight, chop and fish for your island, even while
+    you're away.
 
 </div>
 

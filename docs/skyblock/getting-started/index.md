@@ -11,6 +11,6 @@ New to OCG Skyblock? Read these in order.
 2. [Coins & selling](money.md): the shop, `/sell`, how prices move and sell wands
 3. [Commands](commands.md): everything you can type, in one list
 
-Then pick what interests you: [minions](../minions/index.md), your
-[Island Spirit](../spirit/index.md), [Sky Fronts](../sky-fronts/index.md) or
-[settlers](../settlers/index.md).
+Then pick what interests you: your [Island Spirit](../spirit/index.md),
+[Sky Fronts](../sky-fronts/index.md), [settlers](../settlers/index.md) or
+[minions](../minions/index.md).
