@@ -103,7 +103,7 @@ theme:
     - toc.follow
 
 extra_css:
-  - assets/ocg-survival.css?v=5   # bump v on every CSS change so browsers reload it
+  - assets/ocg-survival.css?v=6   # bump v on every CSS change so browsers reload it
 
 extra_javascript:
   - assets/ocg-server.js   # marks Skyblock pages for their accent colour

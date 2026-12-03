@@ -86,6 +86,33 @@ body {
 .md-header__button.md-logo svg { height: 1.7rem; width: auto; }
 .md-header__title { font-family: var(--ocg-display); font-weight: 700; letter-spacing: -0.01em; }
 
+/* Server tabs (Survival, Skyblock) under the header: dark like the header, not Material's
+   teal bar. The open server's tab is in its accent colour, underlined. */
+.md-tabs {
+  background: rgba(4, 6, 7, 0.82);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--ocg-line);
+  color: var(--ocg-muted);
+}
+.md-tabs__link {
+  margin-top: 0.55rem;
+  padding-bottom: 0.45rem;
+  font-family: var(--ocg-display);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  opacity: 1;
+  color: var(--ocg-muted);
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s, border-color 0.15s;
+}
+.md-tabs__link:hover,
+.md-tabs__link:focus { color: var(--ocg-text); }
+.md-tabs__item--active .md-tabs__link {
+  color: var(--ocg-accent);
+  border-bottom-color: var(--ocg-accent);
+}
+
 .md-search__form { background-color: rgba(58, 255, 245, 0.06); border: 1px solid var(--ocg-line); border-radius: 10px; }
 .md-search__form:hover { background-color: rgba(58, 255, 245, 0.1); }
 [data-md-toggle="search"]:checked ~ .md-header .md-search__form { background-color: var(--ocg-surface-2); }
