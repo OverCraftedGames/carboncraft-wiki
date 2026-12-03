@@ -1,0 +1,84 @@
+---
+icon: material/home-heart
+title: Settlers
+---
+
+<!-- Sources (OCG Skyblock repo): docs/design/settlers.md (steps 1-10 built); settlers.yml
+     (cap 1/2/3 at wisp/kindred/elder; arrival: first 10 min, every 10 min, max 3 waiting,
+     send-on cooldown 60 min); menus/settlers.yml; messages.yml settlers.*. Checked 2026-12-03. -->
+
+# Settlers
+
+Build a cozy home on your island and, before long, someone drifts in looking for a place to
+live. **Settlers** move into your homes, take up a [job](jobs.md), make goods, give your
+island a boost and become friends with every member.
+
+Settlers never leave on their own and never make anything worse. Looking after them just
+makes them better at what they do.
+
+`/settlers` (or `/colony`) opens your island's colony menu: your settlers, free homes, when
+the next candidate is due, anyone waiting, and the [pantry](needs.md#the-pantry).
+
+## How many settlers
+
+Your [Island Spirit](../spirit/warmth.md#stages) decides how many settlers your island has
+room for:
+
+| Spirit stage | Settlers |
+|---|---|
+| Wisp, Sprite | 1 |
+| Kindred, Guardian | 2 |
+| Elder | 3 |
+
+There are six jobs and an island never has two settlers with the same job, so at most you'll
+have half of them. Choose well.
+
+## Candidates
+
+Candidates come while your island has a **free home** (a valid [home](homes.md) nobody lives
+in) and room under its cap:
+
+- The first arrives **10 minutes** after a home becomes free, then one more every 10 minutes,
+  up to **3** waiting at a time. The clock only runs while that part of your island is loaded.
+- Each one appears in a puff of cloud at the edge of your island and walks to the free home's
+  door. Island members are told in chat.
+- Every candidate has a name, a personality, a job, and favourite gifts and decorations. They
+  only come with jobs your island doesn't have yet.
+
+Click a candidate (or their icon in `/settlers`) to meet them:
+
+- **Invite** them in: they walk into your best free home and the other candidates head off.
+- **Send the candidates on**: everyone waiting leaves and new ones come on the usual clock.
+  You can do this once an hour.
+
+Both need the island's
+[Manage Settlers permission](../getting-started/your-island.md#members-and-permissions).
+Candidates wait as long as you like.
+
+## A settler's day
+
+Settlers live on Minecraft's day, the same on every island:
+
+- **Day**: at their [workstation](jobs.md#workstations), working
+- **Evening**: some wander the island, visiting other settlers, the spirit and quiet spots;
+  the rest wait by their door
+- **Night**: home in bed, asleep
+
+Two settlers on each island take turns being "walkers" who break up their day with short
+strolls. During a [Thunderstorm](../sky-fronts/index.md) everyone goes home and waits it out,
+with work paused.
+
+## Moving on
+
+If you'd like a different settler, open their menu and click the **feather** (needs Manage
+Settlers). They say goodbye, hand their stored goods to you and leave in a puff of cloud. Their
+job level and everyone's friendship with them go with them, and their home is free for the
+next candidate.
+
+## Settlers and your Island Spirit
+
+Caring for settlers [warms your spirit](../spirit/warmth.md#earning-warmth): your daily chat
+and every gift they accept, plus a bonus for the first chat each day with a Happy or Joyful
+settler. That warmth, and every hour they work, also feeds the spirit's form that matches their
+job. Settlers unlock the [Ribbon, Patchwork and Heartstring traits](../spirit/traits.md#spirit-and-settlers),
+and an [Alchemist](recipes.md#alchemist) makes votives for the spirit.

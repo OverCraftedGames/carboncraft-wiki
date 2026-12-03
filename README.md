@@ -1,11 +1,14 @@
-# OCG Survival player wiki (source)
+# OCG Network player wiki (source)
 
-Player-facing wiki for OCG Survival (formerly CarbonCraft), built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/).
+Player-facing wiki for OCG Survival (formerly CarbonCraft) and OCG Skyblock, built with [MkDocs Material](https://squidfunk.github.io/mkdocs-material/).
 
-- `mkdocs.yml`: site settings and the sidebar order (`nav:`). New pages must be added there.
+- `mkdocs.yml`: site settings and the sidebar order (`nav:`). New pages must be added there. Each server is a
+  top-level tab (`Survival`, `Skyblock`) in `nav:`.
+- Survival pages sit at the root of `docs/` (so their URLs never changed); Skyblock pages are in `docs/skyblock/`.
 - `docs/index.md`: home page
 - `docs/getting-started/`: joining, first hour, claims, money, voting, commands, rules
-- `docs/assets/`: OCG logo (`ocg-logo.png`), favicon (`ocg-favicon.png`) and `ocg-survival.css` (OCG Network brand: teal `#3afff5` on black, Survival green `#7ed957`, dark only; matches `network-site/assets/site.css`). After changing the CSS, bump the `?v=` number on it in `mkdocs.yml` so browsers reload it.
+- `docs/assets/`: OCG logo (`ocg-logo.png`), favicon (`ocg-favicon.png`) and `ocg-survival.css` (OCG Network brand: teal `#3afff5` on black, Survival green `#7ed957`, dark only; matches `network-site/assets/site.css`). Skyblock pages switch the accent to sky blue `#7cc4ff`: `ocg-server.js`
+  marks `<body>` on pages under `/skyblock/`, and the end of the CSS swaps the accent. After changing the CSS, bump the `?v=` number on it in `mkdocs.yml` so browsers reload it.
 
 ## Preview locally
 
@@ -44,6 +47,13 @@ The coloured tags on `docs/cosmetics/tags.md` are HTML generated from the live D
 
 It prints one line per tag ID; paste the HTML into the page's table. The `.mc-tag` chip
 style lives in `docs/assets/ocg-survival.css`.
+
+## Skyblock pages
+
+Facts come from the OCG Skyblock repository (`E:\OverCrafted Games\OCG Skyblock`): its shipped configs in
+`src/main/resources/` and the build orders at the end of each `docs/design/*.md`. Only what's built in the
+core plugin goes in; designed-but-unbuilt features stay out. Each page's opening comment names the configs
+it was written from. Until Skyblock opens, its home page says numbers may still change.
 
 ## Publishing
 

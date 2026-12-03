@@ -1,0 +1,143 @@
+---
+icon: material/book-open-variant
+---
+
+<!-- Sources (OCG Skyblock repo): settlers.yml recipes.<job> (level, output, amount,
+     inputs, per-hour); items.yml (settler materials, votives); ItemsAdder furniture
+     comfort values in settlers.yml decoration. Per-hour numbers are at level 10 and
+     Joyful. Checked 2026-12-03. -->
+
+# Recipes
+
+What each job can make, and the level it learns it at. Materials come from the settler's
+[materials chest](jobs.md#making-goods). Recipes with no materials listed need none.
+
+## Gardener
+
+| Level | Makes | Materials |
+|---|---|---|
+| 1 | 2 poppies | |
+| 2 | 2 cornflowers | |
+| 3 | 2 lilies of the valley | |
+| 4 | 4 sweet berries | |
+| 5 | 4 glow berries | |
+| 6 | 3 bone meal | |
+| 7 | 2 moss blocks | |
+| 8 | Torchflower seeds | |
+| 8 | **Bloom Extract** | Petal Essence, 8 bone meal, a glass bottle |
+| 9 | Pitcher pods | |
+| 10 | **Everbloom Seed** | 2 Petal Essence, torchflower seeds, a pitcher pod, 8 bone meal |
+
+## Cook
+
+| Level | Makes | Materials |
+|---|---|---|
+| 1 | Bread | |
+| 2 | Baked potatoes | A potato |
+| 3 | Steak | Raw beef |
+| 4 | 8 cookies | 2 wheat, cocoa beans |
+| 5 | Pumpkin pie | A pumpkin, sugar, an egg |
+| 7 | Golden carrots | A carrot, 8 gold nuggets |
+| 8 | **Petal Honey** | Petal Essence, a honey bottle |
+| 10 | **Starlight Preserves** | Aurora Dust, 8 glow berries, 4 sugar, a glass bottle |
+
+## Smith
+
+| Level | Makes | Materials |
+|---|---|---|
+| 1 | 2 copper ingots | |
+| 2 | Chains | An iron ingot, 2 iron nuggets |
+| 3 | Iron ingots | |
+| 4 | Lanterns | 8 iron nuggets, a torch |
+| 6 | Gold ingots | |
+| 7 | [Minion Fuel](../minions/upgrades.md#fuel) | 16 coal |
+| 8 | **Tempered Alloy** | Storm-Charged Copper, 2 iron ingots, 2 coal |
+| 9 | [Compactor](../minions/upgrades.md#compactor) | 4 iron blocks, a piston |
+| 10 | **Stormforged Ingot** | 2 Storm-Charged Copper, 2 gold ingots, a diamond |
+
+## Alchemist
+
+| Level | Makes | Materials |
+|---|---|---|
+| 1 | 2 glowstone dust | |
+| 2 | 3 redstone | |
+| 2 | Bloom Votive | A candle, 4 pink petals, 2 bone meal |
+| 3 | 2 nether wart | |
+| 3 | Stone Votive | A candle, 16 cobblestone, 2 raw iron |
+| 4 | 3 glass bottles | 3 glass |
+| 4 | Grove Votive | A candle, 2 oak saplings, 8 oak leaves |
+| 5 | Bottles o' enchanting | A glass bottle |
+| 5 | Tide Votive | A candle, 4 prismarine shards, 8 kelp |
+| 6 | Ember Votive | A candle, 8 charcoal, 4 torches |
+| 7 | 2 amethyst shards | |
+| 7 | Hearth Votive | A candle, 2 white wool, 2 bread |
+| 8 | **Aurora Essence** | Aurora Dust, a glass bottle, 2 glowstone dust |
+| 9 | Harmony Votive | 2 candles, a honey bottle, 4 cookies, a golden carrot |
+| 10 | **Prismatic Tincture** | 2 Aurora Dust, 4 prismarine crystals, 2 amethyst shards, a glass bottle |
+
+Votives are offerings for your Island Spirit. See [Votives](../spirit/forms.md#votives).
+
+## Carpenter
+
+| Level | Makes | Materials |
+|---|---|---|
+| 1 | 2 oak logs | |
+| 2 | Chests | 8 oak planks |
+| 2 | Cushioned Stool | 4 oak planks, white wool |
+| 3 | Barrels | 6 oak planks, 2 oak slabs |
+| 3 | Braided Rug | 2 pink wool, 2 white wool, 2 string |
+| 4 | 2 spruce logs | |
+| 4 | Candle Shelf | 3 spruce planks, 2 candles |
+| 5 | Bookshelves | 6 oak planks, 3 books |
+| 5 | Fern Planter | A flower pot, 4 oak leaves, dirt |
+| 6 | 2 cherry logs | |
+| 6 | Quilted Armchair | 4 oak planks, 2 red wool, 2 white wool |
+| 7 | Cuckoo Clock | 4 dark oak planks, 4 gold nuggets, a feather |
+| 8 | 2 dark oak logs | |
+| 8 | **Storm-seasoned Timber** | Storm-Charged Copper, 8 oak logs |
+| 9 | Reading Lamp | 2 oak planks, a lantern, 2 white wool |
+| 10 | Rocking Chair | 6 dark oak planks, 4 sticks, white wool |
+| 10 | **Heartwood Beam** | Aurora Dust, 8 dark oak logs, 2 honeycomb |
+
+### Furniture
+
+The Carpenter's furniture is decoration for settler [homes](homes.md#decoration-points):
+
+| Furniture | Comfort |
+|---|---|
+| Cushioned Stool, Braided Rug | 5 |
+| Candle Shelf, Fern Planter | 6 |
+| Quilted Armchair, Cuckoo Clock | 8 |
+| Reading Lamp | 10 |
+| Rocking Chair | 12 |
+
+## Tailor
+
+| Level | Makes | Materials |
+|---|---|---|
+| 1 | 3 string | |
+| 2 | 3 wool | |
+| 3 | 3 carpets | 2 white wool |
+| 4 | 2 leather | |
+| 5 | Banners | 6 white wool, a stick |
+| 6 | 3 rabbit hide | |
+| 7 | 2 ink sacs | |
+| 8 | **Petalsilk Thread** | Petal Essence, 8 string |
+| 10 | **Aurora Weave** | Aurora Dust, 4 white wool, 8 string |
+
+## Settler materials
+
+The recipes in **bold** are settler materials: each job makes two, at levels 8 and 10, from
+the sky materials [Sky Fronts](../sky-fronts/catches.md#sky-materials) bring.
+
+| Job | Level 8 | Level 10 |
+|---|---|---|
+| Gardener | Bloom Extract | Everbloom Seed |
+| Cook | Petal Honey | Starlight Preserves |
+| Smith | Tempered Alloy | Stormforged Ingot |
+| Alchemist | Aurora Essence | Prismatic Tincture |
+| Carpenter | Storm-seasoned Timber | Heartwood Beam |
+| Tailor | Petalsilk Thread | Aurora Weave |
+
+They're slow to make (one or two an hour) and will be needed for late-game gear. You can
+trade them with other players.

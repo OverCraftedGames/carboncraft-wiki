@@ -1,46 +1,79 @@
-site_name: OCG Survival Wiki
-site_description: Player guide for OCG Survival, the survival server on OCG Network
+site_name: OCG Network Wiki
+site_description: Player guides for OCG Survival and OCG Skyblock on OCG Network
 site_url: https://wiki.ocgames.xyz/
-copyright: OCG Survival is part of <a href="https://minecraft.ocgames.xyz/">OCG Network</a> by <a href="https://ocgames.xyz">OverCrafted Games</a>.
+copyright: OCG Survival and OCG Skyblock are part of <a href="https://minecraft.ocgames.xyz/">OCG Network</a> by <a href="https://ocgames.xyz">OverCrafted Games</a>.
 
 nav:
-  - Home: index.md
-  - Links: links.md
-  - About: about.md
-  - Getting started:
-      - getting-started/index.md
-      - Joining the server: getting-started/joining.md
-      - Your first hour: getting-started/first-steps.md
-      - Claiming land: getting-started/claiming-land.md
-      - Money & currencies: getting-started/money.md
-      - Voting & vote tiers: getting-started/voting.md
-      - Inviting friends: getting-started/inviting-friends.md
-      - Commands: getting-started/commands.md
-      - Rules: getting-started/rules.md
-  - Mining & fishing:
-      - activities/index.md
-      - Mining: activities/mining.md
-      - Fishing: activities/fishing.md
-  - Skills:
-      - skills/index.md
-      - Stats & effects: skills/stats-and-effects.md
-      - Earning XP: skills/earning-xp.md
-  - The Syndicate:
-      - syndicates/index.md
-      - CarbonCorp™: syndicates/carboncorp.md
-      - ISD: syndicates/isd.md
-      - The Union: syndicates/union.md
-      - Vivec's Rebels: syndicates/rebels.md
-  - Cosmetics:
-      - cosmetics/index.md
-      - Tags: cosmetics/tags.md
-      - Join messages: cosmetics/join-messages.md
-      - Plushies: cosmetics/plushies.md
-      - Collector's Codex: cosmetics/codex.md
-  - Store rewards:
-      - store/index.md
-      - Monthly rewards: store/monthly-rewards.md
-      - Supporter of the Month: store/supporter-of-the-month.md
+  - Survival:
+      - Home: index.md
+      - Links: links.md
+      - About: about.md
+      - Getting started:
+          - getting-started/index.md
+          - Joining the server: getting-started/joining.md
+          - Your first hour: getting-started/first-steps.md
+          - Claiming land: getting-started/claiming-land.md
+          - Money & currencies: getting-started/money.md
+          - Voting & vote tiers: getting-started/voting.md
+          - Inviting friends: getting-started/inviting-friends.md
+          - Commands: getting-started/commands.md
+          - Rules: getting-started/rules.md
+      - Mining & fishing:
+          - activities/index.md
+          - Mining: activities/mining.md
+          - Fishing: activities/fishing.md
+      - Skills:
+          - skills/index.md
+          - Stats & effects: skills/stats-and-effects.md
+          - Earning XP: skills/earning-xp.md
+      - The Syndicate:
+          - syndicates/index.md
+          - CarbonCorp™: syndicates/carboncorp.md
+          - ISD: syndicates/isd.md
+          - The Union: syndicates/union.md
+          - Vivec's Rebels: syndicates/rebels.md
+      - Cosmetics:
+          - cosmetics/index.md
+          - Tags: cosmetics/tags.md
+          - Join messages: cosmetics/join-messages.md
+          - Plushies: cosmetics/plushies.md
+          - Collector's Codex: cosmetics/codex.md
+      - Store rewards:
+          - store/index.md
+          - Monthly rewards: store/monthly-rewards.md
+          - Supporter of the Month: store/supporter-of-the-month.md
+  - Skyblock:
+      - skyblock/index.md
+      - Getting started:
+          - skyblock/getting-started/index.md
+          - Your island: skyblock/getting-started/your-island.md
+          - Coins & selling: skyblock/getting-started/money.md
+          - Commands: skyblock/getting-started/commands.md
+      - Minions:
+          - skyblock/minions/index.md
+          - Minion types: skyblock/minions/types.md
+          - Fuel & upgrades: skyblock/minions/upgrades.md
+      - Island Spirit:
+          - skyblock/spirit/index.md
+          - Warmth & stages: skyblock/spirit/warmth.md
+          - Forms & blessings: skyblock/spirit/forms.md
+          - Offerings: skyblock/spirit/offerings.md
+          - Traits: skyblock/spirit/traits.md
+      - Sky Fronts:
+          - skyblock/sky-fronts/index.md
+          - The sky collector: skyblock/sky-fronts/collector.md
+          - Catches: skyblock/sky-fronts/catches.md
+      - Settlers:
+          - skyblock/settlers/index.md
+          - Homes: skyblock/settlers/homes.md
+          - Needs & mood: skyblock/settlers/needs.md
+          - Jobs & work: skyblock/settlers/jobs.md
+          - Recipes: skyblock/settlers/recipes.md
+          - Friendship: skyblock/settlers/friendship.md
+      - Collecting:
+          - skyblock/collecting/index.md
+          - Collector's Codex: skyblock/collecting/codex.md
+          - Join messages: skyblock/collecting/join-messages.md
 
 validation:
   anchors: warn
@@ -60,6 +93,7 @@ theme:
   font: false
   features:
     - navigation.instant
+    - navigation.tabs
     - navigation.sections
     - navigation.footer
     - navigation.top
@@ -69,7 +103,10 @@ theme:
     - toc.follow
 
 extra_css:
-  - assets/ocg-survival.css?v=4   # bump v on every CSS change so browsers reload it
+  - assets/ocg-survival.css?v=5   # bump v on every CSS change so browsers reload it
+
+extra_javascript:
+  - assets/ocg-server.js   # marks Skyblock pages for their accent colour
 
 extra:
   generator: false
