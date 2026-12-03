@@ -50,7 +50,7 @@ style lives in `docs/assets/ocg-survival.css`.
 
 ## Skyblock pages
 
-Facts come from the OCG Skyblock repository (`E:\OverCrafted Games\OCG Skyblock`): its shipped configs in
+Facts come from the OCG Skyblock plugin repository: its shipped configs in
 `src/main/resources/` and the build orders at the end of each `docs/design/*.md`. Only what's built in the
 core plugin goes in; designed-but-unbuilt features stay out. Each page's opening comment names the configs
 it was written from. Until Skyblock opens, its home page says numbers may still change.
