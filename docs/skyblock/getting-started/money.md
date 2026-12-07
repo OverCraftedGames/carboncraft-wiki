@@ -3,9 +3,10 @@ icon: material/cash-multiple
 ---
 
 <!-- Sources (OCG Skyblock repo): prices.yml (base prices, buy >= 3x sell, flex settings,
-     auto-pricing), sell-wands.yml, menus/shop.yml, messages.yml (shop, sell, wand);
-     code: shop/SellCommand, shop/menu/ShopMenus, wand/SellWands, wand/WeeklyWands.
-     Checked 2026-12-03. -->
+     auto-pricing), sell-wands.yml, menus/shop.yml, messages.yml (shop, sell, wand),
+     config.yml shop.income-caps, prestige.yml (income-cap perk);
+     code: shop/SellCommand, shop/menu/ShopMenus, shop/IncomeCaps, wand/SellWands, wand/WeeklyWands.
+     Checked 2026-12-06. -->
 
 # Coins & selling
 
@@ -45,6 +46,7 @@ can only be bought, and many mob drops, meats and fish can only be sold.
 | `/sell hand` | The stack in your hand |
 | `/sell all` | Everything sellable in your inventory and hotbar (not armour you're wearing or your off hand) |
 | `/worth` | Sells nothing: shows what the item in your hand is worth |
+| `/sell limit` | Sells nothing: shows how much you and your island have earned from selling today |
 
 There's no confirmation, so check before you `/sell all`. Hover over the chat message to
 see what each item sold for.
@@ -66,6 +68,23 @@ own, by half every 6 hours. The shop shows when a price is falling or recovering
 never move.
 
 So it pays to sell a mix of things rather than one item in bulk.
+
+### Daily selling caps
+
+There's a limit on how much selling pays in full each day:
+
+| Cap | Coins a day |
+|---|---|
+| You | 50,000 |
+| Your island (all members together) | 150,000 |
+
+Once you or your island pass a cap, you can still sell, but everything pays **25%** of its
+price until the day resets at **00:00 UTC**. A sale that crosses the cap pays in full up to
+it. Every way of selling counts: the shop, `/sell` and sell wands.
+
+You get a message the first time a sale pays less each day, and `/sell limit` shows how much
+you and your island have earned and when the day resets. Each prestige level raises both
+caps by 20%.
 
 ## Sell wands
 

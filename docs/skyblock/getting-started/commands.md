@@ -29,6 +29,7 @@ icon: material/console
 | `/sell hand` | Sell the stack in your hand |
 | `/sell all` | Sell everything sellable you're carrying |
 | `/worth` | What the item in your hand sells for |
+| `/sell limit` | How much you and your island have earned from selling today, against the [daily caps](money.md#daily-selling-caps) |
 | `/weeklywand` | Claim your OCG+ [weekly sell wand](money.md#the-ocg-weekly-wand) |
 
 ## Sky Fronts

@@ -23,7 +23,7 @@ mobs and players are unaffected. (Your [settlers](../settlers/index.md) do notic
 |---|---|---|
 | **Petal Rain** | Common | Soft rain, falling cherry petals and gentle chimes |
 | **Thunderstorm** | Common | Rain, sparks, distant thunder and harmless lightning far off |
-| **Aurora** | Rare | Your sky turns to night and ribbons of green, purple and blue light wave overhead |
+| **Aurora** | Rare | Your sky turns to night and ribbons of green, purple and blue light wave in one spot near your island, the same spot for everyone on it |
 
 About 1 front in 20 is an Aurora: never more than one a day, never two days in a row, and
 always at least one a week. Aurora catches are also one rarity higher than usual.
