@@ -4,7 +4,7 @@ icon: material/console
 
 <!-- Sources (OCG Skyblock repo): plugin.yml and OCGSkyblock.java (commands and aliases),
      SkyFrontsCommand, SettlersCommand, SpiritCommand, CodexCommand, JoinCommand,
-     MinionsCommand, SellCommand, WeeklyWands. Island commands are SuperiorSkyblock2's.
+     MinionsCommand, SellCommand, WeeklyWands, LookCommand. Island commands are SuperiorSkyblock2's.
      Checked 2026-12-03. -->
 
 # Commands
@@ -50,3 +50,10 @@ icon: material/console
 | `/codex check` | What the item in your hand is, its set, and whose Codex it's in |
 | `/joinmessage` | Pick your [join message](../collecting/join-messages.md) |
 | `/joinmessage off` | Back to the normal join and leave messages |
+
+## Your game
+
+| Command | What it does |
+|---|---|
+| `/look` | Ask again whether you want the optional [Cloud Harbour look](cloud-harbour-look.md) |
+| `/look on` / `/look off` | Turn the look on or back to vanilla screens |
