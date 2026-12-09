@@ -42,7 +42,7 @@ The server can only change what you see while you're connected. To get the look 
 screen as well (a cloud sky with our staff plushies, the OCG Skyblock logo and our own splash
 lines), install the pack yourself:
 
-1. Download [the Cloud Harbour look](../downloads/ocg-skyblock-look-ff02e260.zip) (about 700 KB).
+1. Download [the Cloud Harbour look](../downloads/ocg-skyblock-look-184e0e3d.zip) (about 700 KB).
 2. In Minecraft, open **Options**, then **Resource Packs**, then **Open Pack Folder**.
 3. Move the downloaded zip into that folder. Don't unzip it.
 4. Back in Minecraft, move **OCG Skyblock: Cloud Harbour look** to the right-hand list and press **Done**.
