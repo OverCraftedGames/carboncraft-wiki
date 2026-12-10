@@ -98,7 +98,7 @@ and everything sellable inside is sold at the current price times the wand's mul
 
 | Where from | Multiplier | Uses |
 |---|---|---|
-| Credits store | 1.25× / 1.5× / 2× | 15 / 15 / 10 |
+| [Credits store](../store/credits-store.md#sell-wands) | 1.25× / 1.5× / 2× | 15 / 15 / 10 |
 | Crates | 1.25× / 1.5× / 2× | 10 / 10 / 5 |
 | OCG+ weekly wand | 1.5× | 5, 10 or 20 by tier |
 

@@ -46,8 +46,10 @@ nav:
       - skyblock/index.md
       - Getting started:
           - skyblock/getting-started/index.md
+          - Your first minutes: skyblock/getting-started/first-steps.md
           - Your island: skyblock/getting-started/your-island.md
           - Coins & selling: skyblock/getting-started/money.md
+          - Rewards mailbox: skyblock/getting-started/rewards.md
           - Commands: skyblock/getting-started/commands.md
           - Cloud Harbour look: skyblock/getting-started/cloud-harbour-look.md
       - Island Spirit:
@@ -72,10 +74,17 @@ nav:
           - skyblock/minions/index.md
           - Minion types: skyblock/minions/types.md
           - Fuel & upgrades: skyblock/minions/upgrades.md
+      - Quests: skyblock/quests/index.md
+      - Prestige: skyblock/prestige/index.md
       - Collecting:
           - skyblock/collecting/index.md
           - Collector's Codex: skyblock/collecting/codex.md
           - Join messages: skyblock/collecting/join-messages.md
+      - Ranks & store:
+          - skyblock/store/index.md
+          - Ranks & OCG+: skyblock/store/ranks.md
+          - Voting: skyblock/store/voting.md
+          - Credits store: skyblock/store/credits-store.md
 
 validation:
   anchors: warn

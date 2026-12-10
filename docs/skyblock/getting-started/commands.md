@@ -4,8 +4,10 @@ icon: material/console
 
 <!-- Sources (OCG Skyblock repo): plugin.yml and OCGSkyblock.java (commands and aliases),
      SkyFrontsCommand, SettlersCommand, SpiritCommand, CodexCommand, JoinCommand,
-     MinionsCommand, SellCommand, WeeklyWands, LookCommand. Island commands are SuperiorSkyblock2's.
-     Checked 2026-12-03. -->
+     MinionsCommand, SellCommand, WeeklyWands, LookCommand, PrestigeCommand, StoreCommand,
+     RewardsCommand, QuestCommand, OnboardingCommand. Island commands are
+     SuperiorSkyblock2's; /vote is VotingPlugin's. Checked 2026-12-03; prestige, store, rewards,
+     quests, tutorial and vote added 2026-12-10. -->
 
 # Commands
 
@@ -19,6 +21,20 @@ icon: material/console
 | `/settlers` (or `/colony`) | Your island's [settlers](../settlers/index.md) and candidates |
 | `/collector` | A new [sky collector](../sky-fronts/collector.md) if your island has none placed, or where yours is |
 | `/minions claim` | Collect [minions](../minions/index.md) returned from an island you deleted or reset |
+| `/prestige` | Where you stand for [prestige](../prestige/index.md), the next level and your keepsakes |
+
+## Getting started
+
+| Command | What it does |
+|---|---|
+| `/tutorial` | Where you are in the [first-join walk](first-steps.md) |
+| `/tutorial skip` | Skip the walk and go through the Island Gate (asks you to confirm) |
+| `/tutorial rules` | The server rules |
+| `/quests` (or `/quest`) | Your [quests](../quests/index.md): story, challenges, daily and weekly |
+| `/quests <tab>` | Straight to `story`, `challenges`, `daily` or `weekly` |
+| `/rewards` | Your [rewards mailbox](rewards.md) |
+| `/rewards claim` | Claim everything waiting in it |
+| `/vote` | The [voting](../store/voting.md) sites and when you can vote again |
 
 ## Coins
 
@@ -31,6 +47,7 @@ icon: material/console
 | `/worth` | What the item in your hand sells for |
 | `/sell limit` | How much you and your island have earned from selling today, against the [daily caps](money.md#daily-selling-caps) |
 | `/weeklywand` | Claim your OCG+ [weekly sell wand](money.md#the-ocg-weekly-wand) |
+| `/store` | The [Credits store](../store/credits-store.md) |
 
 ## Sky Fronts
 

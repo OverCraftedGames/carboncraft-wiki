@@ -4,7 +4,8 @@ title: Skyblock
 ---
 
 <!-- Sources (OCG Skyblock repo): README.md, docs/design/*.md build orders (what is built),
-     plugin.yml commands. Only systems built in the core plugin are covered. Checked 2026-12-03. -->
+     plugin.yml commands. Only systems built in the core plugin are covered. Checked 2026-12-03;
+     quests, prestige, ranks and store added 2026-12-10. -->
 
 <div class="ocg-hero" markdown>
 <img class="ocg-hero__logo" src="../assets/ocg-logo.png" alt="OCG">
@@ -27,9 +28,10 @@ can't get anywhere else.
 
 ## Getting started
 
-1. [Your island](getting-started/your-island.md): starter islands, members, upgrades and the bank
-2. [Coins & selling](getting-started/money.md): the shop, `/sell`, prices and sell wands
-3. [Commands](getting-started/commands.md): everything you can type, in one list
+1. [Your first minutes](getting-started/first-steps.md): the guided walk through Aetheria to your island
+2. [Your island](getting-started/your-island.md): starter islands, members, upgrades and the bank
+3. [Coins & selling](getting-started/money.md): the shop, `/sell`, prices and sell wands
+4. [Commands](getting-started/commands.md): everything you can type, in one list
 
 ## What makes it different
 
@@ -70,12 +72,32 @@ can't get anywhere else.
     59 little helpers that mine, farm, fight, chop and fish for your island, even while
     you're away.
 
+-   :material-script-text-outline:{ .lg .middle } **[Quests](quests/index.md)**
+
+    ---
+
+    A ten-chapter story with your spirit, island challenges, and fresh daily and weekly
+    quests.
+
+-   :material-star-shooting-outline:{ .lg .middle } **[Prestige](prestige/index.md)**
+
+    ---
+
+    Grown your spirit all the way? Start over for new island types, a title and perks that
+    last forever.
+
 </div>
 
 ## Collecting
 
 - [Collector's Codex](collecting/codex.md): register minions and plushies, finish sets for rewards
 - [Join messages](collecting/join-messages.md): your own line when you join or leave
+
+## Ranks & store
+
+- [Ranks & OCG+](store/ranks.md): what your network rank and OCG+ give you on Skyblock
+- [Voting](store/voting.md): coins and keys for voting, and the vote party
+- [Credits store](store/credits-store.md): spend Credits with `/store`
 
 ## Elsewhere
 
