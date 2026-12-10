@@ -22,7 +22,7 @@ gives you a new one if your island has none placed, or tells you where yours is.
 
 Right-click the top of a block with the collector. It needs:
 
-- a solid block to stand on, on your island and inside the border
+- a solid block to stand on, on your main island (not your [Nether or End island](../nether-end/index.md)) and inside the border
 - three free blocks above it, and open sky
 - the island's [Collector permission](../getting-started/your-island.md#members-and-permissions)
 

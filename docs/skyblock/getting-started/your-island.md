@@ -5,7 +5,8 @@ icon: material/island
 <!-- Sources (OCG Skyblock repo): docs/design/islands.md (starter islands, layout, sizes),
      economy.md (upgrade prices, set 2026-12-01), README.md (island privileges);
      config.yml minions.island-slots; code: hook/SuperiorHook (privileges), minion return
-     on island delete. Island level/tops are on hold, so not covered. Checked 2026-12-03. -->
+     on island delete. Island level/tops are on hold, so not covered. Checked 2026-12-03;
+     generator row, generator levels and the Nether/End lines updated 2026-12-09 (SKY-22). -->
 
 # Your island
 
@@ -67,7 +68,7 @@ Upgrades are bought with coins in the island upgrades menu (`/is upgrades`).
 
 | Upgrade | Level 2 | Level 3 | Level 4 | Level 5 |
 |---|---|---|---|---|
-| Ore generator rates | 1,500 | 7,500 | 37,500 | |
+| [Ore generator rates](#generator-levels) | 1,500 | 7,500 | 25,000 | 65,000 |
 | Border size | 2,500 | 11,000 | 45,000 | |
 | Members limit | 4,000 | 15,000 | 60,000 | |
 | [Minion slots](../minions/index.md#minion-slots) | 4,000 | 15,000 | 60,000 | 225,000 |
@@ -78,7 +79,14 @@ Upgrades are bought with coins in the island upgrades menu (`/is upgrades`).
 | Mob drops | 37,500 | 150,000 | 450,000 | |
 
 The [sky collector](../sky-fronts/collector.md#tiers-and-modules) has its own upgrades in
-the same menu.
+the same menu, and so do the [Nether and End gates](../nether-end/index.md#opening-the-gates).
+
+### Generator levels
+
+The ore generator has **8 levels**. Levels 6, 7 and 8 cost 140,000, 280,000 and 480,000. Each
+level adds an ore: coal, copper, redstone, lapis, iron, gold, then diamond (with deepslate from
+level 7) and emerald. The same upgrade also covers your
+[Nether and End generators](../nether-end/index.md#generators).
 
 ## The island bank
 
@@ -95,3 +103,5 @@ raises how much it can hold.
 - **Settlers** leave, and their friendship and job levels go with them.
 - **The sky collector**: a reset picks it up and owes the owner a new one; deleting the island
   removes it.
+- **Your Nether and End islands** are cleared too, and a new island starts with both gates
+  closed.

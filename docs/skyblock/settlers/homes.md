@@ -10,7 +10,8 @@ icon: material/bed
 # Homes
 
 A settler's home is an **enclosed room with a bed**. You don't mark it: any bed in a room
-that passes the checks below counts.
+that passes the checks below counts. Homes, workstations and the pantry only count on your main island,
+not on your [Nether or End island](../nether-end/index.md).
 
 ## What makes a home
 

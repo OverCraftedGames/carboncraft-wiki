@@ -67,6 +67,7 @@ nav:
           - Jobs & work: skyblock/settlers/jobs.md
           - Recipes: skyblock/settlers/recipes.md
           - Friendship: skyblock/settlers/friendship.md
+      - Nether & End: skyblock/nether-end/index.md
       - Minions:
           - skyblock/minions/index.md
           - Minion types: skyblock/minions/types.md

@@ -56,6 +56,13 @@ can't get anywhere else.
     Build cozy homes and settlers move in, take up a job, make goods and become your
     friends.
 
+-   :material-fire:{ .lg .middle } **[Nether & End](nether-end/index.md)**
+
+    ---
+
+    Grow your spirit to open your island's own Nether and End islands, each with its own
+    generator.
+
 -   :material-cube-outline:{ .lg .middle } **[Minions](minions/index.md)**
 
     ---

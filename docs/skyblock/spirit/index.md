@@ -26,7 +26,11 @@ the ground: it never blocks you and never falls off the island. Every now and th
 over to look at something you've just built or planted.
 
 When nobody from the island is home, it waits at its **favourite spot**: two blocks in front
-of the island home unless you pick another.
+of the island home unless you pick another. The favourite spot is always on the main island.
+
+It also visits your [Nether and End islands](../nether-end/index.md#your-spirit-comes-along),
+but only with the island owner: it appears beside the owner there and comes home when they
+leave.
 
 | You | It |
 |---|---|
