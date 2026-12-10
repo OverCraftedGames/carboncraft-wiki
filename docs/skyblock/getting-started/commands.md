@@ -29,6 +29,7 @@ icon: material/console
 |---|---|
 | `/tutorial` | Where you are in the [first-join walk](first-steps.md) |
 | `/tutorial skip` | Skip the walk and go through the Island Gate (asks you to confirm) |
+| `/tutorial replay` | Walk the tutorial again (no rewards), then go back where you were |
 | `/tutorial rules` | The server rules |
 | `/quests` (or `/quest`) | Your [quests](../quests/index.md): story, challenges, daily and weekly |
 | `/quests <tab>` | Straight to `story`, `challenges`, `daily` or `weekly` |

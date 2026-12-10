@@ -5,8 +5,9 @@ title: Quests
 
 <!-- Sources (OCG Skyblock repo): docs/design/quests.md (SKY-19); quests.yml (resets, recent-block
      rule, story chapters and rewards, challenge tiers and unlock-next, island life challenges,
-     daily and weekly pools and bonuses); code: quest/QuestCommand. Only the Island life challenge
-     category is written so far, so the page says more are coming. Checked 2026-12-10. -->
+     daily and weekly pools and bonuses); code: quest/QuestCommand. Updated 2026-12-10 for the
+     launch challenge list (7 categories, 110 challenges) and the bigger daily (17) and weekly (14)
+     pools, as loaded on live. -->
 
 # Quests
 
@@ -57,19 +58,23 @@ Challenges belong to the **island**: everything any member does counts. Each one
 once per island, and everyone who was a member when it was finished can claim its reward
 once, whenever they like (even after leaving).
 
-They come in four tiers: **Novice**, **Adept**, **Expert** and **Master**. Finish 3
-challenges in a tier to open the next one. Finishing a whole tier gives a tier reward too:
+There are about **110 challenges** in seven categories: **Farming**, **Mining**,
+**Foraging**, **Fishing**, **Combat**, **Building** and **Island life** (all about your
+spirit: petting it, bringing offerings and growing it through every stage and form).
 
-| Tier | Tier reward |
-|---|---|
-| Novice | 1,000 coins, 25 warmth |
-| Adept | 2,500 coins, 50 warmth |
-| Expert | 5,000 coins, a random plushie |
-| Master | 10,000 coins, a random plushie |
+Each category has four tiers: **Novice**, **Adept**, **Expert** and **Master**. Finish 3
+challenges in a tier to open the next one. Every challenge pays coins (more in higher tiers),
+and finishing a whole tier gives a tier reward too:
 
-The first category is **Island life**, all about your spirit: petting it, bringing offerings
-and growing it through every stage and form. More categories (farming, mining, foraging,
-fishing, combat and building) are on the way.
+| Tier | Tier reward (most categories) | Island life |
+|---|---|---|
+| Novice | 1,500 coins and a tier I minion for that kind of work | 1,000 coins, 25 warmth |
+| Adept | 3,000 coins and another minion | 2,500 coins, 50 warmth |
+| Expert | 6,000 coins, a minion and a random plushie | 5,000 coins, a random plushie |
+| Master | 12,000 coins, a minion and a Vote Key | 10,000 coins, a random plushie |
+
+A few tiers swap the minion for something else: Mining's Adept tier adds an auto smelter,
+Fishing's Adept tier gives minion fuel, and Building gives flower pots, a bed and plushies.
 
 ## Daily and weekly quests
 
@@ -85,19 +90,36 @@ Unfinished quests are simply replaced: no streaks to lose.
 | Pet your island's spirit | 150 coins |
 | Give your spirit 3 offerings | 250 coins |
 | Pet another island's spirit | 250 coins |
+| Harvest 64 wheat, or 64 sugar cane | 300 coins |
+| Craft 16 bread | 300 coins |
+| Sell items worth 1,500 coins | 300 coins |
 | Place 40 decor blocks | 350 coins |
+| Place 200 blocks | 350 coins |
 | Collect from or refuel your minions 10 times | 350 coins |
+| Chop 64 logs | 350 coins |
+| Smelt 16 iron ingots | 350 coins |
 | Harvest 128 grown crops | 400 coins |
 | Mine 256 blocks | 400 coins |
 | Catch 15 fish | 400 coins |
+| Defeat 25 mobs | 400 coins |
+| Be on your island when a [Sky Front](../sky-fronts/index.md) ends | 400 coins |
 
 | Weekly quest | Reward |
 |---|---|
 | Pet your spirit 5 times (once a day each) | 1,500 coins |
 | Give spirits 20 offerings | 2,000 coins |
 | Visit 5 other islands | 2,000 coins |
+| Have 3 visitors come to your island | 2,500 coins |
+| Place 300 decor blocks | 2,500 coins |
 | Harvest 1,000 grown crops | 3,000 coins |
+| Hand in 256 wheat | 3,000 coins |
 | Mine 2,000 blocks | 3,000 coins |
+| Chop 1,000 logs | 3,000 coins |
+| Catch 100 fish or treasures | 3,000 coins |
+| Defeat 300 mobs | 3,000 coins |
+| Place 3,000 blocks | 3,000 coins |
+| Sell items worth 15,000 coins | 3,000 coins |
+| Catch 5 things in your [sky collector](../sky-fronts/collector.md) during fronts | 3,500 coins |
 
 Every finished quest also gives a **bonus**: usually extra coins or spirit warmth, and now
 and then a plushie (or, on a weekly quest, a Vote Key).

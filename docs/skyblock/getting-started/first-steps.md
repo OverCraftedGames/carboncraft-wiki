@@ -2,41 +2,54 @@
 icon: material/walk
 ---
 
-<!-- Sources (OCG Skyblock repo): docs/design/onboarding.md (SKY-20); onboarding.yml (guide
-     order, tasks, rules book, rewards); code: onboarding/*. Guide names and lines are still
-     placeholders, so the page names the places, not the guides. Checked 2026-12-10. -->
+<!-- Sources (OCG Skyblock repo): docs/design/onboarding.md (SKY-20, incl. "The tutorial island"
+     2026-12-09); onboarding.yml (island, guide order, tasks, rules book, rewards, create-command
+     and the island-name pop-up); SS2 config.yml island-names.required-for-creation true (live).
+     Updated 2026-12-10 for the tutorial island. -->
 
 # Your first minutes
 
-The first time you join OCG Skyblock, you arrive in **Aetheria**, the spawn town, and a short
-guided walk shows you around before you make your island. A green bar at the top of the
-screen shows who to visit next and how far along you are.
+The first time you join OCG Skyblock, you arrive on the **tutorial island**, a little floating
+island of its own, and a short guided walk shows you around before you make your island. A
+green bar at the top of the screen shows who to visit next and how far along you are, and a
+trail of particles along the ground points the way.
 
-1. **The Pond.** The Meadow Spirit welcomes you. Ask it where to start.
-2. **The Market.** A guide shows you the [shop](money.md#the-shop) (open `/shop`) and how
-   selling works.
-3. **The Hall.** One guide shows you the [sky forecast](../sky-fronts/index.md#the-forecast)
-   (open `/forecast`), and another shows you [voting](../store/voting.md) (open `/vote`), plus
-   `/daily` and `/quests`.
-4. **The Island Gate.** The Meadow Spirit asks you to read the server rules and agree to them.
+1. **The Pond.** The Meadow Spirit welcomes you and tells you what Skyblock is about.
+2. **The Weather Tower.** The Forecast keeper shows you [Sky Fronts](../sky-fronts/index.md)
+   and the [forecast](../sky-fronts/index.md#the-forecast) (open `/forecast`).
+3. **The Crier's Square.** The Town crier tells you about [voting](../store/voting.md) (open
+   `/vote`), `/daily`, ranks and [quests](../quests/index.md).
+4. **Fern's farm stall.** Farmer Fern shows you the [shop](money.md#the-shop) (open `/shop`)
+   and how selling works.
+5. **The Island Gate.** The Meadow Spirit asks you to read the server rules and agree to them.
 
-You can visit the Market and the Hall in any order, and running the command each guide asks
-for works from anywhere. All three need to be done before the gate.
+You can visit the Weather Tower, the Crier's Square and Fern's stall in any order, and running
+the command each guide asks for works from anywhere. All three need to be done before the gate.
 
-When you walk through the gate, you pick your [starter island](your-island.md#starter-islands)
-and you're taken there. If you already have one, you go home.
+Nobody gets hurt or hungry on the tutorial island, and if you fall off, the Meadow Spirit
+catches you and puts you back at the dock.
 
-## Your reward
+## Through the gate
+
+Step into the balloon's basket at the Island Gate. You'll be asked to **name your island**, then
+you pick your [starter island](your-island.md#starter-islands) and you're taken there. If you
+already have one (say a friend invited you), you go home instead.
 
 Finishing the walk gives you **500 coins and a random plushie**. If your inventory is full,
-they wait in your [/rewards mailbox](rewards.md).
+they wait in your [/rewards mailbox](rewards.md). Then your spirit's first
+[story chapter](../quests/index.md#story) begins on your island.
 
-Then your spirit's first [story chapter](../quests/index.md#story) begins on your island.
+## Leaving early
 
-## Skipping
+If you log off part way, you're back on the tutorial island next time, right where you left
+off. Teleporting away (`/spawn`, `/is`, `/home` and so on) doesn't work during the tutorial:
+skipping is the way out.
+
+## Skipping and replaying
 
 Every guide offers **[Skip the tutorial]**, or type `/tutorial skip`. You'll be asked to
-confirm, then sent through the gate. Skipping gives no reward.
+confirm, then sent straight to your island. Skipping gives no reward.
 
-Want to see it again? Talk to the Meadow Spirit at the Pond for a replay (no reward the second
-time). `/tutorial rules` shows the rules book any time.
+Want to see it again? `/tutorial replay` (or talking to the Meadow Spirit at the Pond) takes you
+back for the walk, and afterwards you're put back where you were. Replays give no reward.
+`/tutorial rules` shows the rules book any time.

@@ -28,7 +28,7 @@ can't get anywhere else.
 
 ## Getting started
 
-1. [Your first minutes](getting-started/first-steps.md): the guided walk through Aetheria to your island
+1. [Your first minutes](getting-started/first-steps.md): the guided walk around the tutorial island to your own
 2. [Your island](getting-started/your-island.md): starter islands, members, upgrades and the bank
 3. [Coins & selling](getting-started/money.md): the shop, `/sell`, prices and sell wands
 4. [Commands](getting-started/commands.md): everything you can type, in one list
