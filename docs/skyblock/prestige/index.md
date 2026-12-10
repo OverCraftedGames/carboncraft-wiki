@@ -4,9 +4,10 @@ icon: material/star-shooting-outline
 
 <!-- Sources (OCG Skyblock repo): docs/design/prestige.md; prestige.yml (requirements, confirm
      word, wipe, mailbox-keep-sources, lineages, levels, perks, special-islands), menus/prestige.yml,
-     messages.yml prestige.*; code: prestige/Prestige, PrestigeRun, PrestigeMenus.
-     Island schematics checked on the live server (SS2 schematics/). Wipe commands for vaults,
-     the auction house and quests are empty, so those aren't listed as wiped. Checked 2026-12-10. -->
+     messages.yml prestige.*; code: prestige/Prestige, PrestigeRun, PrestigeMenus, hook/PlayerVaultsHook.
+     Island schematics checked on the live server (SS2 schematics/). Vaults (wipe.vaults) and the
+     Auction House (wipe.commands: ah admin clear <player> false true) are wiped; quests aren't
+     (decided 2026-12-10). Checked 2026-12-10. -->
 
 # Prestige
 
@@ -31,15 +32,21 @@ The menu shows a checklist with both. Until you tick them, the prestige button s
 |---|---|
 | Your inventory, armour and off hand | Your prestige level and every island type you've unlocked |
 | Your ender chest | Your [Codex](../collecting/codex.md) and its trophies |
-| Your experience | Chat tags, [join messages](../collecting/join-messages.md) and other cosmetics |
-| All your coins (you start again from 0) | Your Credits |
-| Your friendships with [settlers](../settlers/friendship.md) | Anything you bought in the [Credits store](../store/credits-store.md) (see below) |
-| What's in your [/rewards mailbox](../getting-started/rewards.md), apart from store parcels | Your [minions](../minions/index.md), as tier I items |
-| Your place on the island | A keepsake of your spirit |
+| Your [player vaults](../store/ranks.md#island-and-convenience-perks) (`/pv`) | Your [quests](../quests/index.md) and their progress |
+| Your Auction House listings, and items waiting to be collected there | Chat tags, [join messages](../collecting/join-messages.md) and other cosmetics |
+| Your experience | Your Credits |
+| All your coins (you start again from 0) | Anything you bought in the [Credits store](../store/credits-store.md) (see below) |
+| Your friendships with [settlers](../settlers/friendship.md) | Your [minions](../minions/index.md), as tier I items |
+| What's in your [/rewards mailbox](../getting-started/rewards.md), apart from store parcels | A keepsake of your spirit |
+| Your place on the island | |
 
-**Store purchases come back.** Items from the Credits store you were carrying or had in your
-ender chest are mailed to `/rewards` after the prestige, and unclaimed store parcels stay in
-the mailbox. Things you've used up (spent wand uses, for example) don't come back.
+**Store purchases come back.** Items from the Credits store in your inventory, ender chest or
+vaults are mailed to `/rewards` after the prestige, and unclaimed store parcels stay in the
+mailbox. Things you've used up (spent wand uses, for example) don't come back.
+
+!!! warning "Take store items off the Auction House first"
+    Your Auction House listings are deleted when you prestige, **store items included**, and
+    they don't come back. Anyone bidding on your listings gets their coins back.
 
 **Minions come back as tier I.** Every minion you placed is returned as a tier I item, without
 its upgrades or what it was storing.
@@ -62,7 +69,8 @@ together.
 3. Click **Confirm**, then type **`PRESTIGE`** (in capitals) and click **Prestige**.
 
 If you type anything else, nothing happens. Before anything is taken, a safety copy of what
-you're giving up is saved for 30 days, so if something goes wrong, staff can put it back.
+you're giving up (apart from Auction House listings) is saved for 30 days, so if something goes
+wrong, staff can put it back.
 
 Everyone on the server sees that you've prestiged, and a couple of seconds later the island
 menu opens so you can pick your new island.
