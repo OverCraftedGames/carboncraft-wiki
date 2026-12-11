@@ -4,7 +4,7 @@ icon: material/message-badge-outline
 
 <!-- Sources (OCG Skyblock repo): join-messages.yml (sets, prices, earned conditions, rank sets,
      collection milestones, rejoin guard 5 s); store.yml (join-messages page); code: join/JoinCommand.
-     Checked 2026-12-03; rank sets, the Credits store and collection milestones added 2026-12-10. -->
+     Checked 2026-12-03; rank sets, the Credits store, collection and island milestones added 2026-12-10. -->
 
 # Join messages
 
@@ -44,6 +44,18 @@ Every [rank](../store/ranks.md) has its own set, and you keep the sets of the ra
 | Sky Baron | Reach island level 1,000 |
 | Curator | Finish 5 [Codex](codex.md) sets |
 
+## Your island
+
+These come from your island's progress, so everyone on the island earns them, and they unlock
+the moment you get there.
+
+| [Island Spirit](../spirit/index.md) | [Settlers](../settlers/index.md) | [Sky Fronts](../sky-fronts/index.md) witnessed |
+|---|---|---|
+| Sprite: Sprite Friend | A settler at job level 5: Skilled Hands | 25 fronts: Cloud Watcher |
+| Kindred: Kindred Spirit | A settler at the top level: Master's Workshop | 100 fronts: Storm Chaser |
+| Guardian: Guardian's Ward | Every settler home filled at the top level: Thriving Village | 250 fronts: Sky Sage |
+| Elder: Elder's Chosen | | 5 Auroras: Aurora Witness |
+
 ## Collection
 
 These grow grander the more you collect, and unlock the moment you get there.
@@ -57,6 +69,6 @@ These grow grander the more you collect, and unlock the moment you get there.
 | | Every plushie: Keeper of Every Plushie | 50: Living Legend |
 | | | Every heirloom: Keeper of Every Heirloom |
 
-Earned and collection sets unlock on their own. Locked ones say how close you are.
+Earned, island and collection sets unlock on their own. Locked ones say how close you are.
 
 If you leave and rejoin within a few seconds, you get the normal message, so nobody is spammed.
