@@ -6,8 +6,8 @@ icon: material/console
      SkyFrontsCommand, SettlersCommand, SpiritCommand, CodexCommand, JoinCommand,
      MinionsCommand, SellCommand, WeeklyWands, LookCommand, PrestigeCommand, StoreCommand,
      RewardsCommand, QuestCommand, OnboardingCommand. Island commands are
-     SuperiorSkyblock2's; /vote is VotingPlugin's. Checked 2026-12-03; prestige, store, rewards,
-     quests, tutorial and vote added 2026-12-10. -->
+     SuperiorSkyblock2's. Checked 2026-12-03; prestige, store, rewards, quests, tutorial and vote
+     added 2026-12-10; /vote is our own menu since SKY-24 (vote/VoteCommand). -->
 
 # Commands
 
@@ -19,6 +19,7 @@ icon: material/console
 | `/is upgrades` | Island upgrades, including the sky collector's |
 | `/spirit` | Your [Island Spirit](../spirit/index.md)'s menu, from anywhere |
 | `/settlers` (or `/colony`) | Your island's [settlers](../settlers/index.md) and candidates |
+| `/settlers tutorial` | Repeat the [Settling in](../settlers/index.md#settling-in) step you're on, or a recap |
 | `/collector` | A new [sky collector](../sky-fronts/collector.md) if your island has none placed, or where yours is |
 | `/minions claim` | Collect [minions](../minions/index.md) returned from an island you deleted or reset |
 | `/prestige` | Where you stand for [prestige](../prestige/index.md), the next level and your keepsakes |
@@ -35,7 +36,7 @@ icon: material/console
 | `/quests <tab>` | Straight to `story`, `challenges`, `daily` or `weekly` |
 | `/rewards` | Your [rewards mailbox](rewards.md) |
 | `/rewards claim` | Claim everything waiting in it |
-| `/vote` | The [voting](../store/voting.md) sites and when you can vote again |
+| `/vote` | The [vote menu](../store/voting.md#the-vote-menu): sites, today's keys, milestones, vote party and top voters |
 
 ## Coins
 

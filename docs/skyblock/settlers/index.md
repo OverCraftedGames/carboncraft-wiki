@@ -5,7 +5,8 @@ title: Settlers
 
 <!-- Sources (OCG Skyblock repo): docs/design/settlers.md (steps 1-10 built); settlers.yml
      (cap 1/2/3 at wisp/kindred/elder; arrival: first 10 min, every 10 min, max 3 waiting,
-     send-on cooldown 60 min); menus/settlers.yml; messages.yml settlers.*. Checked 2026-12-03. -->
+     send-on cooldown 60 min); menus/settlers.yml; messages.yml settlers.*. Checked 2026-12-03. "Settling in" from settlers.md
+     step 11 and SettlersCommand (/settlers tutorial), 2026-12-10. -->
 
 # Settlers
 
@@ -54,6 +55,23 @@ Click a candidate (or their icon in `/settlers`) to meet them:
 Both need the island's
 [Manage Settlers permission](../getting-started/your-island.md#members-and-permissions).
 Candidates wait as long as you like.
+
+### Settling in
+
+The first time a candidate is waiting on your island while you're there, they talk you through
+it, and then the settler who moves in takes over. A bar at the top of the screen shows the step:
+
+1. **Meet** the candidate: right-click them.
+2. **Invite** one in, or wait to see who else turns up.
+3. **Workstation:** pick your new settler's workstation from their menu.
+4. **Pantry:** set your colony's [pantry](needs.md#the-pantry) in `/settlers` (skipped if you
+   already have one).
+5. **Friendship:** give them a [gift](friendship.md), or choose **Later**.
+
+Each line has **Tell me more** and **Skip** in chat. Only you see the lines. If you can't manage
+settlers on that island, they'll suggest asking the owner, and the walkthrough moves on when
+someone does the step. You get it once, even if your island already has settlers.
+`/settlers tutorial` repeats the current step, or gives you a short recap once you're done.
 
 ## A settler's day
 

@@ -7,7 +7,7 @@ title: Quests
      rule, story chapters and rewards, challenge tiers and unlock-next, island life challenges,
      daily and weekly pools and bonuses); code: quest/QuestCommand. Updated 2026-12-10 for the
      launch challenge list (7 categories, 110 challenges) and the bigger daily (17) and weekly (14)
-     pools, as loaded on live. -->
+     pools, as loaded on live. Challenge coins shared between members since 2026-12-10 (SKY-29). -->
 
 # Quests
 
@@ -57,6 +57,10 @@ make your first sale, welcome a [settler](../settlers/index.md), catch something
 Challenges belong to the **island**: everything any member does counts. Each one is finished
 once per island, and everyone who was a member when it was finished can claim its reward
 once, whenever they like (even after leaving).
+
+**Coins are shared.** A challenge's coins (and a tier's) are split evenly between everyone who
+can claim it, so on a 3-member island each claim pays a third. Everything else (minions, keys,
+plushies, warmth) goes whole to each member. On a solo island you get the full amount.
 
 There are about **110 challenges** in seven categories: **Farming**, **Mining**,
 **Foraging**, **Fishing**, **Combat**, **Building** and **Island life** (all about your

@@ -79,6 +79,7 @@ nav:
       - Collecting:
           - skyblock/collecting/index.md
           - Collector's Codex: skyblock/collecting/codex.md
+          - Heirlooms: skyblock/collecting/heirlooms.md
           - Join messages: skyblock/collecting/join-messages.md
       - Ranks & store:
           - skyblock/store/index.md

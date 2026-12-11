@@ -35,7 +35,7 @@ The menu shows a checklist with both. Until you tick them, the prestige button s
 | Your [player vaults](../store/ranks.md#island-and-convenience-perks) (`/pv`) | Your [quests](../quests/index.md) and their progress |
 | Your Auction House listings, and items waiting to be collected there | Chat tags, [join messages](../collecting/join-messages.md) and other cosmetics |
 | Your experience | Your Credits |
-| All your coins (you start again from 0) | Anything you bought in the [Credits store](../store/credits-store.md) (see below) |
+| All your coins (you start again with 100, like a new player) | Anything you bought in the [Credits store](../store/credits-store.md) (see below) |
 | Your friendships with [settlers](../settlers/friendship.md) | Your [minions](../minions/index.md), as tier I items |
 | What's in your [/rewards mailbox](../getting-started/rewards.md), apart from store parcels | A keepsake of your spirit |
 | Your place on the island | |

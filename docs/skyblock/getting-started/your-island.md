@@ -6,7 +6,8 @@ icon: material/island
      economy.md (upgrade prices, set 2026-12-01), README.md (island privileges);
      config.yml minions.island-slots; code: hook/SuperiorHook (privileges), minion return
      on island delete. Island level/tops are on hold, so not covered. Checked 2026-12-03;
-     generator row, generator levels and the Nether/End lines updated 2026-12-09 (SKY-22). -->
+     generator row, generator levels and the Nether/End lines updated 2026-12-09 (SKY-22);
+     PvP from islands.md "PvP" and the live SS2 settings menu, 2026-12-10. -->
 
 # Your island
 
@@ -61,6 +62,17 @@ permissions menu.
 
 Anyone can pet the spirit or leave it a gift, and any member can chat with settlers and give
 them gifts.
+
+## PvP
+
+There's **no PvP on islands**. Nobody can hurt another player anywhere in the island worlds,
+Nether and End included. That counts hitting, arrows and thrown items, potion clouds, TNT,
+tamed pets and setting someone on fire.
+
+If your island wants to spar, the **owner** can switch on **Member PvP** in `/is settings`.
+While it's on, your island's own members can fight each other while they're on your island.
+Visitors and co-ops still can't hit anyone or be hit. Only the owner can switch it, and every
+member online is told when it changes.
 
 ## Island upgrades
 
