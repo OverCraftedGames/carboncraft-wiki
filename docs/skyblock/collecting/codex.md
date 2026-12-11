@@ -4,7 +4,8 @@ icon: material/book-open-page-variant
 
 <!-- Sources (OCG Skyblock repo): codex.yml (categories, sets, rewards), messages.yml
      codex.*; code: codex/CodexCommand. Items and Tags categories are empty for now and
-     set trophies aren't made yet, so neither is covered. Checked 2026-12-03. -->
+     set trophies aren't made yet, so neither is covered. Checked 2026-12-03. Collection milestone join
+     messages (join-messages.yml group: collection) replaced per-set ones on 2026-12-10. -->
 
 # Collector's Codex
 
@@ -38,8 +39,30 @@ Different poses of the same plushie count as one. Plushies turn up as rare
 
 The first time you finish a set:
 
-- you get a [join message](join-messages.md) named after it
 - the whole server is told
 - your [Island Spirit](../spirit/traits.md) earns the **Collector's glint** trait
 
-Finish five sets and you also earn the **Curator** join message.
+Finish five sets and you also earn the **Curator** [join message](join-messages.md).
+
+## Collection milestones
+
+The more you register, the grander your [join message](join-messages.md) gets. Each one unlocks
+the moment you reach it:
+
+| Minions registered | Join message |
+|---|---|
+| 15 | Foreman |
+| 30 | Overseer |
+| 45 | Workshop Master |
+| Every minion | Minion Mogul |
+
+| Plushies registered | Join message |
+|---|---|
+| 25 | Cuddle Keeper |
+| 50 | Plush Collector |
+| 75 | Shelf Curator |
+| 100 | Plushie Patron |
+| Every plushie | Keeper of Every Plushie |
+
+"Every" means every one in the Codex at the time, so if new minions or plushies arrive, there's
+more to collect for that last one. [Heirlooms](heirlooms.md) have their own ladder.

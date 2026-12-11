@@ -74,6 +74,10 @@ A tier is recorded when you upgrade an heirloom on the Bench, or when you regist
 `/codex register`. Like other Codex items, an heirloom counts for the first player who
 registers it. Your record is **kept forever**, even if you salvage, trade or lose the item.
 
+Taking heirlooms to T3 earns [join messages](join-messages.md#collection): **Heirloom Bearer**
+at 1, then **Heirloom Keeper** (5), **Heirloom Warden** (10), **Legend Collector** (25),
+**Living Legend** (50) and **Keeper of Every Heirloom** for all of them.
+
 ## At spawn
 
 Heirlooms don't work at spawn: their enchants and perks switch off there and come back when you
