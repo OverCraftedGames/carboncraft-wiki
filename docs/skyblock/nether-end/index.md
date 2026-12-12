@@ -8,7 +8,7 @@ icon: material/fire
      300,000), generator-rates nether / the_end, modules/generators match-generator-world false;
      prices.yml blue_ice buy 350; tools/islands/special nether_starter.py / end_starter.py (layout,
      chest kits); code: dimension/Dimensions, spirit/SpiritVisits, settler HomeListener + Picks,
-     skyfront Collectors + FrontVisuals. Checked 2026-12-09. -->
+     skyfront Collectors + FrontVisuals. Checked 2026-12-09. Checked against live 2026-12-12. -->
 
 # Nether & End
 

@@ -6,7 +6,7 @@ title: Island Spirit
 <!-- Sources (OCG Skyblock repo): docs/design/island-spirit.md; spirit.yml (names,
      movement, dormancy, rename rules), spirit-voice.yml (voice settings, ranges),
      spirit-blessings.yml (effects setting), menus/spirit.yml, messages.yml spirit.*;
-     code: spirit/SpiritCommand, SpiritCare, SpiritMenus. Checked 2026-12-03. -->
+     code: spirit/SpiritCommand, SpiritCare, SpiritMenus. Checked 2026-12-03. Checked against live 2026-12-12. -->
 
 # Island Spirit
 
@@ -44,6 +44,7 @@ leave.
   and offerings today
 - **Offering slot**: give it something. See [Offerings](offerings.md)
 - **Forms**, **Traits** and **Blessings**: see [Forms & blessings](forms.md) and [Traits](traits.md)
+- **Name Style**: show its name in a colour, a gradient or a shimmer. Styles come with ranks
 - **Rename**: type a new name in chat (up to 24 characters), `reset` for the default or
   `cancel`
 - **Favourite spot**: left-click to set it where you're standing (and the way you're facing),

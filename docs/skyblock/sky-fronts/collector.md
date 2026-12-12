@@ -5,7 +5,7 @@ icon: material/weather-windy
 <!-- Sources (OCG Skyblock repo): sky-fronts.yml collector (tiers: storage 3/5/7/9/12,
      luck 0-4; module levels; luck 0-6 odds 80/16/3.5/0.5 to 55/30/12/3; catching every
      30 s, x2 at peak; offline-share 0.5); menus/collector.yml; messages.yml collector.*;
-     code: skyfront/CatchRoller, SkyFrontsConfig. Upgrade prices are SS2 config, not in
+     code: skyfront/CatchRoller, SkyFrontsConfig. Checked against live 2026-12-12. Upgrade prices are SS2 config, not in
      the repo, so not listed. Checked 2026-12-03. -->
 
 # The sky collector
@@ -97,4 +97,5 @@ Click the collector to open it:
 - its tier and storage, and the catch (click a stack to take it, or **Collect all**)
 - each module's level and your odds with it, or that it isn't installed yet
 - the next front, and whether your collector catches it
+- a button to switch the collector's look (the Prism and Radiant ranks unlock new ones)
 - a button to the island upgrades

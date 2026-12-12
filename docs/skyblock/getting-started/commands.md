@@ -7,7 +7,7 @@ icon: material/console
      MinionsCommand, SellCommand, WeeklyWands, LookCommand, PrestigeCommand, StoreCommand,
      RewardsCommand, QuestCommand, OnboardingCommand. Island commands are
      SuperiorSkyblock2's. Checked 2026-12-03; prestige, store, rewards, quests, tutorial and vote
-     added 2026-12-10; /vote is our own menu since SKY-24 (vote/VoteCommand). -->
+     added 2026-12-10; /vote is our own menu since SKY-24 (vote/VoteCommand). Heirloom and quest reroll added, checked against live 2026-12-12. -->
 
 # Commands
 
@@ -34,6 +34,7 @@ icon: material/console
 | `/tutorial rules` | The server rules |
 | `/quests` (or `/quest`) | Your [quests](../quests/index.md): story, challenges, daily and weekly |
 | `/quests <tab>` | Straight to `story`, `challenges`, `daily` or `weekly` |
+| `/quests reroll daily\|weekly <number>` | Swap one daily or weekly quest by typing, instead of right-clicking it |
 | `/rewards` | Your [rewards mailbox](rewards.md) |
 | `/rewards claim` | Claim everything waiting in it |
 | `/vote` | The [vote menu](../store/voting.md#the-vote-menu): sites, today's keys, milestones, vote party and top voters |
@@ -67,6 +68,8 @@ icon: material/console
 | `/codex` (or `/collection`) | The [Collector's Codex](../collecting/codex.md) |
 | `/codex register` | Register every new collectible you're carrying |
 | `/codex check` | What the item in your hand is, its set, and whose Codex it's in |
+| `/heirloom` (or `/heirlooms`) | The [Heirloom Bench](../collecting/heirlooms.md) |
+| `/heirloom codex` | The heirlooms page of the Codex |
 | `/joinmessage` | Pick your [join message](../collecting/join-messages.md) |
 | `/joinmessage off` | Back to the normal join and leave messages |
 

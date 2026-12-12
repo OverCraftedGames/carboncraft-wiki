@@ -4,7 +4,7 @@ icon: material/format-list-bulleted
 
 <!-- Sources (OCG Skyblock repo): minions/mining.yml, farming.yml, combat.yml,
      foraging.yml, fishing.yml (interval-multiplier, drops); config.yml base tier
-     intervals 80/70/60/48/38 s. Times are before fuel. Checked 2026-12-03. -->
+     intervals 80/70/60/48/38 s. Times are before fuel. Checked 2026-12-03. Checked against live 2026-12-12. -->
 
 # Minion types
 

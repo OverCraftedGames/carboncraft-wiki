@@ -4,7 +4,7 @@ icon: material/fire
 
 <!-- Sources (OCG Skyblock repo): minion-upgrades.yml (fuels, auto-smelter, compactor),
      config.yml minions.upgrade-slots (2), prices.yml minion-supplies (900 / 6,000 / 6,000).
-     Checked 2026-12-03. -->
+     Checked 2026-12-03. Checked against live 2026-12-12. -->
 
 # Fuel & upgrades
 

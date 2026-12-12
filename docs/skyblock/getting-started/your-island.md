@@ -7,7 +7,7 @@ icon: material/island
      config.yml minions.island-slots; code: hook/SuperiorHook (privileges), minion return
      on island delete. Island level/tops are on hold, so not covered. Checked 2026-12-03;
      generator row, generator levels and the Nether/End lines updated 2026-12-09 (SKY-22);
-     PvP from islands.md "PvP" and the live SS2 settings menu, 2026-12-10. -->
+     PvP from islands.md "PvP" and the live SS2 settings menu, 2026-12-10. Checked against live 2026-12-12. -->
 
 # Your island
 
@@ -103,8 +103,8 @@ level 7) and emerald. The same upgrade also covers your
 ## The island bank
 
 Every island has a shared bank for coins. Which roles can deposit and withdraw is set in the
-permissions menu, and the bank keeps a log of every transaction. The **bank limit** upgrade
-raises how much it can hold.
+permissions menu, and the bank keeps a log of every transaction. There is no limit on how
+much it can hold.
 
 ## Deleting or resetting your island
 

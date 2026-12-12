@@ -4,7 +4,7 @@ title: Skyblock
 ---
 
 <!-- Sources (OCG Skyblock repo): README.md, docs/design/*.md build orders (what is built),
-     plugin.yml commands. Only systems built in the core plugin are covered. Checked 2026-12-03;
+     plugin.yml commands. Only systems built in the core plugin are covered. Checked 2026-12-03; checked against live 2026-12-12;
      quests, prestige, ranks and store added 2026-12-10. -->
 
 <div class="ocg-hero" markdown>
@@ -69,7 +69,7 @@ can't get anywhere else.
 
     ---
 
-    59 little helpers that mine, farm, fight, chop and fish for your island, even while
+    61 little helpers that mine, farm, fight, chop and fish for your island, even while
     you're away.
 
 -   :material-script-text-outline:{ .lg .middle } **[Quests](quests/index.md)**

@@ -5,13 +5,13 @@ title: Minions
 
 <!-- Sources (OCG Skyblock repo): docs/design/minions.md; config.yml minions (tiers,
      island-slots 5/7/9/12/15, catch-up 12 h, notify 5 min); menus/minion.yml;
-     messages.yml minion.*; settlers.yml (Smith boost). Checked 2026-12-03. -->
+     messages.yml minion.*; settlers.yml (Smith boost). Checked 2026-12-03. Checked against live 2026-12-12. -->
 
 # Minions
 
 Minions are little hopping cubes that work for your island. Each one is made of the block it
 produces, with eyes and a name tag, and it gathers into its own storage: nothing in the world
-is broken and no mobs spawn. There are [59 kinds](types.md) across mining, farming, combat,
+is broken and no mobs spawn. There are [61 kinds](types.md) across mining, farming, combat,
 foraging and fishing.
 
 Minions belong to the **island**, not to whoever placed them. If the owner changes or a member

@@ -6,7 +6,7 @@ icon: material/cash-multiple
      auto-pricing), sell-wands.yml, menus/shop.yml, messages.yml (shop, sell, wand),
      config.yml shop.income-caps, prestige.yml (income-cap perk);
      code: shop/SellCommand, shop/menu/ShopMenus, shop/IncomeCaps, wand/SellWands, wand/WeeklyWands.
-     Checked 2026-12-06. -->
+     Checked 2026-12-06; checked against live 2026-12-12. -->
 
 # Coins & selling
 
@@ -18,10 +18,10 @@ Big amounts are shortened: 1.2k, 3.4M and so on.
 
 ## The shop
 
-`/shop` opens the shop from anywhere. It has 11 categories:
+`/shop` opens the shop from anywhere. It has 12 categories:
 
 Stone and Earth · Ores and Minerals · Crops · Wood and Plants · Animal Products · Mob Drops ·
-Fishing · Nether and End · Building Blocks · Tools and Gear · Minion Supplies
+Fishing · Nether and End · Sky Front Finds · Building Blocks · Tools and Gear · Minion Supplies
 
 Open one directly with `/shop <category>`, for example `/shop crops` or
 `/shop minion-supplies`.
@@ -37,7 +37,7 @@ Each item shows its buy price (each and per 64) and its sell price right now. A 
 goes through if it all fits in your inventory.
 
 Buying always costs at least three times the sell price. Tools and Gear and Minion Supplies
-can only be bought, and many mob drops, meats and fish can only be sold.
+can only be bought, and Sky Front Finds, many mob drops, meats and fish can only be sold.
 
 ## Selling
 
@@ -57,8 +57,10 @@ If every ingredient of an item can be sold, the item sells for what its ingredie
 worth: an iron block sells for nine iron ingots. Smelted items are worth 10% more than what
 went in. Tools and armour never get a price this way.
 
-Things that come from [Sky Fronts](../sky-fronts/index.md) and [settlers](../settlers/index.md)
-can't be sold to the shop, but you can trade them with other players.
+A few plain things the sky collector catches (experience bottles, breeze rods, oxidized copper,
+echo shards and trial keys) sell in the **Sky Front Finds** category. Everything else from
+[Sky Fronts](../sky-fronts/index.md) and [settlers](../settlers/index.md) can't be sold to the
+shop, but you can trade it with other players.
 
 ### Sell prices move
 
