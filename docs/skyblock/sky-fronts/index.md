@@ -5,13 +5,15 @@ title: Sky Fronts
 
 <!-- Sources (OCG Skyblock repo): docs/design/sky-fronts.md; sky-fronts.yml (schedule:
      4-6 a day, 10-15 min, 90 min gap, 2 days planned, rare rules; phases 20/60/20;
-     weights 9.5/9.5/1; warnings 10 and 1 min; effects 35% on Reduced; board);
-     menus/forecast.yml; messages.yml fronts.*. Checked 2026-12-03. -->
+     weights 4.75 x4 common, 0.5 x2 rare; warnings 10 and 1 min; effects 35% on Reduced; board);
+     menus/forecast.yml; messages.yml fronts.*; settlers.yml fronts. Checked 2026-12-03;
+     Frost, Mist and Meteor Shower added 2026-12-14. -->
 
 # Sky Fronts
 
 A few times a day, a **Sky Front** rolls across the whole server: a shower of petals, a
-crackling thunderstorm or, now and then, an aurora. While it lasts, your island's
+crackling thunderstorm, a sparkling frost, a soft mist or, now and then, an aurora or a meteor
+shower. While it lasts, your island's
 [**sky collector**](collector.md) catches things from it that you can't get any other way.
 
 Fronts are just for show otherwise: they don't change the real weather or time, and crops,
@@ -23,10 +25,14 @@ mobs and players are unaffected. (Your [settlers](../settlers/index.md) do notic
 |---|---|---|
 | **Petal Rain** | Common | Soft rain, falling cherry petals and gentle chimes |
 | **Thunderstorm** | Common | Rain, sparks, distant thunder and harmless lightning far off |
+| **Frost** | Common | A clear sky with snowflakes drifting down, soft wind and high chimes |
+| **Mist** | Common | A low grey haze and fireflies all around you, and quiet, cave-like sounds |
 | **Aurora** | Rare | Your sky turns to night and ribbons of green, purple and blue light wave in one spot near your island, the same spot for everyone on it |
+| **Meteor Shower** | Rare | Your sky turns to night and bright streaks fall far off, each landing with a distant thud |
 
-About 1 front in 20 is an Aurora: never more than one a day, never two days in a row, and
-always at least one a week. Aurora catches are also one rarity higher than usual.
+About 1 front in 20 is a rare one, an Aurora or a Meteor Shower (each as likely as the other):
+never more than one rare front a day, never two days in a row, and always at least one a
+week. Rare fronts' catches are also one rarity higher than usual.
 
 ## When they come
 
@@ -64,9 +70,14 @@ from your [Island Spirit's](../spirit/index.md#your-settings) Effects setting.
 ## Fronts and the rest of your island
 
 - Your [Island Spirit](../spirit/index.md) talks about the front, and witnesses every front
-  that passes. 5 Auroras unlock its [Aurora form](../spirit/forms.md#special-forms), and 10
-  of a common front earn a [trait](../spirit/traits.md#sky-fronts).
-- [Settlers](../settlers/index.md) chat about the front, and during a **Thunderstorm** they
-  go home and wait it out inside, with their work paused.
+  that passes. 5 Auroras unlock its [Aurora form](../spirit/forms.md#special-forms) and 5
+  Meteor Showers its Comet form. 10 of a common front, or a single Aurora or Meteor Shower,
+  earn a [trait](../spirit/traits.md#sky-fronts).
+- [Settlers](../settlers/index.md) chat about the front. During a **Thunderstorm** or a
+  **Frost** they go home and wait it out inside, with their work paused. During a **Meteor
+  Shower** they gather on their porch to watch: work pauses, and they come back to it a little
+  happier.
+- Fronts your spirit witnesses earn [join messages](../collecting/join-messages.md#your-island)
+  for everyone on your island.
 - The **sky materials** collectors catch are what settlers need for their best
   [recipes](../settlers/recipes.md#settler-materials).

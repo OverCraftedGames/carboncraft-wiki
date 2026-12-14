@@ -3,7 +3,8 @@ icon: material/shape-outline
 ---
 
 <!-- Sources (OCG Skyblock repo): spirit.yml affinities (1,500 points, sources),
-     special-forms (Aurora: 5 Auroras witnessed; Starlit: Fallen Star offering);
+     special-forms (Aurora: 5 Auroras witnessed; Starlit: Fallen Star offering; Comet: 5 Meteor
+     Showers witnessed, added 2026-12-14);
      spirit-blessings.yml form-perks, special form perks, offering-blessings (votives,
      60 min). Checked 2026-12-03. -->
 
@@ -35,12 +36,16 @@ The Forms page shows each form's progress and a hint for the ones you haven't go
 
 ### Special forms
 
-Two forms don't come from points:
+Three forms don't come from points:
 
 | Form | How | Perk |
 |---|---|---|
 | **Aurora** | Your spirit witnesses 5 [Aurora](../sky-fronts/index.md#the-fronts) fronts | A little of everything: +0.5% bonus ore, +2% crop growth, +2% sapling growth, +2% fish bite speed, +2% smelting speed, +5% visitor warmth |
-| **Starlit** | Offer it a [Fallen Star](../sky-fronts/catches.md#the-fallen-star), a very rare Aurora catch | The same |
+| **Starlit** | Offer it a [Fallen Star](../sky-fronts/catches.md#the-fallen-star), a very rare Aurora or Meteor Shower catch | The same |
+| **Comet** | Your spirit witnesses 5 [Meteor Showers](../sky-fronts/index.md#the-fronts) | The same |
+
+The Comet is a floating, icy comet head with a warm trail. Its tail grows longer at each stage
+and splits in two at Guardian and three at Elder, where little meteorites circle it.
 
 Spirits witness every front, whether you're online or not.
 

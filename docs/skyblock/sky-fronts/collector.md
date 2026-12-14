@@ -6,7 +6,8 @@ icon: material/weather-windy
      luck 0-4; module levels; luck 0-6 odds 80/16/3.5/0.5 to 55/30/12/3; catching every
      30 s, x2 at peak; offline-share 0.5); menus/collector.yml; messages.yml collector.*;
      code: skyfront/CatchRoller, SkyFrontsConfig. Checked against live 2026-12-12. Upgrade prices are SS2 config, not in
-     the repo, so not listed. Checked 2026-12-03. -->
+     the repo, so not listed. Checked 2026-12-03; Frost, Mist and Meteor Shower modules and the
+     upgrades page (menus/collector-upgrades.yml, /collector upgrades) added 2026-12-14. -->
 
 # The sky collector
 
@@ -43,15 +44,16 @@ front's [catch list](catches.md).
 
 After each catch, the collector's net bounces and a pop-up shows what it caught. When the
 front ends, you get a summary: how many items it caught, how many while nobody was home,
-and the best find. A very rare catch is announced to your island, and a very rare Aurora
-catch to the whole server.
+and the best find. A very rare catch is announced to your island, and a very rare Aurora or
+Meteor Shower catch to the whole server.
 
 When its storage is full, the collector stops catching and tells you once per front.
 
 ## Tiers and modules
 
-Collectors are upgraded in the island upgrades menu (`/is upgrades`, or the emerald in the
-collector's menu).
+Collectors are upgraded on their own **upgrades page**: `/collector upgrades`, the emerald in
+the collector's menu, or the Sky Collector button in `/is upgrades`. It shows the tier on top
+and every module with its level, your odds and the next price.
 
 **The collector's tier** gives it more storage and more luck:
 
@@ -67,7 +69,10 @@ levels that add 0, 1 or 2 more luck.
 |---|---|---|
 | Petal pinwheel | Petal Rain | Comes with every collector |
 | Copper lightning rod | Thunderstorm | Bought as an upgrade |
+| Icicles under the platform and a hanging snowflake | Frost | Bought as an upgrade |
+| A firefly jar on the back post and moss on the plinth | Mist | Bought as an upgrade |
 | Crystal on the vane | Aurora | Bought as an upgrade |
+| A glowing meteorite in the net | Meteor Shower | Bought as an upgrade |
 
 A collector without the module for a front catches nothing from it.
 
@@ -88,14 +93,14 @@ More luck means rarer catches. Luck is the tier's plus the module's, from 0 to 6
 | 5 | 59.2% | 27.7% | 10.6% | 2.6% |
 | 6 | 55% | 30% | 12% | 3% |
 
-During an **Aurora**, every catch moves up one rarity: Common becomes Uncommon, and so on.
+During an **Aurora** or a **Meteor Shower**, every catch moves up one rarity: Common becomes
+Uncommon, and so on.
 
 ## The collector's menu
 
 Click the collector to open it:
 
 - its tier and storage, and the catch (click a stack to take it, or **Collect all**)
-- each module's level and your odds with it, or that it isn't installed yet
 - the next front, and whether your collector catches it
 - a button to switch the collector's look (the Prism and Radiant ranks unlock new ones)
-- a button to the island upgrades
+- a button to the upgrades page

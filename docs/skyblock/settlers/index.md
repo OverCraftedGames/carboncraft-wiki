@@ -83,8 +83,10 @@ Settlers live on Minecraft's day, the same on every island:
 - **Night**: home in bed, asleep
 
 Two settlers on each island take turns being "walkers" who break up their day with short
-strolls. During a [Thunderstorm](../sky-fronts/index.md) everyone goes home and waits it out,
-with work paused.
+strolls. During a [Thunderstorm or a Frost](../sky-fronts/index.md) everyone goes home and
+waits it out, with work paused. During a [Meteor Shower](../sky-fronts/index.md) they gather on
+their porch to watch instead: work pauses, and the show cheers them up a little while it lasts
+and for an hour after, so they make a bit more once they're back at work.
 
 ## Moving on
 

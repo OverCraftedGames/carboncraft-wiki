@@ -5,7 +5,7 @@ icon: material/book-open-variant
 <!-- Sources (OCG Skyblock repo): settlers.yml recipes.<job> (level, output, amount,
      inputs, per-hour); items.yml (settler materials, votives); ItemsAdder furniture
      comfort values in settlers.yml decoration. Per-hour numbers are at level 10 and
-     Joyful. Checked 2026-12-03. -->
+     Joyful. Checked 2026-12-03; Frost, Mist and Meteor Shower materials added 2026-12-14. -->
 
 # Recipes
 
@@ -25,6 +25,7 @@ What each job can make, and the level it learns it at. Materials come from the s
 | 7 | 2 moss blocks | |
 | 8 | Torchflower seeds | |
 | 8 | **Bloom Extract** | Petal Essence, 8 bone meal, a glass bottle |
+| 8 | **Dewcap Spores** | Mist Pearl, 4 red and 4 brown mushrooms, 2 moss blocks |
 | 9 | Pitcher pods | |
 | 10 | **Everbloom Seed** | 2 Petal Essence, torchflower seeds, a pitcher pod, 8 bone meal |
 
@@ -39,6 +40,7 @@ What each job can make, and the level it learns it at. Materials come from the s
 | 5 | Pumpkin pie | A pumpkin, sugar, an egg |
 | 7 | Golden carrots | A carrot, 8 gold nuggets |
 | 8 | **Petal Honey** | Petal Essence, a honey bottle |
+| 8 | **Frosted Cocoa** | Frost Crystal, 2 cocoa beans, 2 sugar, 4 snowballs |
 | 10 | **Starlight Preserves** | Aurora Dust, 8 glow berries, 4 sugar, a glass bottle |
 
 ## Smith
@@ -54,6 +56,7 @@ What each job can make, and the level it learns it at. Materials come from the s
 | 8 | **Tempered Alloy** | Storm-Charged Copper, 2 iron ingots, 2 coal |
 | 9 | [Compactor](../minions/upgrades.md#compactor) | 4 iron blocks, a piston |
 | 10 | **Stormforged Ingot** | 2 Storm-Charged Copper, 2 gold ingots, a diamond |
+| 10 | **Meteoric Steel** | 2 Star Iron, 4 iron ingots, a diamond |
 
 ## Alchemist
 
@@ -74,6 +77,7 @@ What each job can make, and the level it learns it at. Materials come from the s
 | 8 | **Aurora Essence** | Aurora Dust, a glass bottle, 2 glowstone dust |
 | 9 | Harmony Votive | 2 candles, a honey bottle, 4 cookies, a golden carrot |
 | 10 | **Prismatic Tincture** | 2 Aurora Dust, 4 prismarine crystals, 2 amethyst shards, a glass bottle |
+| 10 | **Mistglass Phial** | 2 Mist Pearls, a glass bottle, 2 glow ink sacs, a fermented spider eye |
 
 Votives are offerings for your Island Spirit. See [Votives](../spirit/forms.md#votives).
 
@@ -95,6 +99,7 @@ Votives are offerings for your Island Spirit. See [Votives](../spirit/forms.md#v
 | 7 | Cuckoo Clock | 4 dark oak planks, 4 gold nuggets, a feather |
 | 8 | 2 dark oak logs | |
 | 8 | **Storm-seasoned Timber** | Storm-Charged Copper, 8 oak logs |
+| 8 | **Star-iron Fittings** | Star Iron, 8 iron nuggets, 4 oak planks |
 | 9 | Reading Lamp | 2 oak planks, a lantern, 2 white wool |
 | 10 | Rocking Chair | 6 dark oak planks, 4 sticks, white wool |
 | 10 | **Heartwood Beam** | Aurora Dust, 8 dark oak logs, 2 honeycomb |
@@ -124,20 +129,21 @@ The Carpenter's furniture is decoration for settler [homes](homes.md#decoration-
 | 7 | 2 ink sacs | |
 | 8 | **Petalsilk Thread** | Petal Essence, 8 string |
 | 10 | **Aurora Weave** | Aurora Dust, 4 white wool, 8 string |
+| 10 | **Rime Lace** | 2 Frost Crystals, 4 white wool, 8 string |
 
 ## Settler materials
 
-The recipes in **bold** are settler materials: each job makes two, at levels 8 and 10, from
+The recipes in **bold** are settler materials: each job makes three, at levels 8 and 10, from
 the sky materials [Sky Fronts](../sky-fronts/catches.md#sky-materials) bring.
 
 | Job | Level 8 | Level 10 |
 |---|---|---|
-| Gardener | Bloom Extract | Everbloom Seed |
-| Cook | Petal Honey | Starlight Preserves |
-| Smith | Tempered Alloy | Stormforged Ingot |
-| Alchemist | Aurora Essence | Prismatic Tincture |
-| Carpenter | Storm-seasoned Timber | Heartwood Beam |
-| Tailor | Petalsilk Thread | Aurora Weave |
+| Gardener | Bloom Extract, Dewcap Spores | Everbloom Seed |
+| Cook | Petal Honey, Frosted Cocoa | Starlight Preserves |
+| Smith | Tempered Alloy | Stormforged Ingot, Meteoric Steel |
+| Alchemist | Aurora Essence | Prismatic Tincture, Mistglass Phial |
+| Carpenter | Storm-seasoned Timber, Star-iron Fittings | Heartwood Beam |
+| Tailor | Petalsilk Thread | Aurora Weave, Rime Lace |
 
 They're slow to make (one or two an hour) and will be needed for late-game gear. You can
 trade them with other players.

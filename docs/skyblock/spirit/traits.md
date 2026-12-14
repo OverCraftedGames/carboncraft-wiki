@@ -4,7 +4,7 @@ icon: material/ribbon
 
 <!-- Sources (OCG Skyblock repo): spirit.yml traits (unlocks, kinds, wear limit 3).
      The Storybook trait (island story) is left out: the island story isn't built.
-     Checked 2026-12-03. -->
+     Checked 2026-12-03; Frost, Mist and Meteor Shower traits added 2026-12-14. -->
 
 # Traits
 
@@ -50,7 +50,13 @@ Milestones count what island members do on their own island.
 |---|---|
 | Petal crown | Witness 10 Petal Rains |
 | Spark trail | Witness 10 Thunderstorms |
+| Rime crown | Witness 10 Frosts |
+| Firefly halo | Witness 10 Mists |
 | Aurora shimmer | Witness an Aurora |
+| Comet tail | Witness a Meteor Shower |
+
+The Petal crown, Rime crown and Clockwork crown sit in the same spot, so wearing one takes the
+others off.
 
 ## Offering traits
 
@@ -61,10 +67,13 @@ them all at once.
 |---|---|
 | Blossom veil | A Petal Rain Charm |
 | Static crackle | A Thunderstorm Charm |
+| Snow veil | A Frost Charm |
+| Mistwreath | A Mist Charm |
 | Stardust | An Aurora Charm |
+| Ember spark | A Meteor Charm |
 | Frost | 64 blue ice |
 | Honey drip | 8 honey bottles |
 | Toadstool | 16 red and 16 brown mushrooms |
 
-The three charms are very rare [Sky Front catches](../sky-fronts/catches.md). Visitors can
+The six charms are very rare [Sky Front catches](../sky-fronts/catches.md). Visitors can
 make trait offerings too.

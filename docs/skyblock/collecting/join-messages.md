@@ -55,6 +55,7 @@ the moment you get there.
 | Kindred: Kindred Spirit | A settler at the top level: Master's Workshop | 100 fronts: Storm Chaser |
 | Guardian: Guardian's Ward | Every settler home filled at the top level: Thriving Village | 250 fronts: Sky Sage |
 | Elder: Elder's Chosen | | 5 Auroras: Aurora Witness |
+| | | 5 Meteor Showers: Star Watcher |
 
 ## Collection
 

@@ -48,7 +48,8 @@ can't get anywhere else.
 
     ---
 
-    Petal Rain, Thunderstorms and the rare Aurora roll across the sky a few times a day.
+    Petal Rain, Thunderstorms, Frost, Mist and the rare Aurora and Meteor Shower roll across
+    the sky a few times a day.
     Your sky collector catches what they bring.
 
 -   :material-home-heart:{ .lg .middle } **[Settlers](settlers/index.md)**

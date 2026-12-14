@@ -32,7 +32,7 @@ Codex it's in, handy before a trade.
 |---|---|
 | **Minions** | Mining, Farming, Combat, Foraging and Fishing |
 | **Plushies** | One for each plushie collection |
-| **Sky Fronts** | Petal Rain, Thunderstorm and Aurora: each front's six [collectibles](../sky-fronts/catches.md#collectibles) |
+| **Sky Fronts** | Petal Rain, Thunderstorm, Frost, Mist, Aurora and Meteor Shower: each front's six [collectibles](../sky-fronts/catches.md#collectibles) |
 
 Different poses of the same plushie count as one. Plushies turn up as rare
 [Sky Front catches](../sky-fronts/catches.md), among other places. The charms and the Fallen Star
