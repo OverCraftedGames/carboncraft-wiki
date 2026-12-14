@@ -78,3 +78,4 @@ and clicking one plays a sound (the music boxes play a short tune, the bell and 
 | Petal Teacup | Storm Bell (hangs) | Aurora Ribbon Banner (wall) |
 
 Collectibles count as decoration for your [settlers' homes](../settlers/homes.md#comfort).
+Each front's six are a set in the [Collector's Codex](../collecting/codex.md).

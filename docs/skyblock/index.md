@@ -90,7 +90,7 @@ can't get anywhere else.
 
 ## Collecting
 
-- [Collector's Codex](collecting/codex.md): register minions and plushies, finish sets for rewards
+- [Collector's Codex](collecting/codex.md): register minions, plushies and Sky Fronts collectibles, finish sets for rewards
 - [Join messages](collecting/join-messages.md): your own line when you join or leave
 
 ## Ranks & store

@@ -5,7 +5,8 @@ icon: material/book-open-page-variant
 <!-- Sources (OCG Skyblock repo): codex.yml (categories, sets, rewards), messages.yml
      codex.*; code: codex/CodexCommand. Items and Tags categories are empty for now and
      set trophies aren't made yet, so neither is covered. Checked 2026-12-03. Collection milestone join
-     messages (join-messages.yml group: collection) replaced per-set ones on 2026-12-10. -->
+     messages (join-messages.yml group: collection) replaced per-set ones on 2026-12-10. Sky Fronts
+     category (codex.yml fronts; sets from sky-fronts.yml very-rare ItemsAdder catches) added 2026-12-13. -->
 
 # Collector's Codex
 
@@ -19,8 +20,8 @@ inventory. **You keep the item.**
 
 - **Minions** are registered by the minion itself: each minion can only be in one player's
   Codex. Placing and picking it up again doesn't matter.
-- **Plushies** get a line on the item, *In your name's Codex*, so nobody else can register
-  that copy. Registering one from a stack needs a free inventory slot.
+- **Plushies** and **Sky Fronts collectibles** get a line on the item, *In your name's Codex*,
+  so nobody else can register that copy. Registering one from a stack needs a free inventory slot.
 
 `/codex check` tells you what the item in your hand is, which set it belongs to and whose
 Codex it's in, handy before a trade.
@@ -31,9 +32,11 @@ Codex it's in, handy before a trade.
 |---|---|
 | **Minions** | Mining, Farming, Combat, Foraging and Fishing |
 | **Plushies** | One for each plushie collection |
+| **Sky Fronts** | Petal Rain, Thunderstorm and Aurora: each front's six [collectibles](../sky-fronts/catches.md#collectibles) |
 
 Different poses of the same plushie count as one. Plushies turn up as rare
-[Sky Front catches](../sky-fronts/catches.md), among other places.
+[Sky Front catches](../sky-fronts/catches.md), among other places. The charms and the Fallen Star
+aren't part of the Sky Fronts sets.
 
 ## Finishing a set
 
