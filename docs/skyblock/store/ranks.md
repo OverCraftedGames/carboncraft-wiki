@@ -47,7 +47,7 @@ and work on every OCG server. Each one has every perk of the ranks below it.
 | Auction listings (`/ah`) | 1 | 5 | 10 | 15 | 20 | 25 |
 | `/hat` | | ✓ | ✓ | ✓ | ✓ | ✓ |
 | `/craft` and `/enderchest` | | | ✓ | ✓ | ✓ | ✓ |
-| Head Database (`/heads`) | | | | ✓ | ✓ | ✓ |
+| Decorative heads (`/heads`) | | | | ✓ | ✓ | ✓ |
 | Island fly (`/is fly`) | | | | ✓ | ✓ | ✓ |
 | `/nick` | | | | | ✓ | ✓ |
 | [Double vote keys](voting.md) | | | | | ✓ | ✓ |
@@ -58,7 +58,7 @@ and work on every OCG server. Each one has every perk of the ranks below it.
   largest island of 200 blocks.
 - **Player vaults** are 6 rows each and belong to you, not your island. They're Skyblock's
   own, separate from Survival's.
-- **Head Database** has about 94,000 decorative heads, 500 coins each.
+- **Decorative heads**: about 94,000 to pick from, 500 coins each.
 - **Island fly** works on islands you're a member of and switches off outside the border.
 
 If a rank is ever taken away, the island shrinks back, but nothing on it is deleted and

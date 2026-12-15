@@ -20,8 +20,7 @@ icon: material/island
 # Your island
 
 `/is` (or `/island`) is your home base: create an island, invite members, buy upgrades and use
-the bank. It runs on **SuperiorSkyblock2**. Everything on top (minions, the spirit, settlers,
-Sky Fronts) is built by us.
+the bank.
 
 </div>
 </div>
@@ -97,7 +96,7 @@ Your border starts far bigger than the starter island. Build out into it, and bu
 
 ## Members and permissions
 
-Invite friends to build with you through `/is`. SuperiorSkyblock2's roles and permissions menu
+Invite friends to build with you through `/is`. The island's roles and permissions menu
 lets the owner choose what each role may do. On top of the usual permissions, there are four for
 our own features:
 
