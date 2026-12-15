@@ -4,12 +4,53 @@ icon: material/format-list-bulleted
 
 <!-- Sources (OCG Skyblock repo): minions/mining.yml, farming.yml, combat.yml,
      foraging.yml, fishing.yml (interval-multiplier, drops); config.yml base tier
-     intervals 80/70/60/48/38 s. Times are before fuel. Checked 2026-12-03. Checked against live 2026-12-12. -->
+     intervals 80/70/60/48/38 s. Times are before fuel. Checked 2026-12-03. Checked against live 2026-12-12.
+     Visual rework 2026-12-14: hero is the minions guide skin (assets/guides/minions.webp); family cards use
+     menu icons ocg_network__menu_{cat_ores,cat_crops,cat_mob,cat_wood,cat_fishing}.png; tables kept. -->
+
+<div class="sky-hero sky-hero--portrait" markdown>
+<img class="sky-hero__art" src="/skyblock/assets/guides/minions.webp" alt="The minions guide at spawn">
+<div class="sky-hero__body" markdown>
+<span class="sky-label">Minions</span>
 
 # Minion types
 
-Times are how often the minion works, at Tier I and Tier V, before [fuel](upgrades.md#fuel).
-Each time it works it makes what's listed. A percentage is the chance of a bonus item.
+All 61 minions, how fast they work and what they make.
+
+</div>
+</div>
+
+<div class="sky-gallery" markdown>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_cat_ores.png" alt="">
+**[Mining](#mining)**
+<span class="sky-num">23 kinds</span>
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_cat_crops.png" alt="">
+**[Farming](#farming)**
+<span class="sky-num">16 kinds</span>
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_cat_mob.png" alt="">
+**[Combat](#combat)**
+<span class="sky-num">11 kinds</span>
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_cat_wood.png" alt="">
+**[Foraging](#foraging)**
+<span class="sky-num">10 kinds</span>
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_cat_fishing.png" alt="">
+**[Fishing](#fishing)**
+<span class="sky-num">1 kind</span>
+</div>
+</div>
+
+!!! tip "Reading the tables"
+    Times are how often the minion works, at Tier I and Tier V, before [fuel](upgrades.md#fuel).
+    Each time it works it makes what's listed. A percentage is the chance of a bonus item.
 
 ## Mining
 

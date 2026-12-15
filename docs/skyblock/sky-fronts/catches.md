@@ -6,12 +6,60 @@ icon: material/treasure-chest
      very rare weights: collectible 4, charm 2, fallen star 1); items.yml (sky materials,
      charms, fallen_star); ItemsAdder sky_fronts.yml (collectible names, light levels);
      placement spots from docs/design/sky-fronts.md step 7. Checked 2026-12-03; Frost, Mist and
-     Meteor Shower added 2026-12-14 (meteor very rare: collectible 4, charm 2, fallen star 2). -->
+     Meteor Shower added 2026-12-14 (meteor very rare: collectible 4, charm 2, fallen star 2).
+     Visual rework 2026-12-14: hero is the Sky Fronts guide skin (guides/sky-fronts.webp); front, sky-material
+     and collectible cards use Material weather icons; charm cards use spirits/trait_blossom_veil and
+     trait_snow_veil (others a Material icon, as on spirit/traits.md); Fallen Star split uses spirits/starlit_kindred.webp. -->
+
+<div class="sky-hero sky-hero--portrait" markdown>
+<img class="sky-hero__art" src="/skyblock/assets/guides/sky-fronts.webp" alt="Skywatcher Iris, the Sky Fronts guide at spawn">
+<div class="sky-hero__body" markdown>
+<span class="sky-label">Sky Fronts</span>
 
 # Catches
 
-Every front has its own catch list, in four rarities. Items from fronts can't be sold to the
-shop, but you can trade them with other players.
+Every front has its own catch list, in four rarities. Your [sky collector](collector.md) rolls
+one of them with every catch.
+
+</div>
+</div>
+
+<div class="sky-stats" markdown>
+<div markdown>**4** rarities</div>
+<div markdown>**6** sky materials</div>
+<div markdown>**6** charms</div>
+<div markdown>**6** collectibles per front</div>
+</div>
+
+Items from fronts can't be sold to the shop, but you can trade them with other players.
+Jump to a front:
+
+<div class="sky-gallery" markdown>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-flower:</div>
+**[Petal Rain](#petal-rain)**
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-weather-lightning-rainy:</div>
+**[Thunderstorm](#thunderstorm)**
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-snowflake:</div>
+**[Frost](#frost)**
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-weather-fog:</div>
+**[Mist](#mist)**
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-aurora:</div>
+**[Aurora](#aurora)**
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-meteor:</div>
+**[Meteor Shower](#meteor-shower)**
+</div>
+</div>
 
 ## Petal Rain
 
@@ -71,31 +119,96 @@ Meteor Shower catches are always at least Uncommon.
 
 ## Sky materials
 
-Each front has a rare **sky material**: **Petal Essence**, **Storm-Charged Copper**,
-**Frost Crystal**, **Mist Pearl**, **Aurora Dust** and **Star Iron**.
-[Settlers](../settlers/recipes.md#settler-materials) turn them into settler materials at job
-levels 8 and 10.
+Each front has a rare **sky material**. [Settlers](../settlers/recipes.md#settler-materials)
+turn them into settler materials at job levels 8 and 10.
+
+<div class="sky-gallery" markdown>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-flower:</div>
+**Petal Essence**
+<span class="sky-num">Petal Rain</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-weather-lightning-rainy:</div>
+**Storm-Charged Copper**
+<span class="sky-num">Thunderstorm</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-snowflake:</div>
+**Frost Crystal**
+<span class="sky-num">Frost</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-weather-fog:</div>
+**Mist Pearl**
+<span class="sky-num">Mist</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-aurora:</div>
+**Aurora Dust**
+<span class="sky-num">Aurora</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-meteor:</div>
+**Star Iron**
+<span class="sky-num">Meteor Shower</span>
+</div>
+</div>
 
 ## Charms
 
 Offer a charm to your [Island Spirit](../spirit/offerings.md) and it gets that front's
 [trait](../spirit/traits.md#offering-traits) straight away:
 
-| Charm | Trait |
-|---|---|
-| Petal Rain Charm | Blossom veil |
-| Thunderstorm Charm | Static crackle |
-| Frost Charm | Snow veil |
-| Mist Charm | Mistwreath |
-| Aurora Charm | Stardust |
-| Meteor Charm | Ember spark |
+<div class="sky-gallery" markdown>
+<div class="sky-card" markdown="1">
+<img class="sky-portrait" src="/skyblock/assets/spirits/trait_blossom_veil.webp" alt="Blossom veil">
+**Petal Rain Charm**
+<span class="sky-num">Blossom veil</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+**Thunderstorm Charm**
+<span class="sky-num">Static crackle</span>
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-portrait" src="/skyblock/assets/spirits/trait_snow_veil.webp" alt="Snow veil">
+**Frost Charm**
+<span class="sky-num">Snow veil</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+**Mist Charm**
+<span class="sky-num">Mistwreath</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+**Aurora Charm**
+<span class="sky-num">Stardust</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+**Meteor Charm**
+<span class="sky-num">Ember spark</span>
+</div>
+</div>
+
+<p class="sky-caption">Each charm and the trait it gives.</p>
 
 ## The Fallen Star
 
-The rarest catch of all: about 1 in 27 of an Aurora's very rare catches, and 1 in 14 of a
-Meteor Shower's. Offer it to your
-Island Spirit to unlock the [**Starlit** form](../spirit/forms.md#special-forms). If your
-spirit already has Starlit, it lets you keep the star.
+<div class="sky-split" markdown>
+<img class="sky-shot" src="/skyblock/assets/spirits/starlit_kindred.webp" alt="A Starlit spirit at the Kindred stage">
+<div markdown>
+
+The rarest catch of all: about **1 in 27** of an Aurora's very rare catches, and **1 in 14**
+of a Meteor Shower's.
+
+Offer it to your Island Spirit to unlock the [**Starlit** form](../spirit/forms.md#special-forms)
+(pictured). If your spirit already has Starlit, it lets you keep the star.
+
+</div>
+</div>
 
 ## Collectibles
 

@@ -5,12 +5,57 @@ icon: material/book-open-variant
 <!-- Sources (OCG Skyblock repo): settlers.yml recipes.<job> (level, output, amount,
      inputs, per-hour); items.yml (settler materials, votives); ItemsAdder furniture
      comfort values in settlers.yml decoration. Per-hour numbers are at level 10 and
-     Joyful. Checked 2026-12-03; Frost, Mist and Meteor Shower materials added 2026-12-14. -->
+     Joyful. Checked 2026-12-03; Frost, Mist and Meteor Shower materials added 2026-12-14.
+     Visual rework 2026-12-14: hero is the Settlers guide skin (guides/settlers.webp); job jump cards and
+     settler-material cards use Material icons; furniture as cards; recipe tables kept. -->
+
+<div class="sky-hero sky-hero--portrait" markdown>
+<img class="sky-hero__art" src="/skyblock/assets/guides/settlers.webp" alt="Mayor Hollis, the Settlers guide at spawn">
+<div class="sky-hero__body" markdown>
+<span class="sky-label">Settlers</span>
 
 # Recipes
 
-What each job can make, and the level it learns it at. Materials come from the settler's
-[materials chest](jobs.md#making-goods). Recipes with no materials listed need none.
+What each job can make, and the level it learns it at.
+
+</div>
+</div>
+
+Materials come from the settler's [materials chest](jobs.md#making-goods). Recipes with no
+materials listed need none. Jump to a job:
+
+<div class="sky-gallery" markdown>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-sprout:</div>
+**[Gardener](#gardener)**
+<span class="sky-num">12 recipes</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-chef-hat:</div>
+**[Cook](#cook)**
+<span class="sky-num">9 recipes</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-anvil:</div>
+**[Smith](#smith)**
+<span class="sky-num">10 recipes</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-flask-round-bottom:</div>
+**[Alchemist](#alchemist)**
+<span class="sky-num">16 recipes</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-hand-saw:</div>
+**[Carpenter](#carpenter)**
+<span class="sky-num">18 recipes</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-needle:</div>
+**[Tailor](#tailor)**
+<span class="sky-num">10 recipes</span>
+</div>
+</div>
 
 ## Gardener
 
@@ -108,13 +153,48 @@ Votives are offerings for your Island Spirit. See [Votives](../spirit/forms.md#v
 
 The Carpenter's furniture is decoration for settler [homes](homes.md#decoration-points):
 
-| Furniture | Comfort |
-|---|---|
-| Cushioned Stool, Braided Rug | 5 |
-| Candle Shelf, Fern Planter | 6 |
-| Quilted Armchair, Cuckoo Clock | 8 |
-| Reading Lamp | 10 |
-| Rocking Chair | 12 |
+<div class="sky-gallery" markdown>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-stool:</div>
+**Cushioned Stool**
+<span class="sky-num">5 comfort</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-rug:</div>
+**Braided Rug**
+<span class="sky-num">5 comfort</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-candle:</div>
+**Candle Shelf**
+<span class="sky-num">6 comfort</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-pot-mix:</div>
+**Fern Planter**
+<span class="sky-num">6 comfort</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-sofa-single:</div>
+**Quilted Armchair**
+<span class="sky-num">8 comfort</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-clock-outline:</div>
+**Cuckoo Clock**
+<span class="sky-num">8 comfort</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-desk-lamp:</div>
+**Reading Lamp**
+<span class="sky-num">10 comfort</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-seat:</div>
+**Rocking Chair**
+<span class="sky-num">12 comfort</span>
+</div>
+</div>
 
 ## Tailor
 
@@ -136,14 +216,44 @@ The Carpenter's furniture is decoration for settler [homes](homes.md#decoration-
 The recipes in **bold** are settler materials: each job makes three, at levels 8 and 10, from
 the sky materials [Sky Fronts](../sky-fronts/catches.md#sky-materials) bring.
 
-| Job | Level 8 | Level 10 |
-|---|---|---|
-| Gardener | Bloom Extract, Dewcap Spores | Everbloom Seed |
-| Cook | Petal Honey, Frosted Cocoa | Starlight Preserves |
-| Smith | Tempered Alloy | Stormforged Ingot, Meteoric Steel |
-| Alchemist | Aurora Essence | Prismatic Tincture, Mistglass Phial |
-| Carpenter | Storm-seasoned Timber, Star-iron Fittings | Heartwood Beam |
-| Tailor | Petalsilk Thread | Aurora Weave, Rime Lace |
+<div class="sky-gallery" markdown>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-sprout:</div>
+**Gardener**
+Level 8: Bloom Extract, Dewcap Spores<br>
+Level 10: Everbloom Seed
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-chef-hat:</div>
+**Cook**
+Level 8: Petal Honey, Frosted Cocoa<br>
+Level 10: Starlight Preserves
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-anvil:</div>
+**Smith**
+Level 8: Tempered Alloy<br>
+Level 10: Stormforged Ingot, Meteoric Steel
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-flask-round-bottom:</div>
+**Alchemist**
+Level 8: Aurora Essence<br>
+Level 10: Prismatic Tincture, Mistglass Phial
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-hand-saw:</div>
+**Carpenter**
+Level 8: Storm-seasoned Timber, Star-iron Fittings<br>
+Level 10: Heartwood Beam
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-needle:</div>
+**Tailor**
+Level 8: Petalsilk Thread<br>
+Level 10: Aurora Weave, Rime Lace
+</div>
+</div>
 
 They're slow to make (one or two an hour) and will be needed for late-game gear. You can
 trade them with other players.

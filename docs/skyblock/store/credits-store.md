@@ -4,19 +4,68 @@ icon: material/storefront-outline
 
 <!-- Sources (OCG Skyblock repo): store.yml (categories, products, prices, weekly minion
      rotation), menus/store.yml (confirm screen), join-messages.yml (prices), sell-wands.yml;
-     code: store/CreditStore, store/WeeklyPicks. Live store.yml matches the repo. Checked 2026-12-10. -->
+     code: store/CreditStore, store/WeeklyPicks. Live store.yml matches the repo. Checked 2026-12-10.
+     Visual rework 2026-12-14: the store menu is snippets/menus/store.html (scripts/render-menus.py);
+     category cards use menu icons from assets/menus/icons/. -->
+
+<div class="sky-hero sky-hero--portrait" markdown>
+<img class="sky-hero__art sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_credits.png" alt="Credits">
+<div class="sky-hero__body" markdown>
+<span class="sky-label">Ranks & store</span>
 
 # Credits store
 
 `/store` sells things for **Credits**, the network currency you also use on every other OCG
 server. Credits are bought on the [OCG Network store](https://minecraft.ocgames.xyz/store.html).
-The store menu shows your balance.
 
-Pick a category, then a product. A confirm screen shows the price, your Credits and what
-you'll have left, and nothing is spent until you click **Buy**. If you can't afford it, it
-tells you how many Credits you're short.
+</div>
+</div>
+
+<div class="sky-split sky-split--menu" markdown>
+<div markdown>
+
+--8<-- "menus/store.html"
+
+</div>
+<div markdown>
+
+The store menu shows your balance. Pick a category, then a product.
+
+A confirm screen shows the price, your Credits and what you'll have left, and nothing is spent
+until you click **Buy**. If you can't afford it, it tells you how many Credits you're short.
+
+</div>
+</div>
 
 ## What's for sale
+
+<div class="sky-gallery sky-gallery--wide" markdown>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-lightning-bolt:</div>
+**[OCG+](#ocg)**
+<span class="sky-num">500 to 2,000</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-magic-staff:</div>
+**[Sell wands](#sell-wands)**
+<span class="sky-num">150 to 600</span>
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_cat_minion.png" alt="">
+**[Minions](#minions)**
+<span class="sky-num">250 to 500</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-message-text-outline:</div>
+**[Join messages](#join-messages)**
+<span class="sky-num">500 to 1,000</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-teddy-bear:</div>
+**[Plushies](#plushies)**
+<span class="sky-num">100 to 200</span>
+</div>
+</div>
 
 ### OCG+
 
@@ -81,8 +130,10 @@ Plushies are also [Codex](../collecting/codex.md) collectibles.
 
 ## Good to know
 
-- Your Credits are only taken once the purchase goes through. If anything fails, nothing is
-  taken.
+!!! tip "Safe to buy"
+    Your Credits are only taken once the purchase goes through. If anything fails, nothing is
+    taken.
+
 - If your inventory is full, whatever doesn't fit is sent to your
   [/rewards mailbox](../getting-started/rewards.md).
 - Everything you buy here comes back to you when you [prestige](../prestige/index.md).

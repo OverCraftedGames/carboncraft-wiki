@@ -158,7 +158,7 @@ def fill(text, vars_):
     def rep(m):
         k = m.group(1)
         return str(vars_[k]) if k in vars_ else m.group(0)
-    return re.sub(r"<([a-z_]+)>", rep, text)
+    return re.sub(r"<([a-z0-9_-]+)>", rep, text)
 
 
 # ---- icons ----------------------------------------------------------------------------------------
@@ -272,6 +272,8 @@ class Pack:
         if im is None:
             # blocks with their own shapes (beacon, chests, beds): fall back to a texture of the name
             im = self._texture("%s:item/%s" % (ns, path)) or self._texture("%s:block/%s" % (ns, path))
+        if im is None and ns == "minecraft":
+            im = self._special(path)
         if im is None:
             warnings.append("no icon for %s" % rl)
             self.done[rl] = None
@@ -280,6 +282,36 @@ class Pack:
         im.save(os.path.join(ICONS, name))
         self.done[rl] = name
         return name
+
+    def _special(self, path):
+        """Items the game draws from entity textures: player heads, shields, beds."""
+        def ent(p):
+            data = self._read("minecraft", "textures", "entity/" + p + ".png")
+            return Image.open(io.BytesIO(data)).convert("RGBA") if data else None
+        out = Image.new("RGBA", (16, 16))
+        if path == "player_head":
+            skin = ent("player/wide/steve")
+            if skin:
+                face = skin.crop((8, 8, 16, 16))
+                face.alpha_composite(skin.crop((40, 8, 48, 16)))
+                out.paste(face.resize((12, 12), Image.NEAREST), (2, 2))
+                return out
+        if path == "shield":
+            tex = ent("shield/base") or ent("shield_base_nopattern")
+            if tex:
+                k = tex.width // 64
+                front = tex.crop((1 * k, 1 * k, 13 * k, 23 * k)).resize((9, 16), Image.NEAREST)
+                out.paste(front, (3, 0))
+                return out
+        if path.endswith("_bed"):
+            # 26.x draws beds from block textures: the head and foot tops, side by side
+            head, foot = self._texture("minecraft:block/%s_head_up" % path), self._texture("minecraft:block/%s_foot_up" % path)
+            if head and foot:
+                bed = Image.new("RGBA", (32, 16))
+                bed.paste(head.rotate(90, expand=True), (0, 0)); bed.paste(foot.rotate(90, expand=True), (16, 0))
+                out.paste(bed.resize((16, 8), Image.NEAREST), (0, 4))
+                return out
+        return None
 
     def _cube(self, textures):
         def tex(*keys):
@@ -401,8 +433,9 @@ def slot_html(pack, item, vars_, slot, form_icon, rows):
     col, row = slot % 9, slot // 9
     x, y = MX + 7 + 18 * col + 1, MT + 17 + 18 * row + 1
     name = minimessage(fill(item.get("name", ""), vars_))
-    lore = [minimessage(fill(l, vars_), default="#aa00aa") if l else "&nbsp;"
-            for l in expand_lore(item.get("lore"), vars_)]
+    # a placeholder can stand for several lines (a cost list, the top voters): split them
+    lines = [sub for l in expand_lore(item.get("lore"), vars_) for sub in fill(l, vars_).split("\n")]
+    lore = [minimessage(l, default="#aa00aa") if l else "&nbsp;" for l in lines]
     tip = ""
     if plain(fill(item.get("name", ""), vars_)).strip():
         tip = '<span class="sky-menu__tip"><span class="n">%s</span>%s</span>' % (
@@ -421,8 +454,8 @@ def slot_html(pack, item, vars_, slot, form_icon, rows):
 
 def render(pack, spirit, plugin, pid, spec):
     cfg = yaml.safe_load(open(os.path.join(plugin, "menus", spec["file"]), encoding="utf-8"))
-    view = cfg[spec["view"]]
-    rows = int(view.get("rows", 3))
+    view = cfg[spec["view"]] if spec.get("view") else cfg
+    rows = int(spec.get("rows") or view.get("rows", 3))
     vars_ = dict(spec.get("vars") or {})
     if "percent" in vars_ and "progress" not in vars_:
         vars_["progress"] = bar(cfg, vars_["percent"])
@@ -435,9 +468,45 @@ def render(pack, spirit, plugin, pid, spec):
 
     taken = {}
     for key, item in (view.get("items") or {}).items():
-        if key in (spec.get("hide") or []):
+        if key in (spec.get("hide") or []) or not isinstance(item, dict) or "slot" not in item:
             continue
-        taken[int(item["slot"])] = (item, vars_)
+        if int(item["slot"]) >= 0 and ("material" in item or "item-model" in item):
+            taken[int(item["slot"])] = (item, vars_)
+    # auto: every icon directly in the view that has its own slot (menus without an items: list)
+    if spec.get("auto"):
+        for key, item in view.items():
+            if key in (spec.get("hide") or []) or key == "filler" or not isinstance(item, dict):
+                continue
+            if "slot" in item and ("material" in item or "item-model" in item) and int(item["slot"]) >= 0:
+                taken[int(item["slot"])] = (item, vars_)
+    # guide: a spawn guide's menu, its header and tips from guides.yml
+    if spec.get("guide"):
+        g = yaml.safe_load(open(os.path.join(plugin, "guides.yml"), encoding="utf-8"))["guides"][spec["guide"]]
+        vars_.update(name=g.get("name", ""), command=g.get("command", ""))
+        taken[int(view["header"]["slot"])] = (g["header"], vars_)
+        for sl, tip in zip(view["tips"]["slots"], g.get("tips") or []):
+            taken[int(sl)] = (tip, vars_)
+    # place: templated icons (a state of a node, a listed entry), each in a slot with its own values
+    for pl in spec.get("place") or []:
+        node, parent = None, view
+        if "node" in pl:
+            node = view
+            for part in pl["node"].split("."):
+                parent, node = node, node[part]
+        item = dict(node or {})
+        item.update(pl.get("item") or {})
+        if "append-lore" in pl:
+            extra = view
+            for part in pl["append-lore"].split("."):
+                extra = extra[part]
+            item["lore"] = list(item.get("lore") or []) + list(extra)
+        slot = pl.get("slot", item.get("slot", parent.get("slot") if isinstance(parent, dict) else None))
+        slots = pl.get("slots") or [slot]
+        ev = dict(vars_)
+        ev.update(pl.get("vars") or {})
+        for sl in slots:
+            if sl is not None and int(sl) >= 0:
+                taken[int(sl)] = (item, ev)
     # dynamic entries: forms, stages, traits, ...
     for dyn in spec.get("dynamic") or []:
         slots = view.get(dyn.get("slots", "slots")) or []
@@ -463,7 +532,7 @@ def render(pack, spirit, plugin, pid, spec):
                 ev["form_percent"] = round(p)
             taken[int(slots[i])] = (template, ev)
 
-    filler = view.get("filler")
+    filler = view.get("filler") or cfg.get("filler")
     parts = []
     for slot in range(rows * 9):
         if slot in taken:
@@ -477,9 +546,10 @@ def render(pack, spirit, plugin, pid, spec):
                        "ocg_network", "textures", "font", "menu", bg)
     shutil.copyfile(src, os.path.join(ASSETS, bg))
     w = Image.open(src).width
-    title = minimessage(fill(view.get("title", ""), vars_), default="#404040")
+    title_src = spec.get("title") or view.get("title") or cfg.get("title", "")
+    title = minimessage(fill(title_src, vars_), default="#404040")
     inv_y = MT + 20 + 18 * rows
-    label = html.escape(plain(fill(view.get("title", ""), vars_)))
+    label = html.escape(plain(fill(title_src, vars_)))
     out = ['<div class="sky-menu" role="group" aria-label="%s menu" style="--w:%d;--tx:%d;--ty:%d;--iy:%d">'
            % (label, w, TITLE_X, TITLE_Y, inv_y),
            '<img class="sky-menu__bg" src="%s/%s" alt="" width="%d">' % (URL, bg, w * 2),
@@ -492,7 +562,7 @@ def render(pack, spirit, plugin, pid, spec):
     path = os.path.join(SNIPPETS, pid + ".html")
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write("<!-- Generated by scripts/render-menus.py from menus/%s (%s). Don't edit. -->\n"
-                % (spec["file"], spec["view"]))
+                % (spec["file"], spec.get("view") or "main"))
         f.write('<div class="sky-menu-wrap" markdown="0">' + "".join(out) + "</div>\n")
     return path
 

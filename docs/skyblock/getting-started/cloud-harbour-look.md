@@ -4,17 +4,40 @@ icon: material/palette
 
 <!-- Sources (OCG Skyblock repo): src/main/resources/look.yml, look/Look.java, look/LookCommand.java.
      The pack is built locally (tools/menuicons) and published here as downloads/ocg-skyblock-look-<sha1>.zip.
-     Checked 2026-12-08. -->
+     Checked 2026-12-08.
+     Visual rework 2026-12-14: the example menu is snippets/menus/spirit-main.html (scripts/render-menus.py),
+     which already uses the Cloud Harbour art. -->
+
+<div class="sky-hero sky-hero--photo" markdown>
+<img src="/skyblock/assets/shots/getting-started/aetheria-aerial.webp" alt="Aetheria, the Skyblock spawn, from the air">
+<div class="sky-hero__body" markdown>
+<span class="sky-label">Getting started</span>
 
 # The Cloud Harbour look
 
-OCG Skyblock has an optional look for the game's own screens, in the same sky blues as our menus:
+An optional look for the game's own screens, in the same sky blues as our menus.
+
+</div>
+</div>
+
+<div class="sky-split sky-split--menu" markdown>
+<div markdown>
+
+--8<-- "menus/spirit-main.html"
+
+</div>
+<div markdown>
+
+Our own menus already look like this. The look brings the same style to the rest of the game:
 
 - sky-blue buttons, sliders and tabs
 - cloud-white inventories, chests and other containers
 - a navy hotbar, and sky-blue XP and jump bars
 - our own loading screen with the OCG Skyblock logo
 - restyled advancements and recipe book
+
+</div>
+</div>
 
 It's a small extra resource pack that sits on top of the server pack. It only changes how
 screens look. Nothing about gameplay changes, and players who skip it don't miss anything.

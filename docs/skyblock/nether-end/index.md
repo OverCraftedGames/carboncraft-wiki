@@ -8,22 +8,51 @@ icon: material/fire
      300,000), generator-rates nether / the_end, modules/generators match-generator-world false;
      prices.yml blue_ice buy 350; tools/islands/special nether_starter.py / end_starter.py (layout,
      chest kits); code: dimension/Dimensions, spirit/SpiritVisits, settler HomeListener + Picks,
-     skyfront Collectors + FrontVisuals. Checked 2026-12-09. Checked against live 2026-12-12. -->
+     skyfront Collectors + FrontVisuals. Checked 2026-12-09. Checked against live 2026-12-12.
+     Visual rework 2026-12-14: hero is assets/spirits/ember_elder.webp (the spirit comes along); gate
+     cards use assets/spirits/ember_kindred.webp and ember_guardian.webp (the stage each gate needs);
+     menu icons ocg_network__menu_{cat_nether_end,sky_collector}.png; other cards use Material icons (no Nether or End
+     shots yet). -->
+
+<div class="sky-hero sky-hero--portrait" markdown>
+<img class="sky-hero__art" src="/skyblock/assets/spirits/ember_elder.webp" alt="An Ember spirit at the Elder stage">
+<div class="sky-hero__body" markdown>
+<span class="sky-label">Nether & End</span>
 
 # Nether & End
 
 Every island has its own private **Nether island** and **End island**, opened with two gates.
 Nobody else's portal leads to yours, and what you build there stays yours.
 
+</div>
+</div>
+
+<div class="sky-stats" markdown>
+<div markdown>**2** private islands</div>
+<div markdown>**100,000** coins, Nether Gate</div>
+<div markdown>**300,000** coins, End Gate</div>
+<div markdown>**8** generator levels</div>
+</div>
+
 ## Opening the gates
 
 Both gates are bought in the island upgrades menu (`/is upgrade`), but only once your
-[Island Spirit](../spirit/index.md) has grown enough:
+[Island Spirit](../spirit/index.md) has grown enough.
 
-| Gate | Your spirit needs to be | Price | Also needs |
-|---|---|---|---|
-| **Nether Gate** | [Kindred](../spirit/warmth.md#stages) | 100,000 coins | |
-| **End Gate** | [Guardian](../spirit/warmth.md#stages) | 300,000 coins | the Nether Gate |
+<div class="sky-gallery sky-gallery--pair" markdown>
+<div class="sky-card" markdown="1">
+<img class="sky-portrait" src="/skyblock/assets/spirits/ember_kindred.webp" alt="A Kindred spirit">
+**Nether Gate**
+Your spirit needs to be [Kindred](../spirit/warmth.md#stages).
+<span class="sky-num">100,000 coins</span>
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-portrait" src="/skyblock/assets/spirits/ember_guardian.webp" alt="A Guardian spirit">
+**End Gate**
+Your spirit needs to be [Guardian](../spirit/warmth.md#stages), and the island needs the Nether Gate.
+<span class="sky-num">300,000 coins</span>
+</div>
+</div>
 
 When your spirit reaches a gate's stage, it tells you, and island members get a chat message
 with a link to `/is upgrade`. Clicking a gate too early tells you what's missing and doesn't
@@ -34,10 +63,23 @@ they're open.
 
 ## Getting there
 
-- **The Nether:** build a Nether portal anywhere on your island (an obsidian frame, then light
-  it) and step through.
-- **The End:** your Nether island comes with a lit **End portal** on a blackstone dais.
-- **Getting home:** each island has a portal home on its north edge, or use `/is home`.
+<div class="sky-gallery sky-gallery--wide" markdown>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-fire:</div>
+**The Nether**
+Build a Nether portal anywhere on your island (an obsidian frame, then light it) and step through.
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-orbit-variant:</div>
+**The End**
+Your Nether island comes with a lit **End portal** on a blackstone dais.
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-home-import-outline:</div>
+**Getting home**
+Each island has a portal home on its north edge, or use `/is home`.
+</div>
+</div>
 
 Before a gate is open, a portal just tells you it doesn't lead anywhere yet.
 
@@ -45,25 +87,48 @@ Before a gate is open, a portal just tells you it doesn't lead anywhere yet.
 
 The first time your island goes through a portal, its Nether or End island appears.
 
-**The Nether island** is half crimson and half warped nylium, with a fungus tree of each, a
-soul sand patch with nether wart, a sunken lava pool and the broken corner of an old
-nether-brick fort. Its chest has:
+<div class="sky-gallery sky-gallery--pair" markdown>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-fire:</div>
+**The Nether island**
+Half crimson and half warped nylium, with a fungus tree of each, a soul sand patch with nether
+wart, a sunken lava pool and the broken corner of an old nether-brick fort.
+
+Its chest has:
 
 - 4 nether wart, 2 crimson fungus, 2 warped fungus, 8 bone meal
 - 4 soul torches and 4 bread
-- **1 blue ice and 4 soul soil**, for your first Nether generator (see below)
+- 1 blue ice and 4 soul soil, for your first [Nether generator](#generators)
 
-**The End island** is end stone with a small chorus grove and a little purpur shrine lit by
-end rods. The chest is inside the shrine: 4 chorus fruit, 2 chorus flowers, 2 end rods, 2
-popped chorus fruit and 4 bread.
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-moon-waning-crescent:</div>
+**The End island**
+End stone with a small chorus grove and a little purpur shrine lit by end rods.
+
+The chest is inside the shrine:
+
+- 4 chorus fruit, 2 chorus flowers, 2 end rods
+- 2 popped chorus fruit and 4 bread
+
+</div>
+</div>
 
 ## Generators
 
-Water boils away in the Nether, so the Nether has its own kind of generator: a **basalt
-generator**. Let lava flow over **soul soil** with **blue ice** next to it. The blocks it makes
-are your Nether ores. The lava pool on the starter island is a good place for it.
-
-In the End, an ordinary cobblestone generator (water and lava) works.
+<div class="sky-gallery sky-gallery--pair" markdown>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-lava-lamp:</div>
+**Nether: basalt generator**
+Water boils away in the Nether, so let lava flow over **soul soil** with **blue ice** next to
+it. The blocks it makes are your Nether ores. The starter island's lava pool is a good spot.
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-water:</div>
+**End: cobblestone generator**
+An ordinary cobblestone generator (water and lava) works in the End.
+</div>
+</div>
 
 The **generator rates** upgrade covers all three: each level you buy upgrades your main island,
 Nether and End generators together.
@@ -82,8 +147,9 @@ Nether and End generators together.
 A Nether generator earns a little more than your main island's at the same level, as a
 reward for opening the gate. The End one earns about the same.
 
-More blue ice is sold in `/shop` under Nether and End (350 coins), or craft it: 9 ice make
-packed ice, and 9 packed ice make blue ice.
+!!! tip "More blue ice"
+    It's sold in `/shop` under Nether and End (350 coins), or craft it: 9 ice make packed ice,
+    and 9 packed ice make blue ice.
 
 ## Your spirit comes along
 
@@ -97,27 +163,72 @@ the Nether and End still warm it up.
 
 ## What stays on the main island
 
-| | Nether & End |
-|---|---|
-| [Minions](../minions/index.md) | Yes, using the same minion slots |
-| [Settlers](../settlers/index.md) | No: homes, workstations and the pantry only count on the main island (beds explode there anyway) |
-| [Sky collector](../sky-fronts/collector.md) | No: it only works on the main island, under its sky. It still catches at full speed while you're in the Nether or End |
-| [Sky Fronts](../sky-fronts/index.md) | You get the chat message and the bar, but the weather, particles and lightning stay in the overworld sky |
+<div class="sky-gallery sky-gallery--wide" markdown>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-cube-outline:</div>
+**[Minions](../minions/index.md)**
+<span class="sky-num">Yes</span>
+They work in the Nether and End, using the same minion slots.
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-home-heart:</div>
+**[Settlers](../settlers/index.md)**
+<span class="sky-num">No</span>
+Homes, workstations and the pantry only count on the main island (beds explode there anyway).
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_sky_collector.png" alt="">
+**[Sky collector](../sky-fronts/collector.md)**
+<span class="sky-num">No</span>
+It only works on the main island, under its sky. It still catches at full speed while you're in the Nether or End.
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-weather-lightning-rainy:</div>
+**[Sky Fronts](../sky-fronts/index.md)**
+<span class="sky-num">Chat and bar only</span>
+You get the chat message and the bar, but the weather, particles and lightning stay in the overworld sky.
+</div>
+</div>
 
 ## Mobs
 
-The Nether island gets the usual Nether mobs: ghasts, zombified piglins and magma cubes. Your
-End island gets endermen. **Ghast fireballs can't break your blocks**, and endermen can't pick
-them up. If you'd rather have no monsters, the island owner can turn monster spawning off in
-the island settings (`/is settings`).
+<div class="sky-gallery sky-gallery--pair" markdown>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_cat_nether_end.png" alt="">
+**Nether island**
+The usual Nether mobs: ghasts, zombified piglins and magma cubes. **Ghast fireballs can't break
+your blocks.**
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_cat_nether_end.png" alt="">
+**End island**
+Endermen, and they **can't pick up your blocks**.
+</div>
+</div>
 
-There's **no ender dragon** and there are **no End cities** yet, so elytra and shulker shells
-can't be found at the moment.
+If you'd rather have no monsters, the island owner can turn monster spawning off in the island
+settings (`/is settings`).
+
+!!! info "No dragon yet"
+    There's **no ender dragon** and there are **no End cities** yet, so elytra and shulker shells
+    can't be found at the moment.
 
 ## Deleting, resetting and prestige
 
-- **Deleting your island** clears its Nether and End islands too.
-- **Prestige** gives you a new island with both gates closed again, and fresh Nether and End
-  islands the first time you go through.
-- If something goes badly wrong on your Nether or End island, staff can reset just that
-  island for you. The gate stays open and you get a fresh starter island.
+<div class="sky-gallery sky-gallery--wide" markdown>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-delete-outline:</div>
+**Deleting your island**
+Clears its Nether and End islands too.
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-star-shooting-outline:</div>
+**[Prestige](../prestige/index.md)**
+A new island with both gates closed again, and fresh Nether and End islands the first time you go through.
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-restore:</div>
+**Staff reset**
+If something goes badly wrong on your Nether or End island, staff can reset just that island. The gate stays open and you get a fresh starter island.
+</div>
+</div>

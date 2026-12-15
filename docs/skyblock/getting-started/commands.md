@@ -7,9 +7,54 @@ icon: material/console
      MinionsCommand, SellCommand, WeeklyWands, LookCommand, PrestigeCommand, StoreCommand,
      RewardsCommand, QuestCommand, OnboardingCommand. Island commands are
      SuperiorSkyblock2's. Checked 2026-12-03; prestige, store, rewards, quests, tutorial and vote
-     added 2026-12-10; /vote is our own menu since SKY-24 (vote/VoteCommand). Heirloom and quest reroll added, checked against live 2026-12-12. -->
+     added 2026-12-10; /vote is our own menu since SKY-24 (vote/VoteCommand). Heirloom and quest reroll added, checked against live 2026-12-12.
+     Visual rework 2026-12-14: jump cards with menu icons from assets/menus/icons/; tables kept. -->
+
+<div class="sky-hero sky-hero--portrait" markdown>
+<img class="sky-hero__art" src="/skyblock/assets/guides/islands.webp" alt="Captain Wren, the islands guide">
+<div class="sky-hero__body" markdown>
+<span class="sky-label">Getting started</span>
 
 # Commands
+
+Everything you can type on OCG Skyblock, in one list. Most of it also has a menu, so you rarely
+need more than the first command in each group.
+
+</div>
+</div>
+
+<div class="sky-gallery sky-gallery--wide" markdown>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_your_island.png" alt="">
+**[Your island](#your-island)**
+`/is` · `/spirit` · `/settlers`
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_story.png" alt="">
+**[Getting started](#getting-started)**
+`/tutorial` · `/quests` · `/rewards`
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_coins.png" alt="">
+**[Coins](#coins)**
+`/shop` · `/sell` · `/store`
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_front_now.png" alt="">
+**[Sky Fronts](#sky-fronts)**
+`/forecast`
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_keepsakes.png" alt="">
+**[Collecting](#collecting)**
+`/codex` · `/heirloom` · `/joinmessage`
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_beauty.png" alt="">
+**[Your game](#your-game)**
+`/look`
+</div>
+</div>
 
 ## Your island
 

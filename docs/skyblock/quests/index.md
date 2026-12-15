@@ -7,33 +7,92 @@ title: Quests
      rule, story chapters and rewards, challenge tiers and unlock-next, island life challenges,
      daily and weekly pools and bonuses); code: quest/QuestCommand. Updated 2026-12-10 for the
      launch challenge list (7 categories, 110 challenges) and the bigger daily (17) and weekly (14)
-     pools, as loaded on live. Challenge coins shared between members since 2026-12-10 (SKY-29). -->
+     pools, as loaded on live. Challenge coins shared between members since 2026-12-10 (SKY-29).
+     Visual rework 2026-12-14: hero spirits/grove_kindred.webp; story cards spirits/wisp.webp and
+     spirits/tide_kindred.webp; menu icons ocg_network__menu_{story,cat_crops,cat_ores,cat_wood,
+     cat_fishing,cat_mob,cat_building,forms}.png; Material icons for the tabs and the challenge
+     rules. No quest-book menu preview exists yet. -->
+
+<div class="sky-hero sky-hero--portrait" markdown>
+<img class="sky-hero__art" src="/skyblock/assets/spirits/grove_kindred.webp" alt="A Grove spirit at the Kindred stage">
+<div class="sky-hero__body" markdown>
+<span class="sky-label">Quests</span>
 
 # Quests
 
-`/quests` (or `/quest`) opens your quest book. It has four tabs:
+`/quests` (or `/quest`) opens your quest book: a story with your spirit, island challenges,
+and fresh daily and weekly quests.
 
-| Tab | What it is | Whose |
-|---|---|---|
-| **Story** | Ten chapters that follow your island spirit | Yours |
-| **Challenges** | A long list of goals in tiers | Your island's |
-| **Daily** | Three quick quests a day | Yours |
-| **Weekly** | Three bigger quests a week | Yours |
+</div>
+</div>
 
-`/quests story`, `/quests challenges`, `/quests daily` and `/quests weekly` open a tab
-straight away.
+<div class="sky-stats" markdown>
+<div markdown>**10** story chapters</div>
+<div markdown>**~110** challenges</div>
+<div markdown>**3** daily quests</div>
+<div markdown>**3** weekly quests</div>
+</div>
 
-- **Left-click** a quest to pin it, and its progress shows on your sidebar.
-- Some steps ask you to hand items in: click the quest to hand them in (shift-click pins it
-  instead).
-- Rewards that don't fit in your inventory go to your [/rewards mailbox](../getting-started/rewards.md).
+## The quest book
+
+It has four tabs. Each command opens its tab straight away.
+
+<div class="sky-gallery" markdown>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_story.png" alt="">
+**Story**
+Ten chapters that follow your island spirit.
+<span class="sky-num">Yours · `/quests story`</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-trophy-outline:</div>
+**Challenges**
+A long list of goals in tiers.
+<span class="sky-num">Your island's · `/quests challenges`</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-white-balance-sunny:</div>
+**Daily**
+Three quick quests a day.
+<span class="sky-num">Yours · `/quests daily`</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-calendar-week:</div>
+**Weekly**
+Three bigger quests a week.
+<span class="sky-num">Yours · `/quests weekly`</span>
+</div>
+</div>
+
+| You | It |
+|---|---|
+| ++left-button++ a quest | Pins it, and its progress shows on your sidebar |
+| Click a quest that asks for items | Hands them in |
+| ++shift++ + click that quest | Pins it instead |
+| ++right-button++ a daily quest | Swaps it for another, once a day |
+
+Rewards that don't fit in your inventory go to your [/rewards mailbox](../getting-started/rewards.md).
 
 ## Story
 
+<div class="sky-split" markdown>
+<div class="sky-gallery sky-gallery--pair">
+<div class="sky-card"><img class="sky-portrait" src="/skyblock/assets/spirits/wisp.webp" alt=""><strong>Chapter 1</strong><p>A little wisp appears.</p></div>
+<div class="sky-card"><img class="sky-portrait" src="/skyblock/assets/spirits/tide_kindred.webp" alt=""><strong>Chapter 10</strong><p>A Kindred friend.</p></div>
+</div>
+<div markdown>
+
 The story starts when you finish (or skip) the [tutorial](../getting-started/first-steps.md)
-and follows your [Island Spirit](../spirit/index.md) from a little wisp to a Kindred
-friend. Finishing a chapter opens the next. When a chapter is new, right-click your spirit to
-read it as a book.
+and follows your [Island Spirit](../spirit/index.md) from a little wisp to a Kindred friend.
+Finishing a chapter opens the next. When a chapter is new, right-click your spirit to read it
+as a book.
+
+Along the way you'll meet your spirit, start a farm and a first home, put a minion to work,
+make your first sale, welcome a [settler](../settlers/index.md), catch something from a
+[Sky Front](../sky-fronts/index.md) and visit your neighbours.
+
+</div>
+</div>
 
 | Chapter | Rewards |
 |---|---|
@@ -48,23 +107,59 @@ read it as a book.
 | 9. Finding its shape | 1,500 coins, 75 warmth |
 | 10. Growing together | 2,500 coins, 50 warmth, a random plushie |
 
-Along the way you'll meet your spirit, start a farm and a first home, put a minion to work,
-make your first sale, welcome a [settler](../settlers/index.md), catch something from a
-[Sky Front](../sky-fronts/index.md) and visit your neighbours.
-
 ## Challenges
 
-Challenges belong to the **island**: everything any member does counts. Each one is finished
-once per island, and everyone who was a member when it was finished can claim its reward
-once, whenever they like (even after leaving).
+<div class="sky-gallery sky-gallery--pair" markdown>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-island:</div>
+**They belong to the island**
+Everything any member does counts. Each challenge is finished once per island, and everyone
+who was a member when it was finished can claim its reward once, whenever they like (even
+after leaving).
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-hand-coin-outline:</div>
+**Coins are shared**
+A challenge's coins (and a tier's) are split evenly between everyone who can claim it, so on
+a 3-member island each claim pays a third. Everything else (minions, keys, plushies, warmth)
+goes whole to each member. On a solo island you get the full amount.
+</div>
+</div>
 
-**Coins are shared.** A challenge's coins (and a tier's) are split evenly between everyone who
-can claim it, so on a 3-member island each claim pays a third. Everything else (minions, keys,
-plushies, warmth) goes whole to each member. On a solo island you get the full amount.
+There are about **110 challenges** in seven categories:
 
-There are about **110 challenges** in seven categories: **Farming**, **Mining**,
-**Foraging**, **Fishing**, **Combat**, **Building** and **Island life** (all about your
-spirit: petting it, bringing offerings and growing it through every stage and form).
+<div class="sky-gallery" markdown>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_cat_crops.png" alt="">
+**Farming**
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_cat_ores.png" alt="">
+**Mining**
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_cat_wood.png" alt="">
+**Foraging**
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_cat_fishing.png" alt="">
+**Fishing**
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_cat_mob.png" alt="">
+**Combat**
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_cat_building.png" alt="">
+**Building**
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_forms.png" alt="">
+**Island life**
+All about your spirit: petting it, bringing offerings and growing it through every stage and
+form.
+</div>
+</div>
 
 Each category has four tiers: **Novice**, **Adept**, **Expert** and **Master**. Finish 3
 challenges in a tier to open the next one. Every challenge pays coins (more in higher tiers),
@@ -82,11 +177,21 @@ Fishing's Adept tier gives minion fuel, and Building gives flower pots, a bed an
 
 ## Daily and weekly quests
 
-Each day you get **3 daily quests**, picked at random. Don't fancy one? **Right-click** it to
-swap it for another, once a day. Each week you get **3 weekly quests**, which can't be
-swapped.
+<div class="sky-gallery sky-gallery--pair" markdown>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-white-balance-sunny:</div>
+**Daily: 3 a day**
+Picked at random. Don't fancy one? ++right-button++ it to swap it for another, once a day.
+<span class="sky-num">Resets at 00:00 UTC</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-calendar-week:</div>
+**Weekly: 3 a week**
+Bigger quests, which can't be swapped.
+<span class="sky-num">Resets on Monday at 00:00 UTC</span>
+</div>
+</div>
 
-Daily quests reset at **00:00 UTC**, and weekly ones on **Monday** at the same time.
 Unfinished quests are simply replaced: no streaks to lose.
 
 | Daily quest | Reward |

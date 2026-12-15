@@ -4,15 +4,37 @@ icon: material/crown-outline
 
 <!-- Sources (OCG Skyblock repo): docs/design/ranks.md (perk tables, OCG+, losing a rank,
      no-rank baseline; set 2026-12-03), ranks.yml (island size and member bonuses, cap 200),
-     sell-wands.yml (weekly wand). Rank prices aren't final, so none are listed. Checked 2026-12-10. -->
+     sell-wands.yml (weekly wand). Rank prices aren't final, so none are listed. Checked 2026-12-10.
+     Visual rework 2026-12-14: rank ladder is a sky-path; collector skins use assets/props/
+     sky_collector_prism.webp and sky_collector_radiant.webp; island size shown with island renders. -->
+
+<div class="sky-hero sky-hero--portrait" markdown>
+<img class="sky-hero__art" src="/skyblock/assets/props/sky_collector_radiant.webp" alt="The Radiant sky collector skin">
+<div class="sky-hero__body" markdown>
+<span class="sky-label">Ranks & store</span>
 
 # Ranks & OCG+
+
+Your network rank and OCG+ work on Skyblock too: a bigger island, more homes and vaults, and
+looks for your spirit and sky collector.
+
+</div>
+</div>
 
 ## Ranks
 
 Network ranks are bought once on the [OCG Network store](https://minecraft.ocgames.xyz/ranks.html)
-and work on every OCG server. From lowest to highest they're **Glow**, **Shine**, **Dazzle**,
-**Prism** and **Radiant**, and each one has every perk of the ranks below it.
+and work on every OCG server. Each one has every perk of the ranks below it.
+
+<ol class="sky-path">
+<li><strong>Glow</strong>+10 island<br><em>2 homes</em></li>
+<li><strong>Shine</strong>+20 island<br><em>3 homes</em></li>
+<li><strong>Dazzle</strong>+30 island<br><em>5 homes</em></li>
+<li><strong>Prism</strong>+45 island<br><em>8 homes</em></li>
+<li><strong>Radiant</strong>+60 island<br><em>12 homes</em></li>
+</ol>
+
+<p class="sky-caption">From lowest to highest. The full list of perks is below.</p>
 
 ### Island and convenience perks
 
@@ -52,13 +74,34 @@ again.
 | [Spirit](../spirit/index.md) name style | | 8 colours | + 8 colours | + 6 gradients | + rainbow and 3 animated shimmers |
 | [Sky collector](../sky-fronts/collector.md) skin | | | | Prism | + Radiant |
 
+<div class="sky-gallery sky-gallery--pair" markdown>
+<div class="sky-card" markdown="1">
+<img class="sky-portrait" src="/skyblock/assets/props/sky_collector_prism.webp" alt="">
+**Prism collector**
+Prism and Radiant
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-portrait" src="/skyblock/assets/props/sky_collector_radiant.webp" alt="">
+**Radiant collector**
+Radiant
+</div>
+</div>
+
 Name styles are picked on the Name style page of the spirit menu, and collector skins with
 the **Collector look** button in the collector's menu. They're looks only: none of them
 changes warmth, settlers, minions, fronts or prices.
 
 ## OCG+
 
-OCG+ is the network's monthly subscription, with three tiers. On Skyblock it gives:
+OCG+ is the network's monthly subscription, with three tiers.
+
+<div class="sky-stats" markdown>
+<div markdown>**3** tiers</div>
+<div markdown>**1.5×** weekly sell wand</div>
+<div markdown>**2×** vote keys</div>
+</div>
+
+On Skyblock it gives:
 
 | Perk | Charged | Overcharged | Supercharged |
 |---|---|---|---|

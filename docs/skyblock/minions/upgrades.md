@@ -4,18 +4,64 @@ icon: material/fire
 
 <!-- Sources (OCG Skyblock repo): minion-upgrades.yml (fuels, auto-smelter, compactor),
      config.yml minions.upgrade-slots (2), prices.yml minion-supplies (900 / 6,000 / 6,000).
-     Checked 2026-12-03. Checked against live 2026-12-12. -->
+     Checked 2026-12-03. Checked against live 2026-12-12.
+     Visual rework 2026-12-14: hero is the minions guide skin (assets/guides/minions.webp); menu preview
+     snippets/menus/minion.html; menu icon minecraft__coal.png; Material icons
+     for the auto-smelter and compactor (no item art for them). -->
+
+<div class="sky-hero sky-hero--portrait" markdown>
+<img class="sky-hero__art" src="/skyblock/assets/guides/minions.webp" alt="The minions guide at spawn">
+<div class="sky-hero__body" markdown>
+<span class="sky-label">Minions</span>
 
 # Fuel & upgrades
 
-Every minion has **two upgrade slots**. Put in at most one of each: fuel, an auto-smelter or
-a compactor. Upgrades stay in the minion when you pick it up.
+Every minion has **two upgrade slots**. Fill them to make it faster, cook what it makes or
+pack its storage into blocks.
+
+</div>
+</div>
+
+<div class="sky-gallery sky-gallery--wide" markdown>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/minecraft__coal.png" alt="">
+**[Fuel](#fuel)**
+Makes the minion work faster. Burns one item at a time.
+<span class="sky-num">up to 25% faster</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-fire:</div>
+**[Auto-smelter](#auto-smelter)**
+Smelts what the minion makes as it makes it.
+<span class="sky-num">6,000 coins, never used up</span>
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-arrow-collapse-all:</div>
+**[Compactor](#compactor)**
+Packs the minion's storage into blocks.
+<span class="sky-num">6,000 coins, never used up</span>
+</div>
+</div>
+
+<div class="sky-split sky-split--menu" markdown>
+<div markdown>
+
+--8<-- "menus/minion.html"
+
+</div>
+<div markdown>
+
+Put in **at most one of each**: fuel, an auto-smelter or a compactor. Upgrades stay in the
+minion when you pick it up.
 
 In the [minion menu](index.md#the-minion-menu), click an upgrade slot while holding the item
-(right-click puts in just one), or shift-click it from your inventory. Click a filled slot with
-an empty hand to take it out.
+(++right-button++ puts in just one), or shift-click it from your inventory. Click a filled slot
+with an empty hand to take it out.
 
 All three are sold in `/shop minion-supplies`.
+
+</div>
+</div>
 
 ## Fuel
 
@@ -29,8 +75,9 @@ Fuel makes a minion work faster. A stack burns one item at a time, like a furnac
 | Blaze rod | 10% | 1 hour |
 | **Minion Fuel** (900 coins) | 25% | 24 hours |
 
-Fuel burns in **real time**: while the island is unloaded, while the minion is paused or full,
-and while the server is off. To switch fuels, take the old one out first.
+!!! info "Fuel burns in real time"
+    It keeps burning while the island is unloaded, while the minion is paused or full, and while
+    the server is off. To switch fuels, take the old one out first.
 
 A [Smith settler](../settlers/recipes.md#smith) can make Minion Fuel from coal.
 
