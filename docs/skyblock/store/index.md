@@ -32,6 +32,6 @@ Coins and keys for voting, and the vote party.
 <div class="sky-card" markdown="1">
 <img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_credits.png" alt="">
 **[Credits store](credits-store.md)**
-OCG+, sell wands, minions, join messages and plushies for Credits.
+OCG+, sell wands, minions, join messages, particle trails and plushies for Credits.
 </div>
 </div>

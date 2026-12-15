@@ -6,7 +6,9 @@ icon: material/storefront-outline
      rotation), menus/store.yml (confirm screen), join-messages.yml (prices), sell-wands.yml;
      code: store/CreditStore, store/WeeklyPicks. Live store.yml matches the repo. Checked 2026-12-10.
      Visual rework 2026-12-14: the store menu is snippets/menus/store.html (scripts/render-menus.py);
-     category cards use menu icons from assets/menus/icons/. -->
+     category cards use menu icons from assets/menus/icons/.
+     Particle trails added 2026-12-15 (SKY-11): trails.yml (12 trails, prices), menus/trails.yml;
+     the trails menu is snippets/menus/trails.html. Code: trail/TrailService, trail/TrailRenderer. -->
 
 <div class="sky-hero sky-hero--portrait" markdown>
 <img class="sky-hero__art sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_credits.png" alt="Credits">
@@ -58,6 +60,11 @@ until you click **Buy**. If you can't afford it, it tells you how many Credits y
 <div class="sky-card" markdown="1">
 <img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_voice.png" alt="">
 **[Join messages](#join-messages)**
+<span class="sky-num">500 to 1,000</span>
+</div>
+<div class="sky-card" markdown="1">
+<img class="sky-icon" src="/skyblock/assets/menus/icons/minecraft__blaze_powder.png" alt="">
+**[Particle trails](#particle-trails)**
 <span class="sky-num">500 to 1,000</span>
 </div>
 <div class="sky-card" markdown="1">
@@ -115,6 +122,40 @@ soon as you buy it.
 | 500 | Sprout, Cloud Drift |
 | 750 | Minion Crew, Starfall |
 | 1,000 | Skyfall, Island Royalty |
+
+### Particle trails
+
+<div class="sky-split sky-split--menu" markdown>
+<div markdown>
+
+--8<-- "menus/trails.html"
+
+</div>
+<div markdown>
+
+Particles that follow you around. Every trail has three looks:
+
+- **Walking:** while you walk.
+- **Aura:** while you stand still.
+- **Flight:** while you fly or glide with an elytra.
+
+You can wear a different trail for each, so a walking trail, an aura and a flight trail can
+all come from different sets. Open **`/trails`**, pick a tab, and click a trail you own to wear
+it. A trail you buy is worn straight away.
+
+</div>
+</div>
+
+| Credits | Trails |
+|---|---|
+| 500 | Petal Drift, Cloud Puffs, Fireflies, Melody |
+| 750 | Embers, Frostbite, Lovestruck, Stardust |
+| 1,000 | Aurora, Prism, Seraph, Thunderhead |
+
+!!! tip "Try before you buy"
+    Right-click any trail in `/trails` to try it on for 10 seconds. Only you see a preview.
+
+The eye button in `/trails` sets whose trails you see: everyone's, only yours, or none.
 
 ### Plushies
 

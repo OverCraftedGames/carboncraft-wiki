@@ -213,9 +213,10 @@ store:
     - {node: category, slot: 12, item: {material: blaze_rod}, vars: {name: "<#F2994A><bold>Sell Wands", lore: "<gray>Sell a chest's contents in one click."}}
     - {node: category, slot: 14, item: {material: cobblestone}, vars: {name: "<#7FB069><bold>Minions", lore: "<gray>New minions every week, and a mystery minion."}}
     - {node: category, slot: 16, item: {material: name_tag}, vars: {name: "<#9DA3A6><bold>Join Messages", lore: "<gray>What everyone sees when you join and leave."}}
-    - {node: category, slot: 20, item: {material: allay_spawn_egg}, vars: {name: "<#7FB069><bold>Small Plushies", lore: "<gray>100 Credits each."}}
-    - {node: category, slot: 22, item: {material: axolotl_spawn_egg}, vars: {name: "<#F2C94C><bold>Medium Plushies", lore: "<gray>150 Credits each."}}
-    - {node: category, slot: 24, item: {material: armadillo_spawn_egg}, vars: {name: "<#EB5757><bold>Large Plushies", lore: "<gray>200 Credits each."}}
+    - {node: category, slot: 19, item: {material: blaze_powder}, vars: {name: "<#C9A7F5><bold>Particle Trails", lore: "<gray>Particles that follow you as you walk, stand still or fly."}}
+    - {node: category, slot: 21, item: {material: allay_spawn_egg}, vars: {name: "<#7FB069><bold>Small Plushies", lore: "<gray>100 Credits each."}}
+    - {node: category, slot: 23, item: {material: axolotl_spawn_egg}, vars: {name: "<#F2C94C><bold>Medium Plushies", lore: "<gray>150 Credits each."}}
+    - {node: category, slot: 25, item: {material: armadillo_spawn_egg}, vars: {name: "<#EB5757><bold>Large Plushies", lore: "<gray>200 Credits each."}}
 
 # Voting: four sites ready, six voted.
 vote:
@@ -290,3 +291,26 @@ page-icons:
   - minecraft:emerald
   - minecraft:oak_door
   - minecraft:cake
+
+# Particle trails (/trails): the Walking tab, wearing Petal Drift, owning Fireflies, the rest locked.
+trails:
+  file: trails.yml
+  auto: true
+  hide: [previous-page, next-page]
+  vars: {kind: "<#A8E6A1>Walking", view: "<green>Everyone's trails"}
+  place:
+    - {node: tabs.walk, item: {glint: true}}
+    - {node: tabs.aura}
+    - {node: tabs.flight}
+    - {node: worn, slot: 10, item: {material: pink_petals}, vars: {"name": "<#F7A8C8>Petal Drift", "price": "500", "kinds": "<#A8E6A1>Walking<gray>, <#F5D88A>Aura<gray>, <#9ED8F5>Flight", "description": "<gray>Soft cherry petals that follow\n<gray>you and drift down around you."}}
+    - {node: locked, slot: 11, item: {material: white_wool}, vars: {"name": "<#E8F4FF>Cloud Puffs", "price": "500", "kinds": "<#A8E6A1>Walking<gray>, <#F5D88A>Aura<gray>, <#9ED8F5>Flight", "description": "<gray>Little puffs of cloud with\n<gray>every step you take."}}
+    - {node: owned, slot: 12, item: {material: glow_berries}, vars: {"name": "<#F5E27A>Fireflies", "price": "500", "kinds": "<#A8E6A1>Walking<gray>, <#F5D88A>Aura<gray>, <#9ED8F5>Flight", "description": "<gray>A few fireflies that keep you\n<gray>company wherever you go."}}
+    - {node: locked, slot: 13, item: {material: note_block}, vars: {"name": "<#9DE3B0>Melody", "price": "500", "kinds": "<#A8E6A1>Walking<gray>, <#F5D88A>Aura<gray>, <#9ED8F5>Flight", "description": "<gray>Colourful notes that bounce\n<gray>along behind you."}}
+    - {node: locked, slot: 14, item: {material: blaze_powder}, vars: {"name": "<#FFAA55>Embers", "price": "750", "kinds": "<#A8E6A1>Walking<gray>, <#F5D88A>Aura<gray>, <#9ED8F5>Flight", "description": "<gray>Warm sparks from a cosy fire\n<gray>trailing at your heels."}}
+    - {node: locked, slot: 15, item: {material: snowball}, vars: {"name": "<#B8E2F8>Frostbite", "price": "750", "kinds": "<#A8E6A1>Walking<gray>, <#F5D88A>Aura<gray>, <#9ED8F5>Flight", "description": "<gray>Snowflakes swirl around you\n<gray>like a winter breeze."}}
+    - {node: locked, slot: 16, item: {material: pink_dye}, vars: {"name": "<#FF8FB1>Lovestruck", "price": "750", "kinds": "<#A8E6A1>Walking<gray>, <#F5D88A>Aura<gray>, <#9ED8F5>Flight", "description": "<gray>Hearts float up wherever\n<gray>you wander."}}
+    - {node: locked, slot: 19, item: {material: glowstone_dust}, vars: {"name": "<#FFE29A>Stardust", "price": "750", "kinds": "<#A8E6A1>Walking<gray>, <#F5D88A>Aura<gray>, <#9ED8F5>Flight", "description": "<gray>Golden dust that fades to\n<gray>white as it settles."}}
+    - {node: locked, slot: 20, item: {material: prismarine_crystals}, vars: {"name": "<gradient:#7DF9C4:#7AA8FF:#C28CFF>Aurora</gradient>", "price": "1,000", "kinds": "<#A8E6A1>Walking<gray>, <#F5D88A>Aura<gray>, <#9ED8F5>Flight", "description": "<gray>The colours of the northern\n<gray>sky, shifting as you move."}}
+    - {node: locked, slot: 21, item: {material: amethyst_shard}, vars: {"name": "<rainbow>Prism</rainbow>", "price": "1,000", "kinds": "<#A8E6A1>Walking<gray>, <#F5D88A>Aura<gray>, <#9ED8F5>Flight", "description": "<gray>Every colour of the rainbow,\n<gray>one after another."}}
+    - {node: locked, slot: 22, item: {material: feather}, vars: {"name": "<#FFFFFF>Seraph", "price": "1,000", "kinds": "<#A8E6A1>Walking<gray>, <#F5D88A>Aura<gray>, <#9ED8F5>Flight", "description": "<gray>Wings of light on your back\n<gray>and a halo over your head."}}
+    - {node: locked, slot: 23, item: {material: lightning_rod}, vars: {"name": "<#A8C8FF>Thunderhead", "price": "1,000", "kinds": "<#A8E6A1>Walking<gray>, <#F5D88A>Aura<gray>, <#9ED8F5>Flight", "description": "<gray>A little storm cloud that\n<gray>crackles with sparks."}}
