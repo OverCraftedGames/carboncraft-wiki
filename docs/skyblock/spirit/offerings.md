@@ -6,10 +6,26 @@ icon: material/gift-outline
      visitor limits (1 pet + 3 gifts, 5 warmth), offering reach 8 blocks, spirit daily
      cap 50. Checked 2026-12-03. -->
 
+<div class="sky-hero sky-hero--portrait" markdown>
+<img class="sky-hero__art" src="/skyblock/assets/spirits/hearth_kindred.webp" alt="A Hearth spirit at the Kindred stage">
+<div class="sky-hero__body" markdown>
+<span class="sky-label">Island Spirit</span>
+
 # Offerings
 
 Give your spirit something it likes and it gives warmth, and usually affinity toward one of
 its [forms](forms.md).
+
+</div>
+</div>
+
+<div class="sky-split sky-split--menu" markdown>
+<div markdown>
+
+--8<-- "menus/spirit-main.html"
+
+</div>
+<div markdown>
 
 Put an item in the **offering slot** of the spirit menu, or shift-click it from your inventory
 while the menu is open. The spirit takes one at a time, and you need to be within **8 blocks**
@@ -17,6 +33,9 @@ of it. Anything it doesn't want is handed back.
 
 Members can give it up to **50 warmth a day** from pets and offerings together. After that it
 politely turns things down (you keep them). Visitors can leave up to three gifts.
+
+</div>
+</div>
 
 ## What it likes
 

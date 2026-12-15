@@ -5,14 +5,16 @@ title: Skyblock
 
 <!-- Sources (OCG Skyblock repo): README.md, docs/design/*.md build orders (what is built),
      plugin.yml commands. Only systems built in the core plugin are covered. Checked 2026-12-03; checked against live 2026-12-12;
-     quests, prestige, ranks and store added 2026-12-10. -->
+     quests, prestige, ranks and store added 2026-12-10.
+     Visual rework 2026-12-14: hero is an in-game shot of Aetheria (Complementary shaders),
+     docs/skyblock/assets/shots/getting-started/aetheria-plaza.webp. -->
 
-<div class="ocg-hero" markdown>
-<img class="ocg-hero__logo" src="../assets/ocg-logo.png" alt="OCG">
-<div markdown>
-<p class="ocg-hero__label">Wiki · Coming soon</p>
+<div class="sky-hero sky-hero--photo" markdown>
+<img src="/skyblock/assets/shots/getting-started/aetheria-plaza.webp" alt="The plaza in Aetheria, the Skyblock spawn, with the spawn guides around the fountain">
+<div class="sky-hero__body" markdown>
+<span class="sky-label">Wiki · Coming soon</span>
 
-# OCG <em>Skyblock</em>
+# OCG Skyblock
 
 Start on a rock in the sky and grow it into a home: minions to do the hard work, an island
 spirit that grows with you, settlers who move in, and sky weather that drops things you
@@ -35,58 +37,42 @@ can't get anywhere else.
 
 ## What makes it different
 
-<div class="grid cards" markdown>
-
--   :material-star-four-points-outline:{ .lg .middle } **[Island Spirit](spirit/index.md)**
-
-    ---
-
-    Every island has a spirit. Play on your island to warm it up, and it grows, changes
-    form and blesses the island.
-
--   :material-weather-lightning-rainy:{ .lg .middle } **[Sky Fronts](sky-fronts/index.md)**
-
-    ---
-
-    Petal Rain, Thunderstorms, Frost, Mist and the rare Aurora and Meteor Shower roll across
-    the sky a few times a day.
-    Your sky collector catches what they bring.
-
--   :material-home-heart:{ .lg .middle } **[Settlers](settlers/index.md)**
-
-    ---
-
-    Build cozy homes and settlers move in, take up a job, make goods and become your
-    friends.
-
--   :material-fire:{ .lg .middle } **[Nether & End](nether-end/index.md)**
-
-    ---
-
-    Grow your spirit to open your island's own Nether and End islands, each with its own
-    generator.
-
--   :material-cube-outline:{ .lg .middle } **[Minions](minions/index.md)**
-
-    ---
-
-    61 little helpers that mine, farm, fight, chop and fish for your island, even while
-    you're away.
-
--   :material-script-text-outline:{ .lg .middle } **[Quests](quests/index.md)**
-
-    ---
-
-    A ten-chapter story with your spirit, island challenges, and fresh daily and weekly
-    quests.
-
--   :material-star-shooting-outline:{ .lg .middle } **[Prestige](prestige/index.md)**
-
-    ---
-
-    Grown your spirit all the way? Start over for new island types, a title and perks that
-    last forever.
-
+<div class="sky-gallery sky-gallery--wide" markdown>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown><img src="/skyblock/assets/spirits/bloom_kindred_idle.webp" alt=""></div>
+**[Island Spirit](spirit/index.md)**
+Every island has a spirit. Play on your island to warm it up, and it grows, changes form and blesses the island.
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-weather-lightning-rainy:</div>
+**[Sky Fronts](sky-fronts/index.md)**
+Petal Rain, Thunderstorms, Frost, Mist and the rare Aurora and Meteor Shower roll across the sky a few times a day. Your sky collector catches what they bring.
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-home-heart:</div>
+**[Settlers](settlers/index.md)**
+Build cozy homes and settlers move in, take up a job, make goods and become your friends.
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-fire:</div>
+**[Nether & End](nether-end/index.md)**
+Grow your spirit to open your island's own Nether and End islands, each with its own generator.
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-cube-outline:</div>
+**[Minions](minions/index.md)**
+61 little helpers that mine, farm, fight, chop and fish for your island, even while you're away.
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown>:material-script-text-outline:</div>
+**[Quests](quests/index.md)**
+A ten-chapter story with your spirit, island challenges, and fresh daily and weekly quests.
+</div>
+<div class="sky-card" markdown="1">
+<div class="sky-card__art" markdown><img src="/skyblock/assets/spirits/starlit_elder.webp" alt=""></div>
+**[Prestige](prestige/index.md)**
+Grown your spirit all the way? Start over for new island types, a title and perks that last forever.
+</div>
 </div>
 
 ## Collecting

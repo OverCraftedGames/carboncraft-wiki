@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{#- Mark Skyblock pages on <html> before the first paint, so they open in the light Cloud
+    Harbour look (ocg-skyblock.css) without a flash of the dark Survival theme.
+    ocg-server.js keeps the mark right on instant navigation. -#}
+{% block extrahead %}
+  <script>
+    if (location.pathname.indexOf("/skyblock/") === 0) document.documentElement.classList.add("ocg-sky");
+  </script>
+{% endblock %}

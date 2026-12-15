@@ -1,0 +1,91 @@
+# Menu previews for the Skyblock pages, drawn by scripts/render-menus.py into snippets/menus/<id>.html.
+# Layout, titles, icons, names and lore all come from the plugin's live menus/*.yml. This file only
+# picks an example state so placeholders read naturally: one island, used on every Spirit page.
+#
+#   file / view   the menu file in plugins/OCGSkyblock/menus and the menu inside it
+#   vars          placeholder values; percent also draws <progress>
+#   form-icon     what {form-icon} shows (the spirit's active form icon)
+#   dynamic       listed entries (forms, stages) in the view's slot list, each with its state
+#                 (a template key in the view: active, unlocked, progress, locked, ...)
+#   island        stage + unlocked forms, for a <lines> summary of the island's perks
+#   hide          static items to leave out
+
+# The example island: Alex's spirit Bramble, a Kindred with Stone and Bloom unlocked, showing Bloom.
+spirit-main:
+  file: spirit.yml
+  view: main
+  form-icon: pink_tulip
+  vars: &bramble
+    spirit: "<white>Bramble"
+    owner: "Alex"
+    stage: "Kindred"
+    form: "<light_purple>Bloom"
+    warmth: "3,120"
+    next_stage: "Guardian"
+    next_warmth: "5,500"
+    to_next: "2,380"
+    percent: 21
+    today: 32
+    today_cap: 50
+    voice: "<green>Occasional"
+    effects: "<green>Full"
+    gifts_left: 3
+
+spirit-visitor:
+  file: spirit.yml
+  view: visitor
+  form-icon: pink_tulip
+  vars: *bramble
+
+spirit-forms:
+  file: spirit.yml
+  view: forms
+  form-icon: pink_tulip
+  vars: *bramble
+  dynamic:
+    - entries:
+        - {form: stone, state: unlocked}
+        - {form: bloom, state: active}
+        - {form: grove, state: progress, vars: {have: "1,120"}}
+        - {form: tide, state: progress, vars: {have: 430}}
+        - {form: ember, state: progress, vars: {have: 210}}
+        - {form: hearth, state: progress, vars: {have: 760}}
+        - {form: aurora, state: locked}
+        - {form: starlit, state: locked}
+        - {form: comet, state: locked}
+
+spirit-blessings:
+  file: spirit.yml
+  view: blessings
+  form-icon: pink_tulip
+  vars: *bramble
+  island: {stage: kindred, forms: [stone, bloom]}
+  dynamic:
+    - slots: stage-slots
+      entries:
+        - {stage: wisp, state: stage-active}
+        - {stage: sprite, state: stage-active}
+        - {stage: kindred, state: stage-active}
+        - {stage: guardian, state: stage-locked}
+        - {stage: elder, state: stage-locked}
+    - slots: form-slots
+      icons-from: forms
+      entries:
+        - {form: stone, state: form-active}
+        - {form: bloom, state: form-active}
+        - {form: grove, state: form-locked}
+        - {form: tide, state: form-locked}
+        - {form: ember, state: form-locked}
+        - {form: hearth, state: form-locked}
+        - {form: aurora, state: form-locked}
+        - {form: starlit, state: form-locked}
+        - {form: comet, state: form-locked}
+
+# Item icons the pages use outside menu previews (written to docs/skyblock/assets/menus/icons/).
+page-icons:
+  - minecraft:bricks
+  - minecraft:wheat
+  - minecraft:hopper
+  - minecraft:emerald
+  - minecraft:oak_door
+  - minecraft:cake

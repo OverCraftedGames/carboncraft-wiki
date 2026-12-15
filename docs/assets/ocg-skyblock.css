@@ -1,0 +1,672 @@
+/* OCG Skyblock wiki: the Cloud Harbour look, as in the game's menus (OCG Skyblock repo,
+   docs/design/menus.md): a pale sky, pixel clouds, frosted white panels, navy text and sky-blue
+   accents. Light, and only on Skyblock pages: <html> gets the ocg-sky class from
+   overrides/main.html (first paint) and ocg-server.js (instant navigation). Survival keeps
+   the dark OCG look in ocg-survival.css. */
+@import url("https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;600;700&display=swap");
+
+html.ocg-sky body[data-md-color-scheme] {
+  color-scheme: light;
+  /* Cloud Harbour palette (menu_backgrounds.py) */
+  --sky-top: #dcf0fc;
+  --sky-bottom: #a9d4f0;
+  --sky-accent: #7cc0f0;
+  --sky-edge: #5a9fd6;
+  --sky-frost: #f7fcff;
+  --sky-frost-shade: #ddeef9;
+  --sky-ring: #9ccbec;
+  --sky-navy: #24476b;
+  --sky-navy-2: #1a3452;
+  --sky-text: #3b5b7d;
+  --sky-muted: #6b88a6;
+  --sky-link: #1f6fb8;
+  --sky-panel: rgba(247, 252, 255, 0.86);
+  --sky-line: rgba(90, 159, 214, 0.28);
+  --sky-pixel: "Pixelify Sans", "Montserrat", system-ui, sans-serif;
+
+  --ocg-accent: var(--sky-edge);
+  --ocg-accent-rgb: 90, 159, 214;
+  --ocg-text: var(--sky-navy);
+  --ocg-text-2: var(--sky-text);
+  --ocg-muted: var(--sky-muted);
+  --ocg-teal: var(--sky-link);
+  --ocg-line: var(--sky-line);
+  --ocg-line-strong: var(--sky-ring);
+  --ocg-surface: var(--sky-panel);
+  --ocg-surface-2: #ffffff;
+  --ocg-bg: var(--sky-top);
+  --ocg-bg-2: #eef7fd;
+
+  --md-default-bg-color: var(--sky-top);
+  --md-default-fg-color: rgba(36, 71, 107, 0.94);
+  --md-default-fg-color--light: rgba(59, 91, 125, 0.82);
+  --md-default-fg-color--lighter: rgba(107, 136, 166, 0.6);
+  --md-default-fg-color--lightest: rgba(90, 159, 214, 0.14);
+  --md-typeset-color: var(--sky-text);
+  --md-primary-fg-color: var(--sky-link);
+  --md-primary-fg-color--light: #3d8fd6;
+  --md-primary-fg-color--dark: var(--sky-navy);
+  --md-primary-bg-color: var(--sky-navy);
+  --md-primary-bg-color--light: var(--sky-muted);
+  --md-accent-fg-color: var(--sky-edge);
+  --md-accent-fg-color--transparent: rgba(90, 159, 214, 0.12);
+  --md-accent-bg-color: #ffffff;
+  --md-typeset-a-color: var(--sky-link);
+  --md-code-bg-color: rgba(124, 192, 240, 0.18);
+  --md-code-fg-color: var(--sky-navy-2);
+  --md-typeset-mark-color: rgba(124, 192, 240, 0.35);
+  --md-typeset-table-color: var(--sky-line);
+  --md-typeset-table-color--light: rgba(124, 192, 240, 0.08);
+  --md-footer-fg-color: var(--sky-navy);
+  --md-footer-fg-color--light: var(--sky-muted);
+  --md-footer-fg-color--lighter: rgba(107, 136, 166, 0.8);
+  --md-footer-bg-color: rgba(247, 252, 255, 0.7);
+  --md-footer-bg-color--dark: rgba(220, 240, 252, 0.8);
+  --md-admonition-bg-color: var(--sky-panel);
+  --md-admonition-fg-color: var(--sky-text);
+  --md-shadow-z2: 0 18px 40px rgba(36, 71, 107, 0.18);
+
+  /* The sky, with a few pixel clouds fixed behind everything. */
+  background-color: var(--sky-top);
+  background-image:
+    url("../skyblock/assets/art/cloud-c.png"),
+    url("../skyblock/assets/art/cloud-a.png"),
+    url("../skyblock/assets/art/cloud-b.png"),
+    url("../skyblock/assets/art/cloud-a.png"),
+    linear-gradient(180deg, var(--sky-top) 0%, #c6e4f7 55%, var(--sky-bottom) 100%);
+  background-size: 309px 147px, 222px 123px, 171px 93px, 148px 82px, auto;
+  background-position: 4% 14%, 96% 30%, 12% 72%, 88% 92%, 0 0;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  image-rendering: auto;
+}
+html.ocg-sky { background-color: #dcf0fc; }
+
+/* Pixel art stays crisp wherever it's scaled up. */
+.ocg-sky .md-typeset img.px,
+.ocg-sky .sky-menu img,
+.ocg-sky .sky-icon { image-rendering: pixelated; }
+
+/* No notched HUD corners on Skyblock: Cloud Harbour is soft and rounded. */
+.ocg-sky .md-typeset .ocg-hero,
+.ocg-sky .md-typeset .ocg-ip,
+.ocg-sky .md-typeset table:not([class]),
+.ocg-sky .md-typeset .admonition,
+.ocg-sky .md-typeset details,
+.ocg-sky .md-typeset .grid.cards > ul > li,
+.ocg-sky .md-typeset .grid.cards > ol > li,
+.ocg-sky .md-search__form,
+.ocg-sky [data-md-toggle="search"]:checked ~ .md-header .md-search__form,
+.ocg-sky .md-top,
+.ocg-sky .md-typeset code {
+  clip-path: none;
+  background-image: none;
+  border-radius: 12px;
+}
+.ocg-sky .md-typeset code { border-radius: 6px; }
+
+/* Header and server tabs: frosted white over the sky. */
+.ocg-sky .md-header,
+.ocg-sky .md-tabs {
+  background: rgba(247, 252, 255, 0.78);
+  backdrop-filter: blur(12px) saturate(1.2);
+  color: var(--sky-navy);
+  border-bottom: 1px solid var(--sky-line);
+}
+.ocg-sky .md-header--shadow { box-shadow: 0 6px 24px rgba(36, 71, 107, 0.08); }
+.ocg-sky .md-tabs__link { color: var(--sky-muted); }
+.ocg-sky .md-tabs__link:hover,
+.ocg-sky .md-tabs__link:focus { color: var(--sky-navy); }
+.ocg-sky .md-tabs__item--active .md-tabs__link { color: var(--sky-link); border-bottom-color: var(--sky-accent); }
+.ocg-sky .md-search__form { background-color: rgba(124, 192, 240, 0.16); border-color: var(--sky-line); }
+.ocg-sky .md-search__form:hover { background-color: rgba(124, 192, 240, 0.26); }
+.ocg-sky .md-search__input { color: var(--sky-navy); }
+.ocg-sky .md-search__input::placeholder { color: var(--sky-muted); }
+.ocg-sky .md-search__icon { color: var(--sky-muted); }
+.ocg-sky .md-search__output,
+.ocg-sky [data-md-toggle="search"]:checked ~ .md-header .md-search__form { background: #ffffff; }
+.ocg-sky .md-search-result__meta { background: var(--sky-frost-shade); color: var(--sky-muted); }
+
+/* The page itself sits on a frosted panel, like a menu over the sky. */
+@media screen and (min-width: 60em) {
+  .ocg-sky .md-content__inner {
+    margin: 1.2rem 0.8rem 1.6rem;
+    padding: 1.4rem 2rem 1.6rem;
+    background: var(--sky-panel);
+    border: 2px solid var(--sky-ring);
+    border-radius: 18px;
+    box-shadow: inset 2px 2px 0 rgba(255, 255, 255, 0.9), 0 18px 50px rgba(36, 71, 107, 0.12);
+    backdrop-filter: blur(6px);
+  }
+  .ocg-sky .md-content__inner::before { display: none; }
+}
+/* Side navigation and table of contents get a lighter frosted panel so clouds stay behind the text. */
+@media screen and (min-width: 60em) {
+  .ocg-sky .md-sidebar--secondary .md-sidebar__scrollwrap {
+    margin-top: 1.2rem;
+    padding: 0.4rem 0;
+    background: rgba(247, 252, 255, 0.78);
+    border: 2px solid rgba(156, 203, 236, 0.7);
+    border-radius: 16px;
+    backdrop-filter: blur(6px);
+  }
+}
+@media screen and (min-width: 76.25em) {
+  .ocg-sky .md-sidebar--primary .md-sidebar__scrollwrap {
+    margin-top: 1.2rem;
+    padding: 0.4rem 0;
+    background: rgba(247, 252, 255, 0.78);
+    border: 2px solid rgba(156, 203, 236, 0.7);
+    border-radius: 16px;
+    backdrop-filter: blur(6px);
+  }
+}
+@media screen and (max-width: 59.9375em) {
+  .ocg-sky .md-main { background: rgba(247, 252, 255, 0.82); }
+}
+
+/* Sidebar: drawer and nav in navy over the sky. */
+.ocg-sky .md-nav__link--active,
+.ocg-sky .md-nav__item .md-nav__link--active { color: var(--sky-link); }
+.ocg-sky .md-nav__link:hover,
+.ocg-sky .md-nav__link:focus { color: var(--sky-navy); }
+.ocg-sky .md-nav__title { color: var(--sky-navy); }
+@media screen and (max-width: 76.1875em) {
+  .ocg-sky .md-nav--primary .md-nav__title { background: var(--sky-frost-shade); }
+  .ocg-sky .md-sidebar--primary { background: #f7fcff; }
+}
+@media screen and (min-width: 76.25em) {
+  .ocg-sky .md-nav--primary .md-nav__item--section > .md-nav__link,
+  .ocg-sky .md-nav--primary .md-nav__item--section > .md-nav__container > .md-nav__link {
+    color: var(--sky-edge);
+    font-family: var(--sky-pixel);
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    text-transform: none;
+  }
+}
+
+/* Headings: the pixel face for titles, navy for everything. */
+.ocg-sky .md-typeset h1,
+.ocg-sky .md-typeset h2,
+.ocg-sky .md-typeset h3,
+.ocg-sky .md-typeset h4 { color: var(--sky-navy); }
+.ocg-sky .md-typeset h1,
+.ocg-sky .md-typeset h2 { font-family: var(--sky-pixel); font-weight: 600; letter-spacing: 0; }
+.ocg-sky .md-typeset h1 { font-size: 2.4em; }
+.ocg-sky .md-typeset h2 { border-top: 2px dashed var(--sky-line); }
+.ocg-sky .md-typeset h2::before {
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: 3px;
+  background: var(--sky-accent);
+  box-shadow: inset -2px -2px 0 var(--sky-edge), inset 2px 2px 0 #ffffff;
+  transform: none;
+  vertical-align: 0.1em;
+}
+.ocg-sky .md-typeset strong { color: var(--sky-navy); }
+.ocg-sky .md-typeset a:hover { color: var(--sky-navy); }
+.ocg-sky .md-typeset .headerlink { color: var(--sky-ring); }
+
+/* Tables, callouts and cards: white frost with a sky ring. */
+.ocg-sky .md-typeset table:not([class]) {
+  background: #ffffff;
+  border: 2px solid var(--sky-ring);
+  box-shadow: inset 2px 2px 0 var(--sky-frost-shade);
+}
+.ocg-sky .md-typeset table:not([class]) th {
+  background: var(--sky-top);
+  color: var(--sky-navy);
+  font-family: var(--sky-pixel);
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+.ocg-sky .md-typeset table:not([class]) tbody tr:hover { background: rgba(124, 192, 240, 0.08); }
+.ocg-sky .md-typeset .admonition,
+.ocg-sky .md-typeset details {
+  background: #ffffff;
+  border: 2px solid var(--sky-ring);
+  color: var(--sky-text);
+}
+.ocg-sky .md-typeset :is(.admonition, details) > :is(.admonition-title, summary) {
+  background-color: var(--sky-top);
+  color: var(--sky-navy);
+  font-family: var(--sky-pixel);
+}
+.ocg-sky .md-typeset :is(.admonition, details) > :is(.admonition-title, summary)::before { background-color: var(--sky-edge); }
+.ocg-sky .md-typeset :is(.admonition, details).tip { border-color: #8fd18a; }
+.ocg-sky .md-typeset .tip > :is(.admonition-title, summary) { background-color: #e6f7e2; }
+.ocg-sky .md-typeset .tip > :is(.admonition-title, summary)::before { background-color: #4fa64a; }
+.ocg-sky .md-typeset :is(.admonition, details).warning { border-color: #f2c26b; }
+.ocg-sky .md-typeset .warning > :is(.admonition-title, summary) { background-color: #fff3dc; }
+
+.ocg-sky .md-typeset .grid.cards > ul > li,
+.ocg-sky .md-typeset .grid.cards > ol > li {
+  background: #ffffff;
+  border: 2px solid var(--sky-ring);
+  border-radius: 16px;
+  box-shadow: inset 2px 2px 0 var(--sky-frost-shade);
+  transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+}
+.ocg-sky .md-typeset .grid.cards > ul > li:hover,
+.ocg-sky .md-typeset .grid.cards > ol > li:hover {
+  border-color: var(--sky-edge);
+  transform: translateY(-2px);
+  box-shadow: inset 2px 2px 0 var(--sky-frost-shade), 0 10px 24px rgba(36, 71, 107, 0.14);
+}
+.ocg-sky .md-typeset .grid.cards .twemoji.lg { color: var(--sky-edge); }
+
+/* Footer, back-to-top */
+.ocg-sky .md-footer { border-top: 1px solid var(--sky-line); backdrop-filter: blur(10px); }
+.ocg-sky .md-footer-meta { background: rgba(220, 240, 252, 0.8); }
+.ocg-sky .md-footer__link:hover,
+.ocg-sky .md-copyright a { color: var(--sky-link); }
+.ocg-sky .md-social__link svg { fill: var(--sky-muted); }
+.ocg-sky .md-social__link:hover svg { fill: var(--sky-link); }
+.ocg-sky .md-top { background: #ffffff; color: var(--sky-navy); border: 2px solid var(--sky-ring); }
+.ocg-sky .md-top:hover { background: var(--sky-accent); color: #ffffff; }
+
+/* ---------------------------------------------------------------------------------------
+   Visual blocks for Skyblock pages
+   --------------------------------------------------------------------------------------- */
+
+/* Hero: a big in-game picture (or looping clip) with the title over a cloud bank. */
+.ocg-sky .md-typeset .sky-hero {
+  position: relative;
+  margin: 0 0 1.8rem;
+  min-height: 15rem;
+  border: 2px solid var(--sky-ring);
+  border-radius: 18px;
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--sky-top), var(--sky-bottom));
+  display: flex;
+  align-items: flex-end;
+}
+.ocg-sky .md-typeset .sky-hero > :is(img, video),
+.ocg-sky .md-typeset .sky-hero > p > :is(img, video) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ocg-sky .md-typeset .sky-hero > p:has(> :is(img, video)) { margin: 0; }
+.ocg-sky .md-typeset .sky-hero__body {
+  position: relative;
+  width: 100%;
+  padding: 3.5rem 1.6rem 1.2rem;
+  background: linear-gradient(180deg, transparent, rgba(247, 252, 255, 0.92) 58%);
+}
+.ocg-sky .md-typeset .sky-hero__body h1 { margin: 0 0 0.3rem; font-size: 2.6em; line-height: 1.05; }
+.ocg-sky .md-typeset .sky-hero__body h1 .headerlink { display: none; }
+.ocg-sky .md-typeset .sky-hero__body p { margin: 0; max-width: 36rem; color: var(--sky-navy); }
+.ocg-sky .md-typeset .sky-label {
+  display: inline-block;
+  margin: 0 0 0.5rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: var(--sky-navy);
+  color: #ffffff;
+  font: 600 0.62rem/1.4 var(--sky-pixel);
+  letter-spacing: 0.06em;
+}
+
+/* Figures: in-game shots and clips in a frosted frame, with a caption under them. */
+.ocg-sky .md-typeset .sky-shot {
+  margin: 1.2rem 0;
+  padding: 6px;
+  background: #ffffff;
+  border: 2px solid var(--sky-ring);
+  border-radius: 16px;
+  box-shadow: inset 2px 2px 0 var(--sky-frost-shade);
+}
+.ocg-sky .md-typeset .sky-shot :is(img, video) { display: block; width: 100%; height: auto; border-radius: 11px; }
+.ocg-sky .md-typeset .sky-shot p { margin: 0; }
+.ocg-sky .md-typeset .sky-shot figcaption,
+.ocg-sky .md-typeset .sky-shot .sky-caption {
+  margin: 0.45rem 0.4rem 0.2rem;
+  color: var(--sky-muted);
+  font-size: 0.68rem;
+  text-align: left;
+  max-width: none;
+}
+.ocg-sky .md-typeset .sky-shot--placeholder {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 16 / 9;
+  color: var(--sky-muted);
+  font: 500 0.75rem var(--sky-pixel);
+  background:
+    url("../skyblock/assets/art/cloud-b.png") 50% 42% / 114px 62px no-repeat,
+    linear-gradient(180deg, var(--sky-top), var(--sky-bottom));
+}
+
+/* Split: a picture or menu beside a short block of text. */
+.ocg-sky .md-typeset .sky-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.4rem;
+  align-items: center;
+  margin: 1.2rem 0;
+}
+/* Menu splits: the menu keeps its crisp 2x size; the text sits beside it when there's room
+   for a readable column, and wraps underneath otherwise. */
+.ocg-sky .md-typeset .sky-split--menu { display: flex; flex-wrap: wrap; align-items: flex-start; column-gap: 1.6rem; row-gap: 0.4rem; }
+.ocg-sky .md-typeset .sky-split--menu > :first-child { flex: 0 0 auto; }
+.ocg-sky .md-typeset .sky-split--menu > :last-child { flex: 1 1 17rem; }
+.ocg-sky .md-typeset .sky-split > * { min-width: 0; }
+@media screen and (max-width: 44.9375em) {
+  .ocg-sky .md-typeset .sky-split,
+  .ocg-sky .md-typeset .sky-split--menu { grid-template-columns: 1fr; }
+}
+
+/* Gallery of small cards with a picture on top (forms, stages, catches). */
+.ocg-sky .md-typeset .sky-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+  gap: 0.8rem;
+  margin: 1.2rem 0;
+}
+.ocg-sky .md-typeset .sky-card {
+  margin: 0;
+  padding: 0.7rem 0.75rem 0.8rem;
+  background: #ffffff;
+  border: 2px solid var(--sky-ring);
+  border-radius: 14px;
+  box-shadow: inset 2px 2px 0 var(--sky-frost-shade);
+  font-size: 0.68rem;
+  line-height: 1.45;
+}
+.ocg-sky .md-typeset .sky-card p { margin: 0.25rem 0 0; }
+.ocg-sky .md-typeset .sky-card img,
+.ocg-sky .md-typeset .sky-card video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  margin: 0 0 0.5rem;
+  border-radius: 9px;
+  background: linear-gradient(180deg, var(--sky-top), var(--sky-bottom));
+}
+.ocg-sky .md-typeset .sky-card img.sky-icon {
+  width: 48px;
+  height: 48px;
+  aspect-ratio: auto;
+  object-fit: contain;
+  margin: 0.1rem 0 0.4rem;
+  padding: 6px;
+  background: var(--sky-frost);
+  border: 2px solid var(--sky-ring);
+  border-radius: 9px;
+  box-sizing: content-box;
+}
+.ocg-sky .md-typeset .sky-card strong:first-child,
+.ocg-sky .md-typeset .sky-card img + strong,
+.ocg-sky .md-typeset .sky-card__title {
+  display: block;
+  color: var(--sky-navy);
+  font: 600 0.9rem/1.2 var(--sky-pixel);
+}
+.ocg-sky .md-typeset .sky-card .sky-num {
+  display: inline-block;
+  margin-top: 0.35rem;
+  padding: 0.05rem 0.5rem;
+  border-radius: 999px;
+  background: var(--sky-top);
+  color: var(--sky-navy);
+  font: 600 0.66rem/1.5 var(--sky-pixel);
+}
+
+/* A stage path: numbered stops along a dotted line. */
+.ocg-sky .md-typeset .sky-path {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin: 1.4rem 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: none;
+  position: relative;
+}
+.ocg-sky .md-typeset .sky-path::before {
+  content: "";
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  top: 31px;
+  border-top: 3px dotted var(--sky-ring);
+}
+.ocg-sky .md-typeset .sky-path > li {
+  position: relative;
+  margin: 0;
+  text-align: center;
+  font-size: 0.66rem;
+  line-height: 1.4;
+}
+.ocg-sky .md-typeset .sky-path > li img {
+  display: block;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 0.4rem;
+  padding: 6px;
+  background: #ffffff;
+  border: 2px solid var(--sky-ring);
+  border-radius: 12px;
+  image-rendering: pixelated;
+  box-sizing: content-box;
+}
+.ocg-sky .md-typeset .sky-path > li strong {
+  display: block;
+  font: 600 0.82rem/1.2 var(--sky-pixel);
+}
+.ocg-sky .md-typeset .sky-path > li em {
+  display: inline-block;
+  margin-top: 0.2rem;
+  padding: 0 0.45rem;
+  border-radius: 999px;
+  background: var(--sky-top);
+  color: var(--sky-navy);
+  font-style: normal;
+  font-weight: 600;
+}
+@media screen and (max-width: 44.9375em) {
+  .ocg-sky .md-typeset .sky-path { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 1rem; }
+  .ocg-sky .md-typeset .sky-path::before { display: none; }
+}
+
+/* Stat chips: a row of big numbers with a label each. */
+.ocg-sky .md-typeset .sky-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(6.5rem, 1fr));
+  gap: 0.6rem;
+  margin: 1.2rem 0;
+}
+.ocg-sky .md-typeset .sky-stats > div {
+  padding: 0.6rem 0.8rem;
+  background: #ffffff;
+  border: 2px solid var(--sky-ring);
+  border-radius: 12px;
+  font-size: 0.66rem;
+  color: var(--sky-muted);
+}
+.ocg-sky .md-typeset .sky-stats > div p { margin: 0; }
+.ocg-sky .md-typeset .sky-stats :is(b, strong) {
+  display: block;
+  color: var(--sky-navy);
+  font: 700 1.25rem/1.15 var(--sky-pixel);
+}
+
+/* Key chips for controls: Right-click, Shift + right-click. */
+.ocg-sky .md-typeset kbd {
+  padding: 0.05em 0.45em;
+  background: #ffffff;
+  border: 1px solid var(--sky-ring);
+  border-bottom-width: 3px;
+  border-radius: 6px;
+  box-shadow: none;
+  color: var(--sky-navy);
+  font: 600 0.85em var(--sky-pixel);
+}
+
+/* ---------------------------------------------------------------------------------------
+   Menu previews (scripts/render-menus.py): the real Cloud Harbour background at 2x, the
+   menu's icons in their slots and the hover box from the pack. Coordinates are GUI pixels;
+   --k scales them.
+   --------------------------------------------------------------------------------------- */
+.md-typeset .sky-menu {
+  --k: 2;
+  position: relative;
+  display: inline-block;
+  margin: 0.6rem 0;
+  line-height: 0;
+  font-family: var(--sky-pixel, "Pixelify Sans", sans-serif);
+  vertical-align: top;
+}
+.md-typeset .sky-menu__bg { display: block; width: calc(var(--w) * var(--k) * 1px); height: auto; }
+.md-typeset .sky-menu__title {
+  position: absolute;
+  left: calc(var(--tx) * var(--k) * 1px);
+  top: calc(var(--ty) * var(--k) * 1px - 3px);
+  color: #24476b;
+  font-size: calc(var(--k) * 8px);
+  line-height: 1;
+  white-space: nowrap;
+}
+.md-typeset .sky-menu__inv-label {
+  position: absolute;
+  left: calc(var(--tx) * var(--k) * 1px);
+  top: calc(var(--iy) * var(--k) * 1px - 3px);
+  color: #24476b;
+  font-size: calc(var(--k) * 8px);
+  line-height: 1;
+  opacity: 0.75;
+}
+.md-typeset .sky-menu__slot {
+  position: absolute;
+  left: calc(var(--x) * var(--k) * 1px);
+  top: calc(var(--y) * var(--k) * 1px);
+  width: calc(16px * var(--k));
+  height: calc(16px * var(--k));
+  outline: none;
+}
+.md-typeset .sky-menu__slot img { width: 100%; height: 100%; image-rendering: pixelated; }
+.md-typeset .sky-menu__slot.is-glint img { filter: drop-shadow(0 0 2px rgba(190, 120, 255, 0.85)); }
+.md-typeset .sky-menu__slot:hover,
+.md-typeset .sky-menu__slot:focus-visible { background: rgba(255, 255, 255, 0.55); }
+.md-typeset .sky-menu__tip {
+  position: absolute;
+  z-index: 5;
+  left: calc(100% + 10px);
+  top: -14px;
+  display: none;
+  min-width: max-content;
+  max-width: 22rem;
+  padding: 7px 9px 8px;
+  background: rgba(20, 44, 69, 0.96);   /* the pack's cloud tooltip sprites */
+  border: 2px solid #65a7df;
+  border-radius: 4px;
+  box-shadow: 0 0 0 2px rgba(20, 44, 69, 0.96), 0 8px 20px rgba(19, 40, 74, 0.35);
+  text-shadow: 0.12em 0.12em 0 rgba(0, 0, 0, 0.35);
+  color: #aaaaaa;
+  font-size: 15px;
+  line-height: 1.3;
+  white-space: nowrap;
+  pointer-events: none;
+  text-align: left;
+}
+.md-typeset .sky-menu__slot:hover .sky-menu__tip,
+.md-typeset .sky-menu__slot:focus-visible .sky-menu__tip { display: block; }
+.md-typeset .sky-menu__slot.tip-left .sky-menu__tip { left: auto; right: calc(100% + 10px); }
+.md-typeset .sky-menu__tip .n { display: block; margin-bottom: 3px; color: #ffffff; }
+.md-typeset .sky-menu__tip span { white-space: pre; }
+.md-typeset .sky-menu__hint {
+  display: block;
+  margin-top: 0.3rem;
+  color: var(--sky-muted, #6b88a6);
+  font: 500 0.64rem/1.3 var(--md-text-font-family);
+  text-align: center;
+}
+@media screen and (max-width: 30em) {
+  .md-typeset .sky-menu { --k: 1.5; }
+}
+
+/* Portrait hero: sky and clouds behind a cut-out render on the right, text on the left. */
+.ocg-sky .md-typeset .sky-hero--portrait {
+  min-height: 17rem;
+  align-items: center;
+  background:
+    url("../skyblock/assets/art/cloud-c.png") 8% 18% / 206px auto no-repeat,
+    url("../skyblock/assets/art/cloud-a.png") 46% 78% / 148px auto no-repeat,
+    url("../skyblock/assets/art/cloud-b.png") 92% 12% / 114px auto no-repeat,
+    linear-gradient(180deg, var(--sky-top), var(--sky-bottom));
+  image-rendering: pixelated;
+}
+.ocg-sky .md-typeset .sky-hero--portrait > img.sky-hero__art,
+.ocg-sky .md-typeset .sky-hero--portrait > p > img.sky-hero__art {
+  inset: auto 3% 0 auto;
+  width: auto;
+  height: 104%;
+  max-width: 46%;
+  object-fit: contain;
+  image-rendering: auto;
+  filter: drop-shadow(0 6px 0 rgba(36, 71, 107, 0.12));
+}
+.ocg-sky .md-typeset .sky-hero--portrait .sky-hero__body {
+  padding: 1.6rem 48% 1.6rem 1.6rem;
+  background: none;
+}
+@media screen and (max-width: 44.9375em) {
+  .ocg-sky .md-typeset .sky-hero--portrait {
+    display: block; min-height: 0;
+    background: url("../skyblock/assets/art/cloud-c.png") 6% 4% / 150px auto no-repeat, url("../skyblock/assets/art/cloud-b.png") 94% 14% / 96px auto no-repeat, linear-gradient(180deg, var(--sky-top), var(--sky-bottom));
+  }
+  .ocg-sky .md-typeset .sky-hero--portrait > img.sky-hero__art,
+  .ocg-sky .md-typeset .sky-hero--portrait > p > img.sky-hero__art {
+    position: relative; inset: auto; display: block; margin: 0.8rem auto 0; height: 11rem; max-width: 80%;
+  }
+  .ocg-sky .md-typeset .sky-hero--portrait .sky-hero__body { padding: 0.4rem 1.2rem 1.2rem; background: none; }
+}
+
+/* Spirit stage path: big renders instead of item icons. */
+.ocg-sky .md-typeset .sky-path--spirits::before { top: 52px; }
+.ocg-sky .md-typeset .sky-path--spirits > li img {
+  width: 92px;
+  height: 92px;
+  padding: 4px;
+  background: linear-gradient(180deg, var(--sky-top), var(--sky-bottom));
+  border-radius: 16px;
+  image-rendering: auto;
+}
+
+/* Cards whose picture is a cut-out render: keep the whole model in view. */
+.ocg-sky .md-typeset .sky-card img.sky-portrait { object-fit: contain; padding: 6%; box-sizing: border-box; }
+.ocg-sky .md-typeset .sky-card--locked img.sky-portrait { filter: saturate(0.55); }
+.ocg-sky .md-typeset .sky-card a { color: inherit; }
+.ocg-sky .md-typeset a.sky-card { display: block; color: inherit; transition: transform 0.12s, box-shadow 0.12s; }
+.ocg-sky .md-typeset a.sky-card:hover { transform: translateY(-2px); box-shadow: inset 2px 2px 0 var(--sky-frost-shade), 0 4px 0 var(--sky-ring); }
+
+/* Card art tile: a sky square holding a big icon (for systems without renders yet). */
+.ocg-sky .md-typeset .sky-card__art {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1.6;
+  margin: 0 0 0.5rem;
+  border-radius: 9px;
+  background:
+    url("../skyblock/assets/art/cloud-b.png") 85% 18% / 57px auto no-repeat,
+    linear-gradient(180deg, var(--sky-top), var(--sky-bottom));
+  image-rendering: pixelated;
+}
+.ocg-sky .md-typeset .sky-card__art > p { margin: 0; display: contents; }
+.ocg-sky .md-typeset .sky-card__art img { width: auto; height: 7.2rem; max-height: 100%; aspect-ratio: 1; margin: 0; background: none; object-fit: contain; image-rendering: auto; }
+.ocg-sky .md-typeset .sky-card__art .twemoji { width: 3.2rem; height: 3.2rem; color: var(--sky-edge); }
+.ocg-sky .md-typeset .sky-card__art .twemoji svg { width: 100%; height: 100%; max-height: none; }
+.ocg-sky .md-typeset .sky-gallery--wide { grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); }
+.ocg-sky .md-typeset p.sky-caption { margin: -0.6rem 0 1.2rem; text-align: center; font-size: 0.66rem; color: var(--md-default-fg-color--light); }
+.ocg-sky .md-typeset .sky-hero--photo { min-height: 24rem; }
+@media screen and (max-width: 44.9375em) { .ocg-sky .md-typeset .sky-hero--photo { min-height: 18rem; } }
+.ocg-sky .md-typeset .sky-gallery--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ocg-sky .md-typeset .keys { white-space: nowrap; }
+.ocg-sky .md-typeset .sky-card .sky-num { display: table; }
+.ocg-sky .md-typeset .sky-card__art--square { aspect-ratio: 1; }

@@ -96,6 +96,7 @@ hooks:
 
 theme:
   name: material
+  custom_dir: overrides
   logo: assets/ocg-logo.png
   favicon: assets/ocg-favicon.png
   # Dark only, matching the OCG Network site. Fonts load from ocg-survival.css.
@@ -117,9 +118,10 @@ theme:
 
 extra_css:
   - assets/ocg-survival.css?v=6   # bump v on every CSS change so browsers reload it
+  - assets/ocg-skyblock.css?v=1   # Skyblock's light Cloud Harbour look (html.ocg-sky only)
 
 extra_javascript:
-  - assets/ocg-server.js   # marks Skyblock pages for their accent colour
+  - assets/ocg-server.js?v=2   # marks Skyblock pages for their accent colour
 
 extra:
   generator: false
@@ -144,6 +146,10 @@ markdown_extensions:
   - md_in_html
   - pymdownx.details
   - pymdownx.superfences
+  - pymdownx.keys
+  - pymdownx.snippets:
+      base_path: [snippets]   # generated menu previews (scripts/render-menus.py)
+      check_paths: true
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
