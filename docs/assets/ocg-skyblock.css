@@ -20,7 +20,7 @@ html.ocg-sky body[data-md-color-scheme] {
   --sky-text: #3b5b7d;
   --sky-muted: #6b88a6;
   --sky-link: #1f6fb8;
-  --sky-panel: rgba(247, 252, 255, 0.86);
+  --sky-panel: rgba(247, 252, 255, 0.92);
   --sky-line: rgba(90, 159, 214, 0.28);
   --sky-pixel: "Pixelify Sans", "Montserrat", system-ui, sans-serif;
 
@@ -60,27 +60,37 @@ html.ocg-sky body[data-md-color-scheme] {
   --md-footer-fg-color: var(--sky-navy);
   --md-footer-fg-color--light: var(--sky-muted);
   --md-footer-fg-color--lighter: rgba(107, 136, 166, 0.8);
-  --md-footer-bg-color: rgba(247, 252, 255, 0.7);
+  --md-footer-bg-color: rgba(247, 252, 255, 0.9);
   --md-footer-bg-color--dark: rgba(220, 240, 252, 0.8);
   --md-admonition-bg-color: var(--sky-panel);
   --md-admonition-fg-color: var(--sky-text);
   --md-shadow-z2: 0 18px 40px rgba(36, 71, 107, 0.18);
 
-  /* The sky, with a few pixel clouds fixed behind everything. */
-  background-color: var(--sky-top);
+  /* The sky itself is painted by body::before below. */
+  background: transparent;
+  image-rendering: auto;
+}
+html.ocg-sky { background-color: #dcf0fc; }
+/* The sky, with a few pixel clouds, on its own fixed layer behind everything. A fixed
+   layer is drawn once and only moved, where background-attachment: fixed repaints the
+   whole page on every scroll frame. */
+html.ocg-sky body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
   background-image:
     url("../skyblock/assets/art/cloud-c.png"),
     url("../skyblock/assets/art/cloud-a.png"),
     url("../skyblock/assets/art/cloud-b.png"),
     url("../skyblock/assets/art/cloud-a.png"),
-    linear-gradient(180deg, var(--sky-top) 0%, #c6e4f7 55%, var(--sky-bottom) 100%);
+    linear-gradient(180deg, #dcf0fc 0%, #c6e4f7 55%, #a9d4f0 100%);
   background-size: 309px 147px, 222px 123px, 171px 93px, 148px 82px, auto;
   background-position: 4% 14%, 96% 30%, 12% 72%, 88% 92%, 0 0;
   background-repeat: no-repeat;
-  background-attachment: fixed;
-  image-rendering: auto;
+  transform: translateZ(0);
 }
-html.ocg-sky { background-color: #dcf0fc; }
 
 /* Pixel art stays crisp wherever it's scaled up. */
 .ocg-sky .md-typeset img.px,
@@ -136,7 +146,6 @@ html.ocg-sky { background-color: #dcf0fc; }
     border: 2px solid var(--sky-ring);
     border-radius: 18px;
     box-shadow: inset 2px 2px 0 rgba(255, 255, 255, 0.9), 0 18px 50px rgba(36, 71, 107, 0.12);
-    backdrop-filter: blur(6px);
   }
   .ocg-sky .md-content__inner::before { display: none; }
 }
@@ -145,20 +154,18 @@ html.ocg-sky { background-color: #dcf0fc; }
   .ocg-sky .md-sidebar--secondary .md-sidebar__scrollwrap {
     margin-top: 1.2rem;
     padding: 0.4rem 0;
-    background: rgba(247, 252, 255, 0.78);
+    background: rgba(247, 252, 255, 0.9);
     border: 2px solid rgba(156, 203, 236, 0.7);
     border-radius: 16px;
-    backdrop-filter: blur(6px);
   }
 }
 @media screen and (min-width: 76.25em) {
   .ocg-sky .md-sidebar--primary .md-sidebar__scrollwrap {
     margin-top: 1.2rem;
     padding: 0.4rem 0;
-    background: rgba(247, 252, 255, 0.78);
+    background: rgba(247, 252, 255, 0.9);
     border: 2px solid rgba(156, 203, 236, 0.7);
     border-radius: 16px;
-    backdrop-filter: blur(6px);
   }
 }
 @media screen and (max-width: 59.9375em) {
@@ -258,7 +265,7 @@ html.ocg-sky { background-color: #dcf0fc; }
 .ocg-sky .md-typeset .grid.cards .twemoji.lg { color: var(--sky-edge); }
 
 /* Footer, back-to-top */
-.ocg-sky .md-footer { border-top: 1px solid var(--sky-line); backdrop-filter: blur(10px); }
+.ocg-sky .md-footer { border-top: 1px solid var(--sky-line); }
 .ocg-sky .md-footer-meta { background: rgba(220, 240, 252, 0.8); }
 .ocg-sky .md-footer__link:hover,
 .ocg-sky .md-copyright a { color: var(--sky-link); }
