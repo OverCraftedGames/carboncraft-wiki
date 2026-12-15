@@ -93,7 +93,7 @@ leave.
 
 ## Every heirloom
 
-There are **112 heirlooms**. Each perk gets stronger with every tier, and the item's lore shows
+There are **111 heirlooms**. Each perk gets stronger with every tier, and the item's lore shows
 that tier's numbers.
 
 ### Swords and axes
@@ -143,7 +143,6 @@ that tier's numbers.
 
 | Heirloom | Perk | What it does |
 |---|---|---|
-| Stormcatcher Pickaxe | Static Charge | Mining an ore sometimes gives you Haste. Also has Veinminer. |
 | Staff of Light | Element of Light | In a well-lit spot, right-click to call down an explosion of light around you after a short delay. |
 | Stalbreaker | Dripdoubler | Mining an ore has a chance to double its drops. |
 | Pasture Piercer | Verdant Touch | Right-click to ripen the crops around you. |
