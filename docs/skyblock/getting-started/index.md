@@ -21,37 +21,37 @@ island in the sky.
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-walk:</div>
+<div class="sky-card__art sky-card__art--pixel" markdown><img src="/skyblock/assets/menus/icons/ocg_network__menu_story.png" alt=""></div>
 **1 · [Your first minutes](first-steps.md)**
 The guided walk around the tutorial island to your own.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-account-group:</div>
+<div class="sky-card__art sky-card__art--pixel" markdown><img src="/skyblock/assets/menus/icons/ocg_network__menu_favorite_spot.png" alt=""></div>
 **2 · [Spawn guides](spawn-guides.md)**
 Eight guides round the spawn fountain, one for each part of Skyblock.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-island:</div>
+<div class="sky-card__art sky-card__art--pixel" markdown><img src="/skyblock/assets/menus/icons/ocg_network__menu_your_island.png" alt=""></div>
 **3 · [Your island](your-island.md)**
 Starter islands, members, permissions, upgrades and the bank.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-cash-multiple:</div>
+<div class="sky-card__art sky-card__art--pixel" markdown><img src="/skyblock/assets/menus/icons/ocg_network__menu_coins.png" alt=""></div>
 **4 · [Coins & selling](money.md)**
 The shop, `/sell`, how prices move and sell wands.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-mailbox-outline:</div>
+<div class="sky-card__art sky-card__art--pixel" markdown><img src="/skyblock/assets/menus/icons/ocg_network__menu_parcel.png" alt=""></div>
 **5 · [Rewards mailbox](rewards.md)**
 Where rewards wait when your inventory is full.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-console:</div>
+<div class="sky-card__art sky-card__art--pixel" markdown><img src="/skyblock/assets/menus/icons/ocg_network__menu_requirements.png" alt=""></div>
 **6 · [Commands](commands.md)**
 Everything you can type, in one list.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-palette:</div>
+<div class="sky-card__art sky-card__art--pixel" markdown><img src="/skyblock/assets/menus/icons/ocg_network__menu_collector_look.png" alt=""></div>
 **7 · [Cloud Harbour look](cloud-harbour-look.md)**
 The optional restyle of menus, the HUD and loading screens.
 </div>
@@ -77,7 +77,7 @@ The optional restyle of menus, the HUD and loading screens.
 **[Minions](../minions/index.md)**
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-script-text-outline:</div>
+<img class="sky-portrait" src="/skyblock/assets/spirits/grove_kindred.webp" alt="">
 **[Quests](../quests/index.md)**
 </div>
 </div>

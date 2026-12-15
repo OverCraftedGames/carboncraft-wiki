@@ -61,7 +61,7 @@ From the [Credits store](../store/credits-store.md), when your inventory is full
 Crate rewards that didn't fit.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-shield-account:</div>
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_gift.png" alt="">
 **Staff**
 Anything staff send you.
 </div>

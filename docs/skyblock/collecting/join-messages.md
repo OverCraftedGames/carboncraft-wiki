@@ -88,17 +88,14 @@ Every [rank](../store/ranks.md) has its own set, and you keep the sets of the ra
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-island:</div>
 **Rising Isle**
 Reach island level 100
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-crown-outline:</div>
 **Sky Baron**
 Reach island level 1,000
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-book-open-page-variant:</div>
 **Curator**
 Finish 5 [Codex](codex.md) sets
 </div>
@@ -111,7 +108,7 @@ the moment you get there.
 
 <div class="sky-gallery sky-gallery--wide" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-star-four-points-outline:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/spirits/bloom_kindred.webp" alt=""></div>
 **[Island Spirit](../spirit/index.md)**
 
 - Sprite: Sprite Friend
@@ -121,7 +118,7 @@ the moment you get there.
 
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-home-heart:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/guides/settlers.webp" alt=""></div>
 **[Settlers](../settlers/index.md)**
 
 - A settler at job level 5: Skilled Hands
@@ -130,7 +127,7 @@ the moment you get there.
 
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-weather-lightning-rainy:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/guides/sky-fronts.webp" alt=""></div>
 **[Sky Fronts](../sky-fronts/index.md) witnessed**
 
 - 25 fronts: Cloud Watcher

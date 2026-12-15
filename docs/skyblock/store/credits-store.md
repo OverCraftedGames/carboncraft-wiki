@@ -41,12 +41,12 @@ until you click **Buy**. If you can't afford it, it tells you how many Credits y
 
 <div class="sky-gallery sky-gallery--wide" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-lightning-bolt:</div>
+<img class="sky-icon" src="/skyblock/assets/menus/icons/minecraft__beacon.png" alt="">
 **[OCG+](#ocg)**
 <span class="sky-num">500 to 2,000</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-magic-staff:</div>
+<img class="sky-icon" src="/skyblock/assets/menus/icons/minecraft__blaze_rod.png" alt="">
 **[Sell wands](#sell-wands)**
 <span class="sky-num">150 to 600</span>
 </div>
@@ -56,12 +56,12 @@ until you click **Buy**. If you can't afford it, it tells you how many Credits y
 <span class="sky-num">250 to 500</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-message-text-outline:</div>
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_voice.png" alt="">
 **[Join messages](#join-messages)**
 <span class="sky-num">500 to 1,000</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-teddy-bear:</div>
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_kept.png" alt="">
 **[Plushies](#plushies)**
 <span class="sky-num">100 to 200</span>
 </div>
@@ -118,7 +118,7 @@ soon as you buy it.
 
 ### Plushies
 
-All 111 plushies from Nog's Menagerie, in three sizes:
+All 111 plushies, in three sizes:
 
 | Size | Credits | Plushies |
 |---|---|---|

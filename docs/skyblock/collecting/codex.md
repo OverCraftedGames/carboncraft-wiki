@@ -43,17 +43,17 @@ Registering a collectible **doesn't take it**: you keep the item.
 
 <div class="sky-gallery sky-gallery--wide" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-cube-outline:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/hay_block.webp" alt=""></div>
 **Minions**
 Registered by the minion itself: each minion can only be in one player's Codex. Placing and picking it up again doesn't matter.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-teddy-bear:</div>
+<div class="sky-card__art sky-card__art--pixel" markdown><img src="/skyblock/assets/menus/icons/ocg_network__menu_kept.png" alt=""></div>
 **Plushies**
 Get a line on the item, *In your name's Codex*, so nobody else can register that copy. Registering one from a stack needs a free inventory slot.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-weather-lightning-rainy:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/items/night_sky_orrery.webp" alt=""></div>
 **Sky Fronts collectibles**
 Work just like plushies: the item gets your name, and a stack needs a free slot.
 </div>
@@ -77,17 +77,17 @@ The first time you finish a set:
 
 <div class="sky-gallery sky-gallery--wide" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-bullhorn-outline:</div>
+<div class="sky-card__art sky-card__art--pixel" markdown><img src="/skyblock/assets/menus/icons/ocg_network__menu_alerts_on.png" alt=""></div>
 **The server hears**
 The whole server is told.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-shimmer:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/spirits/trait_collectors_glint.webp" alt=""></div>
 **Collector's glint**
 Your [Island Spirit](../spirit/traits.md) earns the **Collector's glint** trait.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-message-badge-outline:</div>
+<div class="sky-card__art sky-card__art--pixel" markdown><img src="/skyblock/assets/menus/icons/ocg_network__menu_name_style.png" alt=""></div>
 **Curator**
 Finish five sets and you also earn the **Curator** [join message](join-messages.md).
 </div>

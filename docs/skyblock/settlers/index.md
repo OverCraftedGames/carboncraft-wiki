@@ -148,17 +148,14 @@ Settlers live on Minecraft's day, the same on every island.
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-weather-sunny:</div>
 **Day**
 At their [workstation](jobs.md#workstations), working.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-weather-sunset:</div>
 **Evening**
 Some wander the island, visiting other settlers, the spirit and quiet spots. The rest wait by their door.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-weather-night:</div>
 **Night**
 Home in bed, asleep.
 </div>

@@ -46,17 +46,17 @@ With room to stand above it.
 Doors, trapdoors and fence gates all count as walls.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-home-roof:</div>
+<img class="sky-icon" src="/skyblock/assets/menus/icons/minecraft__bricks.png" alt="">
 **Closed in**
 No gaps to the sky or outside.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-lightbulb-on-outline:</div>
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_keepsakes.png" alt="">
 **Lamp light**
 The brightest spot needs light level **7** or more from torches, lanterns, glowstone and the like. Daylight through windows doesn't count.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-floor-plan:</div>
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_cat_building.png" alt="">
 **Not too big**
 At most **512** blocks of open space.
 </div>
@@ -87,25 +87,21 @@ Every home has a **comfort score** out of 100. It sets the settler's
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-floor-plan:</div>
 **Floor space**
 0.5 per floor block
 <span class="sky-num">up to 25</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-palette-swatch-outline:</div>
 **Variety**
 3 per different kind of decoration
 <span class="sky-num">up to 30</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-lightbulb-on-outline:</div>
 **Light**
 2 per light level above 7
 <span class="sky-num">up to 10</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-sofa:</div>
 **Decoration**
 Points per decoration ([below](#decoration-points))
 <span class="sky-num">up to 35</span>

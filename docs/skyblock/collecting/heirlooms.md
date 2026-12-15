@@ -34,17 +34,14 @@ in **three tiers**, and every tier makes it stronger.
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-numeric-1-circle-outline:</div>
 **T1**
 Diamond
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-numeric-2-circle-outline:</div>
 **T2**
 Netherite
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-numeric-3-circle-outline:</div>
 **T3**
 Netherite with its own custom model
 </div>

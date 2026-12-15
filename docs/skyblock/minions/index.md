@@ -76,17 +76,14 @@ door or anything else you can click.
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-island:</div>
 **Your island**
 Inside the border, with room above the block (no water or lava).
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-account-key-outline:</div>
 **Permission**
 The island's **Minions** permission: moderators and up, unless the owner changes it.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-cube-outline:</div>
 **A free slot**
 The island needs a free [minion slot](#minion-slots).
 </div>
@@ -167,18 +164,15 @@ Minions only work while their part of the island is loaded.
 
 <div class="sky-gallery sky-gallery--wide" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-clock-fast:</div>
 **They catch up**
 When it loads again, even after a server restart, they make up the work they missed, with the same odds as if you'd been there.
 <span class="sky-num">up to 12 hours</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-message-text-outline:</div>
 **One line in chat**
 If they missed at least 5 minutes, members online get one line saying how much they made.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-pause-circle-outline:</div>
 **Paused or full**
 Paused or full minions don't catch up on that time.
 </div>

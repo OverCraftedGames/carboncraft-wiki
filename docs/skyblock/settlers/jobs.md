@@ -36,37 +36,37 @@ grows with their level and mood. Boosts are shown from level 1 to level 10.
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-sprout:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/composter.webp" alt=""></div>
 **Gardener**
 10% → 50% chance of an extra drop when you harvest grown crops, flowers or leaves on trees, within 12 blocks
 <span class="sky-num">Composter</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-chef-hat:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/smoker.webp" alt=""></div>
 **Cook**
 Their food goes straight into the [pantry](needs.md#the-pantry)
 <span class="sky-num">Smoker</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-anvil:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/smithing_table.webp" alt=""></div>
 **Smith**
 [Minion](../minions/index.md#tiers) tier upgrades on the whole island cost 5% → 25% less
 <span class="sky-num">Smithing table</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-flask-round-bottom:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/blocks/brewing_stand.webp" alt=""></div>
 **Alchemist**
 Brewing stands and furnaces within 12 blocks work 10% → 40% faster
 <span class="sky-num">Brewing stand</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-hand-saw:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/fletching_table.webp" alt=""></div>
 **Carpenter**
 Every settler home on the island gets 5 → 20 more [comfort](homes.md#comfort)
 <span class="sky-num">Fletching table</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-needle:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/loom.webp" alt=""></div>
 **Tailor**
 10% → 40% chance of an extra drop when you shear or kill animals or a chicken lays, within 12 blocks
 <span class="sky-num">Loom</span>

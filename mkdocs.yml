@@ -118,7 +118,7 @@ theme:
 
 extra_css:
   - assets/ocg-survival.css?v=6   # bump v on every CSS change so browsers reload it
-  - assets/ocg-skyblock.css?v=2   # Skyblock's light Cloud Harbour look (html.ocg-sky only)
+  - assets/ocg-skyblock.css?v=3   # Skyblock's light Cloud Harbour look (html.ocg-sky only)
 
 extra_javascript:
   - assets/ocg-server.js?v=2   # marks Skyblock pages for their accent colour

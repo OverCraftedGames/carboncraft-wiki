@@ -65,17 +65,17 @@ they're open.
 
 <div class="sky-gallery sky-gallery--wide" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-fire:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/netherrack.webp" alt=""></div>
 **The Nether**
 Build a Nether portal anywhere on your island (an obsidian frame, then light it) and step through.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-orbit-variant:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/end_stone.webp" alt=""></div>
 **The End**
 Your Nether island comes with a lit **End portal** on a blackstone dais.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-home-import-outline:</div>
+<div class="sky-card__art sky-card__art--pixel" markdown><img src="/skyblock/assets/menus/icons/ocg_network__menu_home.png" alt=""></div>
 **Getting home**
 Each island has a portal home on its north edge, or use `/is home`.
 </div>
@@ -89,7 +89,7 @@ The first time your island goes through a portal, its Nether or End island appea
 
 <div class="sky-gallery sky-gallery--pair" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-fire:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/islands/special/nether-starter.webp" alt=""></div>
 **The Nether island**
 Half crimson and half warped nylium, with a fungus tree of each, a soul sand patch with nether
 wart, a sunken lava pool and the broken corner of an old nether-brick fort.
@@ -102,7 +102,7 @@ Its chest has:
 
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-moon-waning-crescent:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/islands/special/end-starter.webp" alt=""></div>
 **The End island**
 End stone with a small chorus grove and a little purpur shrine lit by end rods.
 
@@ -118,13 +118,13 @@ The chest is inside the shrine:
 
 <div class="sky-gallery sky-gallery--pair" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-lava-lamp:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/basalt.webp" alt=""></div>
 **Nether: basalt generator**
 Water boils away in the Nether, so let lava flow over **soul soil** with **blue ice** next to
 it. The blocks it makes are your Nether ores. The starter island's lava pool is a good spot.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-water:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/cobblestone.webp" alt=""></div>
 **End: cobblestone generator**
 An ordinary cobblestone generator (water and lava) works in the End.
 </div>
@@ -165,13 +165,13 @@ the Nether and End still warm it up.
 
 <div class="sky-gallery sky-gallery--wide" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-cube-outline:</div>
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_cat_minion.png" alt="">
 **[Minions](../minions/index.md)**
 <span class="sky-num">Yes</span>
 They work in the Nether and End, using the same minion slots.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-home-heart:</div>
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_colony.png" alt="">
 **[Settlers](../settlers/index.md)**
 <span class="sky-num">No</span>
 Homes, workstations and the pantry only count on the main island (beds explode there anyway).
@@ -183,7 +183,7 @@ Homes, workstations and the pantry only count on the main island (beds explode t
 It only works on the main island, under its sky. It still catches at full speed while you're in the Nether or End.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-weather-lightning-rainy:</div>
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_cat_sky_fronts.png" alt="">
 **[Sky Fronts](../sky-fronts/index.md)**
 <span class="sky-num">Chat and bar only</span>
 You get the chat message and the bar, but the weather, particles and lightning stay in the overworld sky.
@@ -217,17 +217,14 @@ settings (`/is settings`).
 
 <div class="sky-gallery sky-gallery--wide" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-delete-outline:</div>
 **Deleting your island**
 Clears its Nether and End islands too.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-star-shooting-outline:</div>
 **[Prestige](../prestige/index.md)**
 A new island with both gates closed again, and fresh Nether and End islands the first time you go through.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-restore:</div>
 **Staff reset**
 If something goes badly wrong on your Nether or End island, staff can reset just that island. The gate stays open and you get a fresh starter island.
 </div>

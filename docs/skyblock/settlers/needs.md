@@ -96,17 +96,14 @@ each, using the same [decoration points](homes.md#decoration-points) as homes.
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-heart-outline:</div>
 **Favourites count double**
 Each settler has two **favourite decorations**.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-palette-swatch-outline:</div>
 **Mix it up**
 Each kind of decoration counts for at most 12 points.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-flower-tulip-outline:</div>
 **60 points**
 Fills the need. It's counted again every couple of minutes.
 </div>

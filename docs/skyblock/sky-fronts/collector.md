@@ -71,22 +71,18 @@ front's [catch list](catches.md).
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-party-popper:</div>
 **Every catch**
 The collector's net bounces and a pop-up shows what it caught.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-clipboard-text-outline:</div>
 **When the front ends**
 A summary: how many items it caught, how many while nobody was home, and the best find.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-bullhorn-outline:</div>
 **Very rare catches**
 Announced to your island. A very rare Aurora or Meteor Shower catch goes to the whole server.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-package-variant-closed:</div>
 **Storage full**
 The collector stops catching and tells you once per front.
 </div>
@@ -132,37 +128,37 @@ levels that add 0, 1 or 2 more luck.
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-flower:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/petal_rain_charm.webp" alt=""></div>
 **Petal Rain**
 A petal pinwheel
 <span class="sky-num">comes with every collector</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-weather-lightning-rainy:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/thunderstorm_charm.webp" alt=""></div>
 **Thunderstorm**
 A copper lightning rod
 <span class="sky-num">upgrade</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-snowflake:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/frost_charm.webp" alt=""></div>
 **Frost**
 Icicles under the platform and a hanging snowflake
 <span class="sky-num">upgrade</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-weather-fog:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/mist_charm.webp" alt=""></div>
 **Mist**
 A firefly jar on the back post and moss on the plinth
 <span class="sky-num">upgrade</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-aurora:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/aurora_charm.webp" alt=""></div>
 **Aurora**
 A crystal on the vane
 <span class="sky-num">upgrade</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-meteor:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/meteor_charm.webp" alt=""></div>
 **Meteor Shower**
 A glowing meteorite in the net
 <span class="sky-num">upgrade</span>

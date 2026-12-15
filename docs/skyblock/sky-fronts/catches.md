@@ -36,27 +36,27 @@ Jump to a front:
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-flower:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/petal_rain_charm.webp" alt=""></div>
 **[Petal Rain](#petal-rain)**
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-weather-lightning-rainy:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/thunderstorm_charm.webp" alt=""></div>
 **[Thunderstorm](#thunderstorm)**
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-snowflake:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/frost_charm.webp" alt=""></div>
 **[Frost](#frost)**
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-weather-fog:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/mist_charm.webp" alt=""></div>
 **[Mist](#mist)**
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-aurora:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/aurora_charm.webp" alt=""></div>
 **[Aurora](#aurora)**
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-meteor:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/meteor_charm.webp" alt=""></div>
 **[Meteor Shower](#meteor-shower)**
 </div>
 </div>
@@ -124,32 +124,32 @@ turn them into settler materials at job levels 8 and 10.
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-flower:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/petal_essence.webp" alt=""></div>
 **Petal Essence**
 <span class="sky-num">Petal Rain</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-weather-lightning-rainy:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/storm_copper.webp" alt=""></div>
 **Storm-Charged Copper**
 <span class="sky-num">Thunderstorm</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-snowflake:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/frost_crystal.webp" alt=""></div>
 **Frost Crystal**
 <span class="sky-num">Frost</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-weather-fog:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/mist_pearl.webp" alt=""></div>
 **Mist Pearl**
 <span class="sky-num">Mist</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-aurora:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/aurora_dust.webp" alt=""></div>
 **Aurora Dust**
 <span class="sky-num">Aurora</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-meteor:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/star_iron.webp" alt=""></div>
 **Star Iron**
 <span class="sky-num">Meteor Shower</span>
 </div>
@@ -167,7 +167,7 @@ Offer a charm to your [Island Spirit](../spirit/offerings.md) and it gets that f
 <span class="sky-num">Blossom veil</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+<img class="sky-portrait" src="/skyblock/assets/spirits/trait_static_crackle.webp" alt="">
 **Thunderstorm Charm**
 <span class="sky-num">Static crackle</span>
 </div>
@@ -177,17 +177,17 @@ Offer a charm to your [Island Spirit](../spirit/offerings.md) and it gets that f
 <span class="sky-num">Snow veil</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+<img class="sky-portrait" src="/skyblock/assets/spirits/trait_mistwreath.webp" alt="">
 **Mist Charm**
 <span class="sky-num">Mistwreath</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+<img class="sky-portrait" src="/skyblock/assets/spirits/trait_stardust.webp" alt="">
 **Aurora Charm**
 <span class="sky-num">Stardust</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+<img class="sky-portrait" src="/skyblock/assets/spirits/trait_ember_spark.webp" alt="">
 **Meteor Charm**
 <span class="sky-num">Ember spark</span>
 </div>

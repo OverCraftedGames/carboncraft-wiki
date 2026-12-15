@@ -129,18 +129,15 @@ its upgrades or what it was storing.
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-account-outline:</div>
 **Alone on it**
 The island is deleted, with its spirit, settlers, sky collector and Nether and End islands.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-crown-outline:</div>
 **The owner, with other members**
 It passes to the highest-ranked member (the longest-serving one if there's a tie), and you
 leave.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-account-group-outline:</div>
 **A member**
 It stays as it is, and you leave.
 </div>
@@ -243,31 +240,31 @@ stacks with prestige perks.
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-flower-outline:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/islands/special/sky-garden.webp" alt=""></div>
 **Sky Garden** · level 1
 Terraced garden with irrigation and a beehive.
 <span class="sky-num">Crops: +10% chance of an extra growth stage</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-pillar:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/islands/special/floating-ruins.webp" alt=""></div>
 **Floating Ruins** · level 2
 A suspicious-gravel dig site with relics.
 <span class="sky-num">Minions work 5% faster</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-diamond-stone:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/islands/special/crystal-isles.webp" alt=""></div>
 **Crystal Isles** · level 3
 A geode with budding amethyst.
 <span class="sky-num">+5% spirit warmth</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-lighthouse:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/islands/special/lighthouse-isle.webp" alt=""></div>
 **Lighthouse Isle** · level 4
 Its lamp changes colour before a Sky Front.
 <span class="sky-num">+5% sky collector catches</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-tree-outline:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/islands/special/elder-tree.webp" alt=""></div>
 **Elder Tree** · level 5
 Three ready-made settler nooks.
 <span class="sky-num">Settlers get +10% job experience</span>

@@ -26,32 +26,32 @@ materials listed need none. Jump to a job:
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-sprout:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/composter.webp" alt=""></div>
 **[Gardener](#gardener)**
 <span class="sky-num">12 recipes</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-chef-hat:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/smoker.webp" alt=""></div>
 **[Cook](#cook)**
 <span class="sky-num">9 recipes</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-anvil:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/smithing_table.webp" alt=""></div>
 **[Smith](#smith)**
 <span class="sky-num">10 recipes</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-flask-round-bottom:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/blocks/brewing_stand.webp" alt=""></div>
 **[Alchemist](#alchemist)**
 <span class="sky-num">16 recipes</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-hand-saw:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/fletching_table.webp" alt=""></div>
 **[Carpenter](#carpenter)**
 <span class="sky-num">18 recipes</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-needle:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/loom.webp" alt=""></div>
 **[Tailor](#tailor)**
 <span class="sky-num">10 recipes</span>
 </div>
@@ -155,42 +155,42 @@ The Carpenter's furniture is decoration for settler [homes](homes.md#decoration-
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-stool:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/items/cushioned_stool.webp" alt=""></div>
 **Cushioned Stool**
 <span class="sky-num">5 comfort</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-rug:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/items/braided_rug.webp" alt=""></div>
 **Braided Rug**
 <span class="sky-num">5 comfort</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-candle:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/items/candle_shelf.webp" alt=""></div>
 **Candle Shelf**
 <span class="sky-num">6 comfort</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-pot-mix:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/items/fern_planter.webp" alt=""></div>
 **Fern Planter**
 <span class="sky-num">6 comfort</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-sofa-single:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/items/quilted_armchair.webp" alt=""></div>
 **Quilted Armchair**
 <span class="sky-num">8 comfort</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-clock-outline:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/items/cuckoo_clock.webp" alt=""></div>
 **Cuckoo Clock**
 <span class="sky-num">8 comfort</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-desk-lamp:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/items/reading_lamp.webp" alt=""></div>
 **Reading Lamp**
 <span class="sky-num">10 comfort</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-seat:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/items/rocking_chair.webp" alt=""></div>
 **Rocking Chair**
 <span class="sky-num">12 comfort</span>
 </div>
@@ -218,37 +218,37 @@ the sky materials [Sky Fronts](../sky-fronts/catches.md#sky-materials) bring.
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-sprout:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/composter.webp" alt=""></div>
 **Gardener**
 Level 8: Bloom Extract, Dewcap Spores<br>
 Level 10: Everbloom Seed
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-chef-hat:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/smoker.webp" alt=""></div>
 **Cook**
 Level 8: Petal Honey, Frosted Cocoa<br>
 Level 10: Starlight Preserves
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-anvil:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/smithing_table.webp" alt=""></div>
 **Smith**
 Level 8: Tempered Alloy<br>
 Level 10: Stormforged Ingot, Meteoric Steel
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-flask-round-bottom:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/blocks/brewing_stand.webp" alt=""></div>
 **Alchemist**
 Level 8: Aurora Essence<br>
 Level 10: Prismatic Tincture, Mistglass Phial
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-hand-saw:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/fletching_table.webp" alt=""></div>
 **Carpenter**
 Level 8: Storm-seasoned Timber, Star-iron Fittings<br>
 Level 10: Heartwood Beam
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-needle:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/loom.webp" alt=""></div>
 **Tailor**
 Level 8: Petalsilk Thread<br>
 Level 10: Aurora Weave, Rime Lace

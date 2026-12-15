@@ -75,32 +75,32 @@ what they love before you invite them.
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-sprout:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/composter.webp" alt=""></div>
 **Gardener**
 Sunflowers, peonies, berries, honey, bone meal, cherry saplings, torchflower seeds, pitcher pods, Petal Essence
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-chef-hat:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/smoker.webp" alt=""></div>
 **Cook**
 Pumpkin pie, cake, cookies, honey, golden carrots, stews, berries, apples
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-anvil:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/smithing_table.webp" alt=""></div>
 **Smith**
 Iron, gold and copper ingots, amethyst, coal, lapis, emeralds, Storm-Charged Copper
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-flask-round-bottom:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/blocks/brewing_stand.webp" alt=""></div>
 **Alchemist**
 Glowstone dust, nether wart, prismarine crystals, glow ink sacs, amethyst, honey, sea pickles, Aurora Dust
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-hand-saw:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/fletching_table.webp" alt=""></div>
 **Carpenter**
 Logs, bamboo, sticks, honeycomb, apples
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-needle:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/blocks/loom.webp" alt=""></div>
 **Tailor**
 White, pink and light blue wool, string, feathers, rabbit hide, leather, pink and blue dye
 </div>

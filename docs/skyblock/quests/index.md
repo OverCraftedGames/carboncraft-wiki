@@ -45,19 +45,19 @@ Ten chapters that follow your island spirit.
 <span class="sky-num">Yours · `/quests story`</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-trophy-outline:</div>
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_requirements.png" alt="">
 **Challenges**
 A long list of goals in tiers.
 <span class="sky-num">Your island's · `/quests challenges`</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-white-balance-sunny:</div>
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_mood.png" alt="">
 **Daily**
 Three quick quests a day.
 <span class="sky-num">Yours · `/quests daily`</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-calendar-week:</div>
+<img class="sky-icon" src="/skyblock/assets/menus/icons/ocg_network__menu_timer.png" alt="">
 **Weekly**
 Three bigger quests a week.
 <span class="sky-num">Yours · `/quests weekly`</span>
@@ -111,14 +111,12 @@ make your first sale, welcome a [settler](../settlers/index.md), catch something
 
 <div class="sky-gallery sky-gallery--pair" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-island:</div>
 **They belong to the island**
 Everything any member does counts. Each challenge is finished once per island, and everyone
 who was a member when it was finished can claim its reward once, whenever they like (even
 after leaving).
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-hand-coin-outline:</div>
 **Coins are shared**
 A challenge's coins (and a tier's) are split evenly between everyone who can claim it, so on
 a 3-member island each claim pays a third. Everything else (minions, keys, plushies, warmth)
@@ -179,13 +177,11 @@ Fishing's Adept tier gives minion fuel, and Building gives flower pots, a bed an
 
 <div class="sky-gallery sky-gallery--pair" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-white-balance-sunny:</div>
 **Daily: 3 a day**
 Picked at random. Don't fancy one? ++right-button++ it to swap it for another, once a day.
 <span class="sky-num">Resets at 00:00 UTC</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-calendar-week:</div>
 **Weekly: 3 a week**
 Bigger quests, which can't be swapped.
 <span class="sky-num">Resets on Monday at 00:00 UTC</span>

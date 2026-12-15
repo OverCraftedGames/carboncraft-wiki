@@ -37,39 +37,44 @@ mobs and players are unaffected. (Your [settlers](../settlers/index.md) do notic
 
 ## The fronts
 
+<figure class="sky-shot" markdown>
+<img src="/skyblock/assets/shots/fronts/petal-rain.webp" alt="Petal Rain falling over the spawn plaza">
+<figcaption>Petal Rain over the spawn plaza.</figcaption>
+</figure>
+
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-flower:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/petal_rain_charm.webp" alt=""></div>
 **Petal Rain**
 Soft rain, falling cherry petals and gentle chimes
 <span class="sky-num">Common</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-weather-lightning-rainy:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/thunderstorm_charm.webp" alt=""></div>
 **Thunderstorm**
 Rain, sparks, distant thunder and harmless lightning far off
 <span class="sky-num">Common</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-snowflake:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/frost_charm.webp" alt=""></div>
 **Frost**
 A clear sky with snowflakes drifting down, soft wind and high chimes
 <span class="sky-num">Common</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-weather-fog:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/mist_charm.webp" alt=""></div>
 **Mist**
 A low grey haze and fireflies all around you, and quiet, cave-like sounds
 <span class="sky-num">Common</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-aurora:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/aurora_charm.webp" alt=""></div>
 **Aurora**
 Your sky turns to night and ribbons of green, purple and blue light wave in one spot near your island, the same spot for everyone on it
 <span class="sky-num">Rare</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-meteor:</div>
+<div class="sky-card__art sky-card__art--flat" markdown><img src="/skyblock/assets/items/meteor_charm.webp" alt=""></div>
 **Meteor Shower**
 Your sky turns to night and bright streaks fall far off, each landing with a distant thud
 <span class="sky-num">Rare</span>
@@ -91,18 +96,15 @@ Each front goes through three phases:
 
 <div class="sky-gallery" markdown>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-weather-cloudy-arrow-right:</div>
 **Builds up**
 The first fifth.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-weather-pouring:</div>
 **Peak**
 The middle three fifths. Collectors catch twice as fast.
 <span class="sky-num">×2 catches</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-weather-partly-cloudy:</div>
 **Fades**
 The last fifth.
 </div>
@@ -170,12 +172,12 @@ from your [Island Spirit's](../spirit/index.md#your-settings) Effects setting.
 Talks about the front, and witnesses every front that passes. 5 Auroras unlock its [Aurora form](../spirit/forms.md#special-forms) and 5 Meteor Showers its Comet form. 10 of a common front, or a single Aurora or Meteor Shower, earn a [trait](../spirit/traits.md#sky-fronts).
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-home-heart:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/guides/settlers.webp" alt=""></div>
 **[Settlers](../settlers/index.md)**
 Chat about the front. During a **Thunderstorm** or a **Frost** they go home and wait it out inside, with their work paused. During a **Meteor Shower** they gather on their porch to watch: work pauses, and they come back to it a little happier.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-message-text-outline:</div>
+<div class="sky-card__art sky-card__art--pixel" markdown><img src="/skyblock/assets/menus/icons/ocg_network__menu_voice.png" alt=""></div>
 **[Join messages](../collecting/join-messages.md#your-island)**
 Fronts your spirit witnesses earn join messages for everyone on your island.
 </div>

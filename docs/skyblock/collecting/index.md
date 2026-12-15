@@ -30,7 +30,7 @@ Register minions, plushies and Sky Fronts collectibles, and finish sets for rewa
 Named gear with three tiers, upgraded on the Heirloom Bench.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-message-badge-outline:</div>
+<div class="sky-card__art sky-card__art--pixel" markdown><img src="/skyblock/assets/menus/icons/ocg_network__menu_voice.png" alt=""></div>
 **[Join messages](join-messages.md)**
 Your own line when you join or leave the server.
 </div>

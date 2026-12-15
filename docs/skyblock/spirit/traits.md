@@ -53,19 +53,19 @@ Mine 5,000 blocks from your generators
 <span class="sky-num">Accessory</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+<img class="sky-portrait" src="/skyblock/assets/spirits/trait_ripples.webp" alt="">
 **Ripples**
 Catch 250 fish
 <span class="sky-num">Particles</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+<img class="sky-portrait" src="/skyblock/assets/spirits/trait_embers.webp" alt="">
 **Embers**
 Smelt 2,000 items
 <span class="sky-num">Particles</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+<img class="sky-portrait" src="/skyblock/assets/spirits/trait_fireflies.webp" alt="">
 **Fireflies**
 Welcome 25 different visitors
 <span class="sky-num">Particles</span>
@@ -135,7 +135,7 @@ Witness 10 Petal Rains
 <span class="sky-num">Accessory</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+<img class="sky-portrait" src="/skyblock/assets/spirits/trait_spark_trail.webp" alt="">
 **Spark trail**
 Witness 10 Thunderstorms
 <span class="sky-num">Particles</span>
@@ -147,19 +147,19 @@ Witness 10 Frosts
 <span class="sky-num">Accessory</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+<img class="sky-portrait" src="/skyblock/assets/spirits/trait_firefly_halo.webp" alt="">
 **Firefly halo**
 Witness 10 Mists
 <span class="sky-num">Particles</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+<img class="sky-portrait" src="/skyblock/assets/spirits/trait_aurora_shimmer.webp" alt="">
 **Aurora shimmer**
 Witness an Aurora
 <span class="sky-num">Particles</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+<img class="sky-portrait" src="/skyblock/assets/spirits/trait_comet_tail.webp" alt="">
 **Comet tail**
 Witness a Meteor Shower
 <span class="sky-num">Particles</span>
@@ -182,7 +182,7 @@ A Petal Rain Charm
 <span class="sky-num">Accessory</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+<img class="sky-portrait" src="/skyblock/assets/spirits/trait_static_crackle.webp" alt="">
 **Static crackle**
 A Thunderstorm Charm
 <span class="sky-num">Particles</span>
@@ -194,25 +194,25 @@ A Frost Charm
 <span class="sky-num">Accessory</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+<img class="sky-portrait" src="/skyblock/assets/spirits/trait_mistwreath.webp" alt="">
 **Mistwreath**
 A Mist Charm
 <span class="sky-num">Particles</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+<img class="sky-portrait" src="/skyblock/assets/spirits/trait_stardust.webp" alt="">
 **Stardust**
 An Aurora Charm
 <span class="sky-num">Particles</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+<img class="sky-portrait" src="/skyblock/assets/spirits/trait_ember_spark.webp" alt="">
 **Ember spark**
 A Meteor Charm
 <span class="sky-num">Particles</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art sky-card__art--square" markdown>:material-shimmer:</div>
+<img class="sky-portrait" src="/skyblock/assets/spirits/trait_frost.webp" alt="">
 **Frost**
 64 blue ice
 <span class="sky-num">Particles</span>

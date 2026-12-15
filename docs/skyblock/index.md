@@ -44,27 +44,27 @@ can't get anywhere else.
 Every island has a spirit. Play on your island to warm it up, and it grows, changes form and blesses the island.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-weather-lightning-rainy:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/guides/sky-fronts.webp" alt=""></div>
 **[Sky Fronts](sky-fronts/index.md)**
 Petal Rain, Thunderstorms, Frost, Mist and the rare Aurora and Meteor Shower roll across the sky a few times a day. Your sky collector catches what they bring.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-home-heart:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/guides/settlers.webp" alt=""></div>
 **[Settlers](settlers/index.md)**
 Build cozy homes and settlers move in, take up a job, make goods and become your friends.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-fire:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/islands/special/nether-starter.webp" alt=""></div>
 **[Nether & End](nether-end/index.md)**
 Grow your spirit to open your island's own Nether and End islands, each with its own generator.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-cube-outline:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/guides/minions.webp" alt=""></div>
 **[Minions](minions/index.md)**
 61 little helpers that mine, farm, fight, chop and fish for your island, even while you're away.
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-script-text-outline:</div>
+<div class="sky-card__art" markdown><img src="/skyblock/assets/spirits/grove_kindred.webp" alt=""></div>
 **[Quests](quests/index.md)**
 A ten-chapter story with your spirit, island challenges, and fresh daily and weekly quests.
 </div>

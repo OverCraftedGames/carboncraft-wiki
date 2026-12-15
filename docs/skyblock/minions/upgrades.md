@@ -30,13 +30,13 @@ Makes the minion work faster. Burns one item at a time.
 <span class="sky-num">up to 25% faster</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-fire:</div>
+<img class="sky-icon" src="/skyblock/assets/blocks/blast_furnace.webp" alt="">
 **[Auto-smelter](#auto-smelter)**
 Smelts what the minion makes as it makes it.
 <span class="sky-num">6,000 coins, never used up</span>
 </div>
 <div class="sky-card" markdown="1">
-<div class="sky-card__art" markdown>:material-arrow-collapse-all:</div>
+<img class="sky-icon" src="/skyblock/assets/blocks/piston.webp" alt="">
 **[Compactor](#compactor)**
 Packs the minion's storage into blocks.
 <span class="sky-num">6,000 coins, never used up</span>
